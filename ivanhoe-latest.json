@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "district": "Ivanhoe",
+  "reviewed_at": "2026-11-29T10:31:48+11:00",
+  "status": "retained",
+  "status_note": "VEC and ABC pages could not be retrieved during this review. Retained morning analysis; no newer count verified.",
+  "primary": {
+    "as_of": "2026-11-29T09:55:00+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+    "ballots": 36125,
+    "enrolled_pct": 71.9,
+    "rows": [
+      {
+        "candidate": "Oscar Lopez Rios",
+        "party": "Liberal",
+        "pct": 35.96,
+        "votes": null
+      },
+      {
+        "candidate": "Anthony Carbines",
+        "party": "Labor",
+        "pct": 21.81,
+        "votes": 7461
+      },
+      {
+        "candidate": "Nina Crawley",
+        "party": "Greens",
+        "pct": 18.85,
+        "votes": 6448
+      },
+      {
+        "candidate": "Wayne Hutchinson",
+        "party": "One Nation",
+        "pct": 10.08,
+        "votes": null
+      },
+      {
+        "candidate": "Michelle Kennedy",
+        "party": "Independent",
+        "pct": 6.01,
+        "votes": null
+      },
+      {
+        "candidate": "Ben Milne",
+        "party": "Victorian Socialists",
+        "pct": 5.79,
+        "votes": null
+      },
+      {
+        "candidate": "Ren Casonato",
+        "party": "Family First",
+        "pct": 1,
+        "votes": null
+      },
+      {
+        "candidate": "Dora Bergman",
+        "party": "Independent",
+        "pct": 0.51,
+        "votes": null
+      }
+    ],
+    "note": "Shares and selected absolute votes transcribed from retained assessment; complete candidate vote totals unavailable in this extraction."
+  },
+  "tcp": {
+    "as_of": null,
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/ivanhoe-2cp-results-by-voting-centre",
+    "candidates": [
+      {
+        "candidate": "Anthony Carbines",
+        "party": "Labor",
+        "votes": 12381
+      },
+      {
+        "candidate": "Oscar Lopez Rios",
+        "party": "Liberal",
+        "votes": 11898
+      }
+    ],
+    "missing_formal": 9932,
+    "missing_label": "Second early voting centre",
+    "reference_pct_second": 52.87,
+    "note": "Retained morning 2CP extract; exact source timestamp unknown. Missing-centre scenario assumes all 9,932 formal votes enter the same pairing. Other uncounted votes excluded."
+  },
+  "booths": {
+    "as_of": null,
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
+    "rows": [
+      {
+        "centre": "Banyule",
+        "formal": 1210,
+        "labor": 309,
+        "liberal": 362,
+        "greens": 272,
+        "socialists": 86
+      },
+      {
+        "centre": "Eaglemont",
+        "formal": 858,
+        "labor": 203,
+        "liberal": 217,
+        "greens": 211,
+        "socialists": 69
+      },
+      {
+        "centre": "Fairy Hills",
+        "formal": 854,
+        "labor": 166,
+        "liberal": 353,
+        "greens": 172,
+        "socialists": 46
+      },
+      {
+        "centre": "Golf Links",
+        "formal": 584,
+        "labor": 132,
+        "liberal": 166,
+        "greens": 139,
+        "socialists": 36
+      },
+      {
+        "centre": "Heidelberg",
+        "formal": 420,
+        "labor": 87,
+        "liberal": 118,
+        "greens": 107,
+        "socialists": 17
+      },
+      {
+        "centre": "Heidelberg West",
+        "formal": 1116,
+        "labor": 209,
+        "liberal": 348,
+        "greens": 244,
+        "socialists": 86
+      },
+      {
+        "centre": "Ivanhoe",
+        "formal": 1515,
+        "labor": 316,
+        "liberal": 492,
+        "greens": 339,
+        "socialists": 109
+      },
+      {
+        "centre": "Ivanhoe East",
+        "formal": 1514,
+        "labor": 235,
+        "liberal": 708,
+        "greens": 275,
+        "socialists": 46
+      },
+      {
+        "centre": "Ivanhoe West",
+        "formal": 557,
+        "labor": 128,
+        "liberal": 201,
+        "greens": 118,
+        "socialists": 24
+      },
+      {
+        "centre": "Lower Plenty",
+        "formal": 34,
+        "labor": 11,
+        "liberal": 6,
+        "greens": 7,
+        "socialists": 1
+      },
+      {
+        "centre": "Macleod",
+        "formal": 1011,
+        "labor": 250,
+        "liberal": 289,
+        "greens": 207,
+        "socialists": 72
+      },
+      {
+        "centre": "Olympic Village",
+        "formal": 1329,
+        "labor": 390,
+        "liberal": 187,
+        "greens": 372,
+        "socialists": 133
+      },
+      {
+        "centre": "Rosanna",
+        "formal": 891,
+        "labor": 152,
+        "liberal": 261,
+        "greens": 275,
+        "socialists": 62
+      },
+      {
+        "centre": "Streeton",
+        "formal": 384,
+        "labor": 81,
+        "liberal": 133,
+        "greens": 82,
+        "socialists": 17
+      },
+      {
+        "centre": "Viewbank",
+        "formal": 1056,
+        "labor": 235,
+        "liberal": 346,
+        "greens": 206,
+        "socialists": 41
+      },
+      {
+        "centre": "Waiora",
+        "formal": 853,
+        "labor": 182,
+        "liberal": 223,
+        "greens": 183,
+        "socialists": 110
+      }
+    ],
+    "note": "Retained 16 ordinary centres; exact source timestamp unknown. Selected party counts, not all candidates."
+  },
+  "assessment": {
+    "headline": "Three-way contest remains unresolved in retained data",
+    "text": "Liberal leads on first preferences; Labor leads the incomplete Labor–Liberal 2CP by 483 votes. Greens trail Labor by 1,013 first preferences and lead Labor among ordinary election-day votes. Exclusion order and the outstanding preference count could alter the final pairing or winner. No candidate called here.",
+    "as_of": "2026-11-29T09:55:00+11:00",
+    "sources": [
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/ivanhoe-2cp-results-by-voting-centre"
+    ]
+  }
+}
