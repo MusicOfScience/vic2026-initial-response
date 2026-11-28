@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-29T09:17:00+11:00",
-  "status": "Sources disagree on snapshot timing; no newer complete count independently verified",
+  "reviewed_at": "2026-11-29T10:22:17+11:00",
+  "status": "ABC Assembly and Council refreshed; official statewide VEC totals retained pending accessible newer extracts",
   "chambers": [
     {
-      "title": "Assembly — retained morning projection",
-      "as_of": "29 November, 08:28 AEDT (retained extraction; not independently refreshed)",
+      "title": "Assembly — ABC calls",
+      "as_of": "29 November, 09:49 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -28,7 +28,7 @@
           "seats": 30
         }
       ],
-      "note": "Not official declarations. The accessible ABC homepage shows an older 02:42 snapshot (48 Coalition, 3 Labor, 6 Greens, 31 uncalled). A separate ABC results extract shows seven Greens seats but does not expose a coherent full total; do not mix snapshots.",
+      "note": "ABC reports 58.2% counted, up from 57.5% at 08:28; seat calls unchanged. Not official declarations.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -59,7 +59,7 @@
           "vote": 4.05
         }
       ],
-      "note": "57.52% of enrolment counted in retained extraction. The accessible VEC search result is a pre-count zero snapshot; it has been rejected as stale.",
+      "note": "57.52% of enrolment counted in retained extraction. Statewide VEC page and downloads inaccessible on this review; no newer official statewide total verified.",
       "source": {
         "label": "VEC district count",
         "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
@@ -95,13 +95,77 @@
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
       }
+    },
+    {
+      "title": "Council — ABC won or likely",
+      "as_of": "29 November, 10:05 AEDT",
+      "rows": [
+        {
+          "party": "Coalition",
+          "vote": 30.3,
+          "seats": 12
+        },
+        {
+          "party": "One Nation",
+          "vote": 21.3,
+          "seats": 8
+        },
+        {
+          "party": "Greens",
+          "vote": 17.5,
+          "seats": 7
+        },
+        {
+          "party": "Labor",
+          "vote": 16.9,
+          "seats": 6
+        },
+        {
+          "party": "Victorian Socialists",
+          "vote": 4.2,
+          "seats": 0
+        },
+        {
+          "party": "Unallocated",
+          "seats": 7
+        }
+      ],
+      "note": "20.6% counted according to ABC. Coalition 10 won + 2 likely; One Nation 4 + 4; Greens 4 + 3; Labor 5 + 1. ABC classifications are not official declarations. Vote shares rounded; selected parties only.",
+      "source": {
+        "label": "ABC Council results",
+        "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
+      }
     }
   ],
   "stories": [
     {
       "kind": "positive",
+      "title": "Council: four Greens seats classified as won, three more likely",
+      "text": "At 10:05 ABC allocates seven Greens seats, including four won and three likely. Coalition and One Nation together have 20 won-or-likely positions, but only 14 classified as won. Seven positions remain in doubt. This is not a guaranteed legislative majority for either grouping.",
+      "sources": [
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "29 November 10:05 AEDT"
+        }
+      ]
+    },
+    {
+      "kind": "context",
+      "title": "Geelong illustrates the importance of exclusion order",
+      "text": "The VEC overnight district count puts Greens on 20.95%, Labor 20.45%, One Nation 18.51% and Liberal 33.59%, with 73.33% of enrolment counted. Only 191 first preferences separate Greens and Labor. The final pairing cannot be inferred from these primary votes alone.",
+      "sources": [
+        {
+          "label": "VEC Geelong voting centres",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-District-results-by-voting-centre",
+          "as_of": "29 November 04:00:50 AEDT"
+        }
+      ]
+    },
+    {
+      "kind": "positive",
       "title": "A seventh Greens seat appears in separate reporting",
-      "text": "Reuters reports seven Greens seats and an independently accessible ABC district-results extract also displays seven. This is encouraging evidence of a broader Greens parliamentary presence. The full simultaneous chamber totals and exact ABC source time are not yet available from the refreshed extracts, so the historical seat grid remains unchanged.",
+      "text": "Earlier Reuters and separate ABC reporting suggested seven Greens seats, but the coherent ABC statewide update at 09:49 still calls six. Seven is not confirmed in the current statewide allocation; the opposition composition remains unresolved.",
       "sources": [
         {
           "label": "Reuters",
