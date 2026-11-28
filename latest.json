@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-11-29T09:17:00+11:00",
+  "status": "Sources disagree on snapshot timing; no newer complete count independently verified",
+  "chambers": [
+    {
+      "title": "Assembly — retained morning projection",
+      "as_of": "29 November, 08:28 AEDT (retained extraction; not independently refreshed)",
+      "rows": [
+        {
+          "party": "Coalition",
+          "seats": 49
+        },
+        {
+          "party": "Labor",
+          "seats": 3
+        },
+        {
+          "party": "Greens",
+          "seats": 6
+        },
+        {
+          "party": "One Nation",
+          "seats": 0
+        },
+        {
+          "party": "Unallocated",
+          "seats": 30
+        }
+      ],
+      "note": "Not official declarations. The accessible ABC homepage shows an older 02:42 snapshot (48 Coalition, 3 Labor, 6 Greens, 31 uncalled). A separate ABC results extract shows seven Greens seats but does not expose a coherent full total; do not mix snapshots.",
+      "source": {
+        "label": "ABC election results",
+        "url": "https://www.abc.net.au/news/elections/vic-election-2026"
+      }
+    },
+    {
+      "title": "Assembly — retained VEC primary count",
+      "as_of": "29 November, 04:01 AEDT",
+      "rows": [
+        {
+          "party": "Coalition",
+          "vote": 35.43
+        },
+        {
+          "party": "Labor",
+          "vote": 18.13
+        },
+        {
+          "party": "Greens",
+          "vote": 15.09
+        },
+        {
+          "party": "One Nation",
+          "vote": 20.07
+        },
+        {
+          "party": "Victorian Socialists",
+          "vote": 4.05
+        }
+      ],
+      "note": "57.52% of enrolment counted in retained extraction. The accessible VEC search result is a pre-count zero snapshot; it has been rejected as stale.",
+      "source": {
+        "label": "VEC district count",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+      }
+    },
+    {
+      "title": "Council — retained morning primary count",
+      "as_of": "29 November, 04:01 AEDT",
+      "rows": [
+        {
+          "party": "Coalition",
+          "vote": 30.28
+        },
+        {
+          "party": "Labor",
+          "vote": 16.9
+        },
+        {
+          "party": "Greens",
+          "vote": 17.54
+        },
+        {
+          "party": "One Nation",
+          "vote": 21.3
+        },
+        {
+          "party": "Victorian Socialists",
+          "vote": 4.19
+        }
+      ],
+      "note": "20.46% of enrolment counted; the first preferences are not a seat allocation.",
+      "source": {
+        "label": "VEC region count",
+        "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
+      }
+    }
+  ],
+  "stories": [
+    {
+      "kind": "positive",
+      "title": "A seventh Greens seat appears in separate reporting",
+      "text": "Reuters reports seven Greens seats and an independently accessible ABC district-results extract also displays seven. This is encouraging evidence of a broader Greens parliamentary presence. The full simultaneous chamber totals and exact ABC source time are not yet available from the refreshed extracts, so the historical seat grid remains unchanged.",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/"
+        },
+        {
+          "label": "ABC electorate results",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results?filter=all&partyHeldBy=all&partyWonBy=all&selectedParty=all&selectedRegion=all&sortBy=az"
+        }
+      ]
+    },
+    {
+      "kind": "risk",
+      "title": "One Nation's regional strength is concentrated",
+      "text": "ABC reporting gives an election-night snapshot of 32.3% One Nation first preferences in regional Victoria against 15.7% in metropolitan Victoria, a difference of 16.6 percentage points. This is an early count, not final geography or evidence of individual voter motives.",
+      "sources": [
+        {
+          "label": "ABC regional analysis",
+          "url": "https://www.abc.net.au/news/2026-11-29/one-nation-regional-vic-election-results-geelong/107438258",
+          "as_of": "28 November, 21:15 AEDT count snapshot"
+        }
+      ]
+    },
+    {
+      "kind": "positive",
+      "title": "Pakenham does not translate the One Nation surge into its leader's seat",
+      "text": "Guardian reporting attributes the failure of Victorian One Nation leader Warren Pickering to win Pakenham to ABC's projection. A large statewide primary vote need not produce comparable lower-house representation; this does not remove the party's Council influence.",
+      "sources": [
+        {
+          "label": "Guardian election coverage",
+          "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
+        }
+      ]
+    },
+    {
+      "kind": "context",
+      "title": "Sunday counting changes the evidentiary picture",
+      "text": "The VEC plan schedules additional early-vote counting for Sunday and absent-vote exchanges from Monday to Wednesday. A partial count cannot establish the final opposition or Council balance. Stale pages are not evidence that votes have disappeared.",
+      "sources": [
+        {
+          "label": "VEC service plan",
+          "url": "https://www.vec.vic.gov.au/se26serviceplan"
+        }
+      ]
+    }
+  ]
+}
