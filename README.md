@@ -13,3 +13,7 @@ Fixed morning snapshot dated 29 November 2026. VEC first-preference count at 04:
 ## Maintenance
 
 Edit the data object and update the visible timestamp, narrative and source notes together; preserve earlier snapshots in Git history. Keep election calls distinct from actual declarations and scenario arithmetic distinct from forecasts.
+
+## Delayed live desk
+
+`latest.json` is a separate, source-dated update feed. An hourly ChatGPT automation checks VEC and ABC public results, rejects stale or incoherent snapshots, reviews commentary and commits verified updates to main. GitHub Pages deployment can lag. The browser checks the published JSON every five minutes while open; this is not a five-minute scrape. Historical charts below the desk retain their original snapshot. The job's future connector permissions and deployments must be verified as it runs.
