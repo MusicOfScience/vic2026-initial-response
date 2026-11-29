@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-11-29T14:19:35+11:00",
-  "status": "partial",
-  "status_note": "Primary and booth tables refreshed at 14:10:06. 2CP alternate returned older 04:00:52 snapshot; retained 11:50:06. ABC 13:19 Liberal ahead, not called.",
+  "reviewed_at": "2026-11-29T15:20:37+11:00",
+  "status": "retained",
+  "status_note": "Direct retrieval failed; alternate indexed primary and booth tables were older than 14:10, 2CP older than 11:50, ABC 12:45 older than retained 13:19. No newer compatible count verified; all sections retained.",
   "primary": {
     "as_of": "2026-11-29T14:10:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
