@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-29T12:23:16+11:00",
-  "status": "VEC Assembly 12:20 and Council 12:00 refreshed; ABC Council 11:50 refreshed; Assembly calls retained at 10:59 because accessible ABC statewide extract is older.",
+  "reviewed_at": "2026-11-29T13:26:11+11:00",
+  "status": "All four statewide snapshots refreshed; no official declarations. ABC seat allocations unchanged.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "29 November, 10:59 AEDT",
+      "as_of": "29 November, 13:09 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -28,7 +28,7 @@
           "seats": 29
         }
       ],
-      "note": "ABC reports 58.8% counted; Coalition gains one additional call since 09:49. Not official declarations.",
+      "note": "ABC reports 62.2% counted; 50 Coalition, 3 Labor, 6 Greens, 29 unresolved. Calls unchanged; not declarations.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -36,30 +36,30 @@
     },
     {
       "title": "Assembly — VEC provisional first preferences",
-      "as_of": "29 November, 12:20:15 AEDT",
+      "as_of": "29 November, 13:05:14 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 35.54
+          "vote": 35.66
         },
         {
           "party": "Labor",
-          "vote": 18.14
+          "vote": 18.12
         },
         {
           "party": "Greens",
-          "vote": 14.98
+          "vote": 14.93
         },
         {
           "party": "One Nation",
-          "vote": 20.08
+          "vote": 20.09
         },
         {
           "party": "Victorian Socialists",
-          "vote": 4.03
+          "vote": 4
         }
       ],
-      "note": "2,871,404 ballots of 4,726,925 enrolled (60.75%); 2,718,186 formal and 153,218 informal. Coalition combines Liberal and National counts. Zero districts declared.",
+      "note": "2,938,658 ballots, 62.17% of 4,726,925 enrolled; 2,782,846 formal, 155,812 informal. Coalition 992,352 votes; zero districts declared.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
@@ -67,11 +67,11 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "29 November, 12:00:16 AEDT",
+      "as_of": "29 November, 13:00:15 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 30.33
+          "vote": 30.4
         },
         {
           "party": "Labor",
@@ -79,18 +79,18 @@
         },
         {
           "party": "Greens",
-          "vote": 17.5
+          "vote": 17.38
         },
         {
           "party": "One Nation",
-          "vote": 21.34
+          "vote": 21.43
         },
         {
           "party": "Victorian Socialists",
-          "vote": 4.18
+          "vote": 4.14
         }
       ],
-      "note": "978,179 ballots (20.69% of enrolment), 936,441 formal and 41,738 informal. Coalition combines Liberal and joint tickets. Zero regions declared.",
+      "note": "995,460 ballots, 21.06% of enrolment; 953,042 formal, 42,418 informal. Coalition 289,735 votes; zero regions declared.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
@@ -98,21 +98,21 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "29 November, 11:50 AEDT",
+      "as_of": "29 November, 13:05 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 30.3,
+          "vote": 30.4,
           "seats": 11
         },
         {
           "party": "One Nation",
-          "vote": 21.3,
+          "vote": 21.4,
           "seats": 8
         },
         {
           "party": "Greens",
-          "vote": 17.5,
+          "vote": 17.4,
           "seats": 6
         },
         {
@@ -122,7 +122,7 @@
         },
         {
           "party": "Victorian Socialists",
-          "vote": 4.2,
+          "vote": 4.1,
           "seats": 0
         },
         {
@@ -130,7 +130,7 @@
           "seats": 9
         }
       ],
-      "note": "20.7% counted. Coalition 10 won + 1 likely; One Nation 4 + 4; Greens 4 + 2; Labor 5 + 1. Not declarations.",
+      "note": "21.1% counted. Coalition 10 won + 1 likely; One Nation 4 + 4; Greens 4 + 2; Labor 5 + 1; nine unresolved. Not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
@@ -140,39 +140,20 @@
   "stories": [
     {
       "kind": "context",
-      "title": "Council uncertainty increases",
-      "text": "ABC at 11:50 removes one likely Coalition and one likely Greens position from its allocation. Coalition and One Nation now total 19 won or likely, two short of 21; nine positions are unresolved. This is a projection revision, not lost declared seats.",
+      "title": "More ballots, unchanged parliamentary projections",
+      "text": "Since midday, 64,660 additional formal Assembly votes and 16,601 Council formal votes have been recorded. Greens and Victorian Socialists together have 18.93% in the Assembly and 21.52% in Council, modestly lower than the previous snapshot. Greens still exceed Labor in Council by 0.52 percentage points. Coalition and One Nation retain 19 combined won-or-likely Council seats, two short of 21; no change in ABC calls.",
       "sources": [
         {
-          "label": "ABC Council",
-          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
-        }
-      ]
-    },
-    {
-      "kind": "positive",
-      "title": "Progressive primary vote remains substantial as counting expands",
-      "text": "VEC Assembly formal votes increase by 144,004 against the retained overnight count. Greens and Victorian Socialists together have 19.01% versus 19.14% overnight; in Council they have 21.68%. Labor remains severely diminished and One Nation retains around one fifth in both chambers. These are aggregate shares, not voter transitions.",
-      "sources": [
-        {
-          "label": "VEC Assembly",
+          "label": "VEC district count",
           "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
         },
         {
-          "label": "VEC Council",
+          "label": "VEC region count",
           "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
-        }
-      ]
-    },
-    {
-      "kind": "risk",
-      "title": "Coalition reaches 50 Assembly calls",
-      "text": "ABC at 10:59 reports 50 Coalition, three Labor and six Greens seats, with 29 unresolved. The Coalition has five seats above the majority threshold; the Greens remain the largest named non-government party among calls, not necessarily in the final chamber.",
-      "sources": [
+        },
         {
-          "label": "ABC statewide results",
-          "url": "https://www.abc.net.au/news/elections/vic-election-2026",
-          "as_of": "29 November 10:59 AEDT"
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
         }
       ]
     },
@@ -200,21 +181,6 @@
           "label": "VEC Geelong voting centres",
           "url": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-District-results-by-voting-centre",
           "as_of": "29 November 04:00:50 AEDT"
-        }
-      ]
-    },
-    {
-      "kind": "positive",
-      "title": "A seventh Greens seat appears in separate reporting",
-      "text": "Earlier Reuters and separate ABC reporting suggested seven Greens seats, but the coherent ABC statewide update at 09:49 still calls six. Seven is not confirmed in the current statewide allocation; the opposition composition remains unresolved.",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/"
-        },
-        {
-          "label": "ABC electorate results",
-          "url": "https://www.abc.net.au/news/elections/vic/2026/results?filter=all&partyHeldBy=all&partyWonBy=all&selectedParty=all&selectedRegion=all&sortBy=az"
         }
       ]
     },
