@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-29T14:19:35+11:00",
-  "status": "Four newer statewide snapshots verified; Coalition gains one ABC call; Council allocation unchanged; no declarations.",
+  "reviewed_at": "2026-11-29T15:20:37+11:00",
+  "status": "Retained last verified statewide snapshots; direct retrieval failed and accessible ABC snapshot was older. New reporting and regional evidence added; no newer coherent primary or seat totals verified.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -138,6 +138,37 @@
     }
   ],
   "stories": [
+    {
+      "kind": "risk",
+      "title": "Eastern Victoria: One Nation ahead of Coalition on regional Council primaries",
+      "text": "VEC 11:15:04 regional snapshot records One Nation 32.24% (1.93 indicative quotas), Coalition 30.11%, Greens 13.66% and Labor 11.97%. Greens exceed Labor but neither reaches a full indicative quota. Newly examined regional evidence, not a newer statewide count or seat declaration.",
+      "sources": [
+        {
+          "label": "VEC Eastern Victoria",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
+          "as_of": "29 November 11:15:04 AEDT"
+        }
+      ]
+    },
+    {
+      "kind": "context",
+      "title": "Opposition status remains contested across projection services",
+      "text": "Guardian reporting discusses a possible Greens opposition with up to eight seats against a projected seven for Labor. Nine separately calls Melton and Lara for One Nation. These are different media assessments, not official declarations or additions to the retained ABC allocation. The VEC downloads listing retrieved in this review does not expose district or regional result downloads.",
+      "sources": [
+        {
+          "label": "Guardian opposition analysis",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
+        },
+        {
+          "label": "Nine election reporting",
+          "url": "https://www.nine.com.au/australia-news/victorian-election-2026-one-nation-claims-two-seats-for-the-first-time-20261129-p61i76.html"
+        },
+        {
+          "label": "VEC downloads",
+          "url": "https://vec.vic.gov.au/results/2026-results/election-downloads-page"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Coalition gains another call; progressive vote modestly diluted",
