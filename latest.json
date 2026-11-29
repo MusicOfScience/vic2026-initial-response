@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-29T18:20:44+11:00",
-  "status": "Four newer statewide snapshots verified; seat allocations unchanged; no official declarations. No first-preference download identified.",
+  "reviewed_at": "2026-11-30T10:23:05+11:00",
+  "status": "Monday review: Council official primaries and ABC projections refreshed; Assembly ABC calls reconfirmed. Assembly VEC aggregate regressed by 382,963 ballots and is retained pending reconciliation. No declarations on VEC statewide pages.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "29 November, 18:09 AEDT",
+      "as_of": "29 November, 21:05 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -28,7 +28,7 @@
           "seats": 20
         }
       ],
-      "note": "ABC 70.3% counted; calls, not declarations.",
+      "note": "ABC 71.9% counted; calls, not declarations. Monday 07:43 ABC live blog corroborates allocation.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -67,30 +67,30 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "29 November, 17:55:15 AEDT",
+      "as_of": "30 November, 10:00:15 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 31.5
+          "vote": 32.37
         },
         {
           "party": "Labor",
-          "vote": 16.84
+          "vote": 16.89
         },
         {
           "party": "Greens",
-          "vote": 16.67
+          "vote": 16.15
         },
         {
           "party": "One Nation",
-          "vote": 21.45
+          "vote": 21.41
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.91
+          "vote": 3.76
         }
       ],
-      "note": "1,109,948 ballots; 23.48% of enrolment; 1,064,868 formal, 45,080 informal. No declarations. Selected parties; Coalition combined from exact counts.",
+      "note": "1,198,144 ballots; 25.35% of enrolment; 1,151,961 formal, 46,183 informal. Selected parties; Coalition combined from exact counts. No declarations.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
@@ -98,31 +98,26 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "29 November, 17:35 AEDT",
+      "as_of": "30 November, 10:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 31.4,
           "seats": 11
         },
         {
           "party": "One Nation",
-          "vote": 21.5,
           "seats": 8
         },
         {
           "party": "Greens",
-          "vote": 16.7,
           "seats": 6
         },
         {
           "party": "Labor",
-          "vote": 16.8,
           "seats": 6
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.9,
           "seats": 0
         },
         {
@@ -130,7 +125,7 @@
           "seats": 9
         }
       ],
-      "note": "23.2% counted. Coalition 10 won + 1 likely; One Nation 4 + 4; Greens 4 + 2; Labor 5 + 1; nine unresolved. Not declarations.",
+      "note": "25.3% counted. Coalition 10 won + 1 likely; One Nation 4 + 4; Greens 4 + 2; Labor 5 + 1; nine unresolved. Not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
@@ -138,6 +133,25 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Monday: revised preference counts planned in 22 districts",
+      "text": "ABC morning coverage reports new indicative pairings in 22 districts. This is not a formal recount or final distribution. VEC Assembly aggregate at 10:00 reports 2,924,314 ballots, below the retained 3,307,277; the cause is not established and the older coherent snapshot is retained. Council formal votes increased by 87,093; Labor leads Greens by 8,499, while seat projections remain unchanged.",
+      "sources": [
+        {
+          "label": "ABC Monday live coverage",
+          "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Labor overtakes Greens in Council primaries; seat projections unchanged",
