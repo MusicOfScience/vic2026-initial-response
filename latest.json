@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-29T10:22:17+11:00",
-  "status": "ABC Assembly and Council refreshed; official statewide VEC totals retained pending accessible newer extracts",
+  "reviewed_at": "2026-11-29T11:21:20+11:00",
+  "status": "ABC Assembly refreshed to 10:59 AEDT; Council and statewide VEC snapshots retained (newer coherent extracts unavailable)",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "29 November, 09:49 AEDT",
+      "as_of": "29 November, 10:59 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 49
+          "seats": 50
         },
         {
           "party": "Labor",
@@ -25,10 +25,10 @@
         },
         {
           "party": "Unallocated",
-          "seats": 30
+          "seats": 29
         }
       ],
-      "note": "ABC reports 58.2% counted, up from 57.5% at 08:28; seat calls unchanged. Not official declarations.",
+      "note": "ABC reports 58.8% counted; Coalition gains one additional call since 09:49. Not official declarations.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -138,6 +138,33 @@
     }
   ],
   "stories": [
+    {
+      "kind": "risk",
+      "title": "Coalition reaches 50 Assembly calls",
+      "text": "ABC at 10:59 reports 50 Coalition, three Labor and six Greens seats, with 29 unresolved. The Coalition has five seats above the majority threshold; the Greens remain the largest named non-government party among calls, not necessarily in the final chamber.",
+      "sources": [
+        {
+          "label": "ABC statewide results",
+          "url": "https://www.abc.net.au/news/elections/vic-election-2026",
+          "as_of": "29 November 10:59 AEDT"
+        }
+      ]
+    },
+    {
+      "kind": "positive",
+      "title": "Southern Metropolitan Greens exceed one indicative quota",
+      "text": "The official 04:00:59 regional count shows Greens 21.22% (1.27 quotas), Labor 17.61%, Liberal 41.89% and One Nation 8.90%. In Western Victoria Greens have 17.66% (1.06 quotas), but One Nation has 26.42%. These are contrasting regional patterns, not new counts or declarations.",
+      "sources": [
+        {
+          "label": "VEC Southern Metropolitan",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/southern-metropolitan-region-results"
+        },
+        {
+          "label": "VEC Western Victoria",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        }
+      ]
+    },
     {
       "kind": "positive",
       "title": "Council: four Greens seats classified as won, three more likely",
