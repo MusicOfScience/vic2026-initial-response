@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-11-29T15:20:37+11:00",
-  "status": "retained",
-  "status_note": "Direct retrieval failed; alternate indexed primary and booth tables were older than 14:10, 2CP older than 11:50, ABC 12:45 older than retained 13:19. No newer compatible count verified; all sections retained.",
+  "reviewed_at": "2026-11-29T16:24:26.850+11:00",
+  "status": "partial",
+  "status_note": "District primary and booth tables reverified at 15:50; district summary 2CP updated, centre-level 2CP retained at 11:50; ABC 14:14 corroborates.",
   "primary": {
-    "as_of": "2026-11-29T14:10:06+11:00",
+    "as_of": "2026-11-29T15:50:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "ballots": 36896,
     "enrolled_pct": 73.43,
@@ -59,30 +59,30 @@
         "votes": 177
       }
     ],
-    "note": "34,962 formal plus 1,934 informal; 50,245 enrolled. 747 additional formal votes, all postal in the compatible voting-centre table."
+    "note": "34,962 formal plus 1,934 informal; 50,245 enrolled. Unchanged from 14:10."
   },
   "tcp": {
-    "as_of": "2026-11-29T11:50:06+11:00",
-    "source": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-2CP-results-by-voting-centre",
+    "as_of": "2026-11-29T15:50:06+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "candidates": [
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "votes": 16841
+        "votes": 17160
       },
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "votes": 17370
+        "votes": 17797
       }
     ],
-    "missing_formal": 0,
+    "missing_formal": null,
     "missing_label": null,
-    "reference_pct_second": 50.77,
-    "note": "Retained 11:50:06 snapshot: 34,211 paired votes plus four miss-sorts; no missing formal votes at that snapshot. Newer 14:10 primary count has 747 additional formal postal votes; their 2CP not verified. Not final pairing or declaration."
+    "reference_pct_second": 50.91,
+    "note": "District summary 15:50 reports 34,957 paired votes, five fewer than formal primaries; centre-level 2CP table remains at 11:50. Missing centre count not established. Not final pairing or declaration."
   },
   "booths": {
-    "as_of": "2026-11-29T14:10:06+11:00",
+    "as_of": "2026-11-29T15:50:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
@@ -214,12 +214,12 @@
         "socialists": 110
       }
     ],
-    "note": "All 16 ordinary centres reverified at 14:10:06; unchanged: 14,186 formal; Labor 3,086, Liberal 4,410, Greens 3,209, Socialists 955."
+    "note": "All 16 ordinary centres reverified at 15:50:06; unchanged: 14,186 formal; Labor 3,086, Liberal 4,410, Greens 3,209, Socialists 955."
   },
   "assessment": {
-    "headline": "Postal additions favour Liberal on primaries; newer 2CP unavailable",
-    "text": "The 747 additional formal postal ballots include Liberal 324 (43.37%), Labor 184 (24.63%), Greens 94 (12.58%). Labor's district-wide primary advantage over Greens widens from 1,013 to 1,103. Ordinary centres unchanged, Greens lead Labor by 123. Retained official 11:50 2CP has Liberal ahead by 529; ABC 13:19 reports 50.8% Liberal, not called, and notes possible Greens overtaking Labor during exclusions. No newer compatible 2CP verified; do not infer transfers from postal primaries. Remaining actual ballots unknown; no declaration.",
-    "as_of": "2026-11-29T14:10:06+11:00",
+    "headline": "Liberal indicative lead widens to 637 votes",
+    "text": "VEC district summary 15:50: Labor 17,160, Liberal 17,797 (50.91%). Relative to 11:50, Labor adds 319 and Liberal 427 paired votes; 746 net additional paired votes against 747 additional formal primaries. This is aggregate count movement, not verified individual transfers. ABC 14:14 reports Liberal ahead 50.9%, not called, and retains possible Greens exclusion pathway. Greens trail Labor by 1,103 district-wide but lead by 123 across ordinary centres. Actual outstanding ballots unknown; no declaration.",
+    "as_of": "2026-11-29T15:50:06+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
