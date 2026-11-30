@@ -1,65 +1,65 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-11-30T13:13:31+11:00",
+  "reviewed_at": "2026-11-30T17:24:29+11:00",
   "status": "partial",
-  "status_note": "Official primary recheck and ordinary booths verified; old 2CP retained as historical only, revised three-candidate totals unavailable; both direct 2CP URL variants returned 404.",
+  "status_note": "Official primary and ordinary booths updated; historical 2CP retained, revised three-candidate totals unavailable. Direct preference endpoint and linked XLS returned 404.",
   "primary": {
-    "as_of": "2026-11-30T12:45:06+11:00",
+    "as_of": "2026-11-30T17:15:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
-    "ballots": 36897,
-    "enrolled_pct": 73.43,
+    "ballots": 36943,
+    "enrolled_pct": 73.53,
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "pct": 36.12,
-        "votes": 12626
+        "pct": 36.11,
+        "votes": 12634
       },
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "pct": 21.87,
-        "votes": 7646
+        "pct": 21.88,
+        "votes": 7653
       },
       {
         "candidate": "Nina Crawley",
         "party": "Greens",
-        "pct": 18.71,
-        "votes": 6542
+        "pct": 18.72,
+        "votes": 6548
       },
       {
         "candidate": "Wayne Hutchinson",
         "party": "One Nation",
-        "pct": 10.08,
-        "votes": 3523
+        "pct": 10.09,
+        "votes": 3529
       },
       {
         "candidate": "Michelle Kennedy",
         "party": "Independent",
-        "pct": 5.95,
-        "votes": 2079
+        "pct": 5.94,
+        "votes": 2077
       },
       {
         "candidate": "Ben Milne",
         "party": "Victorian Socialists",
         "pct": 5.75,
-        "votes": 2010
+        "votes": 2012
       },
       {
         "candidate": "Ren Casonato",
         "party": "Family First",
         "pct": 1.02,
-        "votes": 357
+        "votes": 356
       },
       {
         "candidate": "Dora Bergman",
         "party": "Independent",
-        "pct": 0.51,
-        "votes": 177
+        "pct": 0.5,
+        "votes": 176
       }
     ],
-    "note": "34,960 formal plus 1,937 informal; 50,245 enrolled. Mixed primary and rechecked votes, provisional."
+    "note": "34,985 formal plus 1,958 informal; 50,245 enrolled. Mixed primary and rechecked votes, provisional."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
@@ -82,14 +82,14 @@
     "note": "All reported formal primaries reconciled: 34,957 paired plus five miss-sorts. No missing centre among reported formal votes; outstanding future ballots unknown. Indicative pairing only. VEC indexed notice dated 22:02:45 identifies original pairing as incorrect and announces three-candidate count; no new totals verified. Historical pairing predates recheck and is not compatible with revised primary totals; no new 2CP or 3CP verified."
   },
   "booths": {
-    "as_of": "2026-11-30T13:00:06+11:00",
+    "as_of": "2026-11-30T17:15:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
         "centre": "Banyule",
-        "formal": 1210,
-        "labor": 309,
-        "liberal": 362,
+        "formal": 1207,
+        "labor": 308,
+        "liberal": 360,
         "greens": 272,
         "socialists": 86
       },
@@ -112,8 +112,8 @@
       {
         "centre": "Golf Links",
         "formal": 584,
-        "labor": 132,
-        "liberal": 166,
+        "labor": 130,
+        "liberal": 169,
         "greens": 139,
         "socialists": 36
       },
@@ -167,9 +167,9 @@
       },
       {
         "centre": "Macleod",
-        "formal": 1011,
-        "labor": 250,
-        "liberal": 289,
+        "formal": 1002,
+        "labor": 247,
+        "liberal": 288,
         "greens": 207,
         "socialists": 72
       },
@@ -192,9 +192,9 @@
       {
         "centre": "Streeton",
         "formal": 384,
-        "labor": 81,
-        "liberal": 133,
-        "greens": 82,
+        "labor": 80,
+        "liberal": 134,
+        "greens": 83,
         "socialists": 17
       },
       {
@@ -214,12 +214,12 @@
         "socialists": 110
       }
     ],
-    "note": "All 16 ordinary centres reverified unchanged; 14,186 formal; Labor 3,086, Liberal 4,410, Greens 3,209, Socialists 955. No absent votes reported."
+    "note": "16 ordinary centres; 14,174 formal, Labor 3,079, Liberal 4,411, Greens 3,210, Socialists 955. Reconciled with ordinary totals."
   },
   "assessment": {
-    "headline": "Ivanhoe rechecking underway; three-candidate totals awaited",
-    "text": "VEC 12:45 recheck records Liberal 12,626 (down 3), Labor 7,646 (up 1), Greens 6,542 unchanged; formal votes down 2 and informal up 3, total ballots up 1. Labor leads Greens by 1,104 primaries. Ordinary centres unchanged at 13:00: Greens lead Labor by 123; Labor leads Greens by 923 in early votes and 304 in postal votes. No absent votes reported. ABC 12:02 estimates Liberal 18,540 versus Labor 16,420, a 2,120-vote lead, not an official count or call. VEC indexed notice announces a three-candidate count; direct preference endpoints unavailable and no new totals verified. Old Labor–Liberal pairing retained as historical only. Actual exclusion transfers and remaining ballots unknown; no declaration.",
-    "as_of": "2026-11-30T13:00:06+11:00",
+    "headline": "Rechecked primaries updated; three-candidate count still awaited",
+    "text": "VEC 17:15:06 records 34,985 formal and 36,943 total ballots, up 25 and 46 respectively since 12:45. Labor leads Greens by 1,105 primaries; Greens lead Labor by 131 ordinary votes, but trail by 1,236 across all other reported ballots combined. ABC 16:32 estimates Liberal 18,552 versus Labor 16,433 (2,119 lead), not an official count or call. VEC confirms three-candidate count planned; no revised preference totals verified. Actual exclusion transfers and outstanding ballots unknown; no declaration.",
+    "as_of": "2026-11-30T17:15:06+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
