@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-11-30T17:24:29+11:00",
-  "status": "partial",
-  "status_note": "Official primary and ordinary booths updated; historical 2CP retained, revised three-candidate totals unavailable. Direct preference endpoint and linked XLS returned 404.",
+  "reviewed_at": "2026-11-30T17:38:34+11:00",
+  "status": "retained",
+  "status_note": "Primary and ordinary booths reconfirmed at 17:15:06; ABC estimate unchanged at 16:32. Alternate official 2CP page accessible but dated 29 November 19:10:07, older than retained count; lowercase endpoint and XLS returned 404. No revised three-candidate totals verified.",
   "primary": {
     "as_of": "2026-11-30T17:15:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
