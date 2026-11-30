@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-30T17:38:34+11:00",
-  "status": "ABC Assembly Greens calls reduced from seven to six; Council projections retained, official Council primaries refreshed. Assembly aggregates remain withheld.",
+  "reviewed_at": "2026-11-30T19:37:16+11:00",
+  "status": "ABC Assembly calls updated; Council projections unchanged and official primaries refreshed. Assembly statewide aggregates withheld.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "30 November, 17:35 AEDT",
+      "as_of": "30 November, 19:10 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 58
+          "seats": 62
         },
         {
           "party": "Labor",
@@ -17,7 +17,7 @@
         },
         {
           "party": "Greens",
-          "seats": 6
+          "seats": 7
         },
         {
           "party": "One Nation",
@@ -25,10 +25,10 @@
         },
         {
           "party": "Unallocated",
-          "seats": 21
+          "seats": 16
         }
       ],
-      "note": "ABC 73.7% counted; one fewer Greens call than retained 17:02 snapshot. District responsible not established; calls, not declarations.",
+      "note": "ABC 73.6% counted; 62 Coalition, seven Greens, three Labor, 16 in doubt. Media calls, not declarations. Compared with 17:35: Coalition +4, Greens +1.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -59,7 +59,7 @@
           "vote": 3.93
         }
       ],
-      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld.",
+      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
@@ -67,11 +67,11 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "30 November, 17:30:15 AEDT",
+      "as_of": "30 November, 19:30:15 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 32.39
+          "vote": 32.42
         },
         {
           "party": "Labor",
@@ -79,18 +79,18 @@
         },
         {
           "party": "Greens",
-          "vote": 16.04
+          "vote": 15.99
         },
         {
           "party": "One Nation",
-          "vote": 21.55
+          "vote": 21.57
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.72
+          "vote": 3.71
         }
       ],
-      "note": "1,223,097 ballots; 25.88% of enrolment; 1,176,360 formal, 46,737 informal. Selected parties; Coalition combined from exact counts. No regions declared.",
+      "note": "1,232,014 ballots; 26.06% of enrolment; 1,185,150 formal, 46,864 informal. Selected parties; Coalition combined from exact counts. No regions declared.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
@@ -98,7 +98,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "30 November, 17:00 AEDT",
+      "as_of": "30 November, 19:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -125,7 +125,7 @@
           "seats": 6
         }
       ],
-      "note": "25.9% counted. Coalition 12 won + 2 likely; One Nation 5 + 3; Greens 5 + 1; Labor 5 + 1. Six unresolved. ABC projections, not declarations.",
+      "note": "26.0% counted. Coalition 12 won + 2 likely; One Nation 5 + 3; Greens 5 + 1; Labor 5 + 1. Six unresolved. ABC projections, not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
@@ -133,6 +133,34 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Evening count: five additional Assembly calls",
+      "text": "ABC 19:10 calls 62 Coalition, seven Greens and three Labor, leaving 16 unresolved. Greens recover the aggregate call withdrawn earlier; the specific district is not established. Council 19:00 remains 14 Coalition, eight One Nation, six Labor and six Greens won or likely. VEC 19:30 adds 8,790 formal Council votes; Labor leads Greens by 10,414. Northern Metropolitan at 19:15 has Greens 25.28%, Victorian Socialists 10.00% and Labor 19.64%; two positions remain unresolved. Combined shares do not establish preference flows. No district or region declared in the retrieved statewide pages.",
+      "sources": [
+        {
+          "label": "ABC election results",
+          "url": "https://www.abc.net.au/news/elections/vic-election-2026"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
+        },
+        {
+          "label": "VEC Northern Metropolitan",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results",
+          "as_of": "30 November 19:15:09 AEDT"
+        }
+      ]
+    },
     {
       "kind": "risk",
       "title": "ABC withdraws one Greens Assembly call in aggregate",
