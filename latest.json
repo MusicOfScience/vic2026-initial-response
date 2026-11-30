@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-30T19:37:16+11:00",
-  "status": "ABC Assembly calls updated; Council projections unchanged and official primaries refreshed. Assembly statewide aggregates withheld.",
+  "reviewed_at": "2026-11-30T21:43:48+11:00",
+  "status": "Assembly calls and Council primary votes updated; Council won/likely split revised. Assembly statewide aggregates remain withheld.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "30 November, 19:10 AEDT",
+      "as_of": "30 November, 21:03 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 62
+          "seats": 63
         },
         {
           "party": "Labor",
@@ -21,14 +21,14 @@
         },
         {
           "party": "One Nation",
-          "seats": 0
+          "seats": 1
         },
         {
           "party": "Unallocated",
-          "seats": 16
+          "seats": 14
         }
       ],
-      "note": "ABC 73.6% counted; 62 Coalition, seven Greens, three Labor, 16 in doubt. Media calls, not declarations. Compared with 17:35: Coalition +4, Greens +1.",
+      "note": "ABC 73.6% counted; 63 Coalition, seven Greens, three Labor, one One Nation (Lara), 14 in doubt. Media calls, not declarations.",
       "source": {
         "label": "ABC election results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026"
@@ -59,7 +59,7 @@
           "vote": 3.93
         }
       ],
-      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared.",
+      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared. VEC 21:25:35 confirms aggregates still withheld; 0/88 declared.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
@@ -67,30 +67,30 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "30 November, 19:30:15 AEDT",
+      "as_of": "30 November, 21:25:35 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 32.42
+          "vote": 32.53
         },
         {
           "party": "Labor",
-          "vote": 16.86
+          "vote": 16.84
         },
         {
           "party": "Greens",
-          "vote": 15.99
+          "vote": 15.95
         },
         {
           "party": "One Nation",
-          "vote": 21.57
+          "vote": 21.55
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.71
+          "vote": 3.7
         }
       ],
-      "note": "1,232,014 ballots; 26.06% of enrolment; 1,185,150 formal, 46,864 informal. Selected parties; Coalition combined from exact counts. No regions declared.",
+      "note": "1,236,460 ballots; 26.16% of enrolment; 1,189,560 formal, 46,900 informal. Selected parties; shares of formal votes. 0/8 regions declared.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
@@ -98,7 +98,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "30 November, 19:00 AEDT",
+      "as_of": "30 November, 21:25 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -125,7 +125,7 @@
           "seats": 6
         }
       ],
-      "note": "26.0% counted. Coalition 12 won + 2 likely; One Nation 5 + 3; Greens 5 + 1; Labor 5 + 1. Six unresolved. ABC projections, not declarations.",
+      "note": "26.1% counted. Coalition 12 won + 2 likely; One Nation 6 + 2; Greens 5 + 1; Labor 5 + 1. Six unresolved. ABC projections, not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
@@ -133,6 +133,29 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "One Nation's first Assembly call: Lara",
+      "text": "ABC 21:03 calls Lara for One Nation and reports 63 Coalition, seven Greens, three Labor and one One Nation, with 14 unresolved. Labor needs four more additional seats than the Greens to tie their current called-seat totals. Council 21:25 upgrades one One Nation likely seat to won, leaving its combined eight unchanged. Coalition and One Nation together remain on 22 won or likely; no alliance or final majority is established. VEC Council adds 4,410 formal votes; Labor leads Greens by 10,649. No official declarations in either chamber at 21:25:35.",
+      "sources": [
+        {
+          "label": "ABC election results",
+          "url": "https://www.abc.net.au/news/elections/vic-election-2026"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Evening count: five additional Assembly calls",
