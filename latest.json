@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-30T21:43:48+11:00",
-  "status": "Assembly calls and Council primary votes updated; Council won/likely split revised. Assembly statewide aggregates remain withheld.",
+  "reviewed_at": "2026-11-30T23:29:13+11:00",
+  "status": "Statewide numerical snapshots retained; ABC Council same-timestamp revision separately documented, and new Ivanhoe indicative 3CP evidence verified.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -133,6 +133,28 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Ivanhoe indicative three-candidate count published; Council projection revised",
+      "text": "VEC Ivanhoe 21:25:27 publishes 7,763 indicative three-candidate votes: Liberal 3,472, Greens 2,199, Labor 2,092. Greens lead Labor by 107 within this subset only. ABC 22:24 models Liberal versus Greens at 53.6–46.4, not an observed final pairing. ABC Council page now displays 14 Coalition, nine One Nation, six Greens and six Labor with five unresolved, but its numerical timestamp remains 21:25, identical to the retained snapshot; the 22:01 commentary corroborates nine One Nation as a projection. Retained chamber rows are not overwritten because a newer numerical observation time is not established. VEC statewide counts unchanged in retrieved pages.",
+      "sources": [
+        {
+          "label": "VEC Ivanhoe",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+          "as_of": "2026-11-30T21:25:27+11:00"
+        },
+        {
+          "label": "ABC Ivanhoe",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
+          "as_of": "2026-11-30T22:24:00+11:00"
+        },
+        {
+          "label": "ABC Council commentary",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-11-30T22:01:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "One Nation's first Assembly call: Lara",
