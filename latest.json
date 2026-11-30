@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-01T01:16:34+11:00",
-  "status": "ABC Assembly 22:24 confirms unchanged calls; VEC statewide counts and Council numerical snapshot retained. Overnight review found no new seat changes.",
+  "reviewed_at": "2026-12-01T04:00:32+11:00",
+  "status": "04:00 AEDT review: no newer verified numerical observation. ABC Assembly 22:24 and VEC statewide 21:25:35 unchanged; Council revised projection remains documented separately because its numerical timestamp has not advanced.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
