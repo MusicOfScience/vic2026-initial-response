@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-11-30T21:43:48+11:00",
+  "reviewed_at": "2026-11-30T23:29:13+11:00",
   "status": "partial",
-  "status_note": "Primary and booths refreshed; both direct 2CP variants and XLS returned 404. Historical pairing retained; ABC 20:03 estimate updated in assessment.",
+  "status_note": "Primary values and ordinary booths unchanged; official primary timestamp advanced to 21:25:27. VEC now publishes indicative 3CP subset; historical 2CP retained explicitly as superseded. ABC estimate revised at 22:24. Direct 2CP and primary XLS unavailable.",
   "primary": {
-    "as_of": "2026-11-30T21:00:06+11:00",
+    "as_of": "2026-11-30T21:25:27+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "ballots": 36942,
     "enrolled_pct": 73.52,
@@ -79,7 +79,7 @@
     "missing_formal": null,
     "missing_label": null,
     "reference_pct_second": 50.91,
-    "note": "All reported formal primaries reconciled: 34,957 paired plus five miss-sorts. No missing centre among reported formal votes; outstanding future ballots unknown. Indicative pairing only. VEC indexed notice dated 22:02:45 identifies original pairing as incorrect and announces three-candidate count; no new totals verified. Historical pairing predates recheck and is not compatible with revised primary totals; no new 2CP or 3CP verified."
+    "note": "All reported formal primaries reconciled: 34,957 paired plus five miss-sorts. No missing centre among reported formal votes; outstanding future ballots unknown. Indicative pairing only. VEC indexed notice dated 22:02:45 identifies original pairing as incorrect and announces three-candidate count; no new totals verified. Historical pairing predates recheck and is not compatible with revised primary totals; no new 2CP or 3CP verified. VEC 21:25:27 explicitly replaces this pairing with indicative 3CP; do not use historical 2CP as current."
   },
   "booths": {
     "as_of": "2026-11-30T21:25:27+11:00",
@@ -217,15 +217,13 @@
     "note": "16 ordinary centres; 14,158 formal, Labor 3,076, Liberal 4,407, Greens 3,210, Socialists 953. Reconciled with reported ordinary totals."
   },
   "assessment": {
-    "headline": "Late recheck: Labor–Greens gap narrows by three",
-    "text": "VEC 21:00 records 34,969 formal and 36,942 total ballots, nine fewer formal and one fewer total than 19:30. Labor leads Greens by 1,102 primaries; Greens lead by 134 ordinary votes but trail by 1,236 elsewhere (21:25 booth table reconciles to district totals). ABC 20:03 estimates Liberal 18,542 versus Labor 16,427, a 2,115-vote advantage, not a call or observed preference count. ABC notes Greens could overtake Labor on preferences; no revised three-candidate totals or actual transfer rates verified. No declaration.",
-    "as_of": "2026-11-30T21:25:27+11:00",
+    "headline": "First official 3CP subset: Greens ahead of Labor by 107",
+    "text": "VEC 21:25:27 reports indicative 3CP Liberal 3,472 (44.72%), Greens 2,199 (28.33%), Labor 2,092 (26.95%), total 7,763. Within this subset original primaries were Liberal 2,747, Greens 1,457, Labor 1,860; transfers from other candidates total 1,699: Liberal 725, Greens 742, Labor 232. Greens reverse a 403-vote primary deficit to Labor into a 107-vote lead in this subset. Only 22.2% of currently reported formal votes are represented in this 3CP; the remaining 27,206 formal votes are not represented in these published totals, not necessarily uncounted ballots. District primary gap remains Labor +1,102; ordinary booths Greens +134. ABC 22:24 changes its modelled pairing to Liberal 18,728 versus Greens 16,241 (53.6–46.4), not an observed 2CP or call. No declaration or final exclusion order established.",
+    "as_of": "2026-11-30T22:24:00+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
-      "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-2CP-results-by-voting-centre",
-      "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
-      "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-2CP-results-by-voting-centre"
+      "https://www.abc.net.au/news/elections/vic/2026/guide/ivan"
     ]
   }
 }
