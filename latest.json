@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-30T23:29:13+11:00",
-  "status": "Statewide numerical snapshots retained; ABC Council same-timestamp revision separately documented, and new Ivanhoe indicative 3CP evidence verified.",
+  "reviewed_at": "2026-12-01T01:16:34+11:00",
+  "status": "ABC Assembly 22:24 confirms unchanged calls; VEC statewide counts and Council numerical snapshot retained. Overnight review found no new seat changes.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "30 November, 21:03 AEDT",
+      "as_of": "30 November, 22:24 AEDT",
       "rows": [
         {
           "party": "Coalition",
