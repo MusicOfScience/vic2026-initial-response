@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-01T23:09:04+11:00",
-  "status": "23:09 AEDT: ABC Assembly observation advanced to 21:03 with unchanged seat allocation; VEC and Council snapshots reconfirmed, historical cumulative Assembly primaries retained.",
+  "reviewed_at": "2026-12-02T02:29:23+11:00",
+  "status": "02:29 AEDT 2 December: retained snapshots; VEC 21:00 and ABC Assembly 21:03 on 1 December reconfirmed. No newer verified numerical observation. Assembly recheck figures are not cumulative turnout.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
