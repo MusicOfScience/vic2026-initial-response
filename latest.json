@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-01T14:20:18+11:00",
-  "status": "14:20 AEDT: Council primaries advanced; ABC allocations unchanged at newer observations. Assembly cumulative primary snapshot retained separately from recheck progress.",
+  "reviewed_at": "2026-12-01T14:33:40+11:00",
+  "status": "14:33 AEDT: newer ABC party totals add three Coalition calls; VEC and Council snapshots reconfirmed without newer observations.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "1 December, 11:39 AEDT",
+      "as_of": "1 December, 14:02 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 63
+          "seats": 66
         },
         {
           "party": "Labor",
@@ -25,13 +25,14 @@
         },
         {
           "party": "Unallocated",
-          "seats": 13
+          "seats": 10
         }
       ],
-      "note": "ABC 73.5% counted; 63 Coalition, 8 Greens, 3 Labor, 1 One Nation, 13 unresolved. Media calls, not declarations; rechecks may affect reported count progress.",
+      "note": "ABC party totals 73.6% counted; media calls, not declarations. Three additional Coalition calls compared with 11:39. Main results page still shows older observation.",
       "source": {
-        "label": "ABC election results",
-        "url": "https://www.abc.net.au/news/elections/vic/2026/results"
+        "label": "ABC party totals",
+        "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+        "as_of": "2026-12-01T14:02:00+11:00"
       }
     },
     {
@@ -133,6 +134,30 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Three additional Coalition calls narrow unresolved Assembly field",
+      "text": "ABC party totals at 14:02 show 66 Coalition, eight Greens, three Labor and one One Nation, leaving ten unresolved. Labor needs five more net calls than Greens to tie. ABC reports Greens statewide primary share 14.5%, up 3 points, but Ivanhoe's Greens primary swing is negative (0.6 points), illustrating geographical variation. Council projection and VEC counts unchanged at retrieved observation times. No official declarations in either chamber.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-01T14:02:00+11:00"
+        },
+        {
+          "label": "ABC Ivanhoe",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Council count expands; opposition assessments diverge",
