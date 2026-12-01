@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-01T14:20:18+11:00",
+  "reviewed_at": "2026-12-01T14:33:40+11:00",
   "status": "partial",
-  "status_note": "14:20 AEDT: VEC district 14:15:07 shows one fewer Liberal and one more Greens primary, total unchanged. Ordinary booths unchanged; historical 2CP endpoint 404. Official indicative 3CP unchanged.",
+  "status_note": "14:33 AEDT: district 14:15:07 and ABC 13:02 unchanged; ordinary booths reconfirmed at 14:00:08; historical 2CP endpoint returns 404; indicative 3CP unchanged.",
   "primary": {
     "as_of": "2026-12-01T14:15:07+11:00",
-    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "ballots": 37423,
     "enrolled_pct": 74.48,
     "rows": [
@@ -82,7 +82,7 @@
     "note": "All reported formal primaries reconciled: 34,957 paired plus five miss-sorts. No missing centre among reported formal votes; outstanding future ballots unknown. Indicative pairing only. VEC indexed notice dated 22:02:45 identifies original pairing as incorrect and announces three-candidate count; no new totals verified. Historical pairing predates recheck and is not compatible with revised primary totals; no new 2CP or 3CP verified. VEC 21:25:27 explicitly replaces this pairing with indicative 3CP; do not use historical 2CP as current."
   },
   "booths": {
-    "as_of": "2026-12-01T11:30:07+11:00",
+    "as_of": "2026-12-01T14:00:08+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
