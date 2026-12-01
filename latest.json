@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-01T17:32:46+11:00",
-  "status": "17:32 AEDT: Council primary count advances; ABC allocations unchanged at newer observations; historical Assembly cumulative snapshot retained.",
+  "reviewed_at": "2026-12-01T22:18:33+11:00",
+  "status": "22:18 AEDT: Assembly ABC calls and Council count updated; historical cumulative Assembly primaries retained separately.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "1 December, 17:02:00 AEDT",
+      "as_of": "1 December, 18:32:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 66
+          "seats": 67
         },
         {
           "party": "Labor",
@@ -25,14 +25,14 @@
         },
         {
           "party": "Unallocated",
-          "seats": 10
+          "seats": 9
         }
       ],
-      "note": "ABC 73.9% counted; media calls, not declarations. Allocation unchanged.",
+      "note": "ABC 74.5% counted; media calls, not declarations. One additional Coalition call.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-01T17:02:00+11:00"
+        "as_of": "2026-12-01T18:32:00+11:00"
       }
     },
     {
@@ -60,7 +60,7 @@
           "vote": 3.93
         }
       ],
-      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared. VEC 21:25:35 confirms aggregates still withheld; 0/88 declared. VEC 1 December 10:30:16 still withholds aggregates; 0/88 declared. VEC 1 December 11:30:16 now explicitly reports recheck-only progress (967,741 ballots, 920,326 formal), not a comparable cumulative count; historical primary snapshot retained. 0/88 declared. VEC 14:15:16 recheck progress: 1,226,034 ballots (25.94% enrolled), 1,164,834 formal and 61,200 informal; 0/88 declared. VEC 16:00:17 recheck-only progress: 1,470,980 ballots (31.12% enrolled), 1,397,485 formal, 73,495 informal; 0/88 declared. VEC 17:00:17 recheck-only progress: 1,700,466 ballots (35.97% enrolled), 1,614,345 formal, 86,121 informal; 0/88 declared.",
+      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared. VEC 21:25:35 confirms aggregates still withheld; 0/88 declared. VEC 1 December 10:30:16 still withholds aggregates; 0/88 declared. VEC 1 December 11:30:16 now explicitly reports recheck-only progress (967,741 ballots, 920,326 formal), not a comparable cumulative count; historical primary snapshot retained. 0/88 declared. VEC 14:15:16 recheck progress: 1,226,034 ballots (25.94% enrolled), 1,164,834 formal and 61,200 informal; 0/88 declared. VEC 16:00:17 recheck-only progress: 1,470,980 ballots (31.12% enrolled), 1,397,485 formal, 73,495 informal; 0/88 declared. VEC 17:00:17 recheck-only progress: 1,700,466 ballots (35.97% enrolled), 1,614,345 formal, 86,121 informal; 0/88 declared. VEC 21:00:16 recheck progress: 1,981,404 ballots (41.92% enrolled), 1,878,765 formal and 102,639 informal; 0/88 declared. Historical cumulative snapshot retained.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
@@ -68,39 +68,39 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "1 December, 17:15:16 AEDT",
+      "as_of": "1 December, 21:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 32.95
+          "vote": 33.14
         },
         {
           "party": "Labor",
-          "vote": 16.89
+          "vote": 16.92
         },
         {
           "party": "Greens",
-          "vote": 15.7
+          "vote": 15.63
         },
         {
           "party": "One Nation",
-          "vote": 21.47
+          "vote": 21.36
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.63
+          "vote": 3.62
         }
       ],
-      "note": "1,287,917 ballots; 27.25% of enrolment; 1,240,249 formal, 47,668 informal. Selected parties; shares of formal votes. 0/8 regions declared.",
+      "note": "1,322,169 ballots; 27.97% of enrolment; 1,273,870 formal, 48,299 informal. Selected parties; shares of formal votes. 0/8 regions declared.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-01T17:15:16+11:00"
+        "as_of": "2026-12-01T21:00:16+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "1 December, 17:00:00 AEDT",
+      "as_of": "1 December, 21:00:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -127,15 +127,47 @@
           "seats": 5
         }
       ],
-      "note": "ABC 27.2% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
+      "note": "ABC 28.0% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-01T17:00:00+11:00"
+        "as_of": "2026-12-01T21:00:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Evening count: Coalition adds a call; Ivanhoe preference contest tightens",
+      "text": "ABC 18:32 calls 67 Coalition seats, leaving nine unresolved; Labor still needs six more net calls than Greens to overtake them. Council adds 33,621 formal votes since 17:15; Labor leads Greens by 16,332, up 1,629. ABC Council projection unchanged: Coalition and One Nation total 23 won or likely, but no agreement is established. ABC identifies possible Labor losses of all representation in Eastern and Northern Victoria regions and a possible Victorian Socialists seat in Northern Metropolitan. VEC 21:00 reports no declarations. Ivanhoe's expanded indicative 3CP favours Greens over Labor by 835 within 30,599 ballots; ABC estimates Liberal ahead by 1,627, not a final result.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-01T18:32:00+11:00"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-01T21:00:16+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-01T21:00:00+11:00"
+        },
+        {
+          "label": "VEC Ivanhoe",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+          "as_of": "2026-12-01T21:00:07+11:00"
+        },
+        {
+          "label": "ABC Ivanhoe",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
+          "as_of": "2026-12-01T18:32:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Council count advances; opposition appointment remains parliamentary",
