@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-02T02:29:23+11:00",
-  "status": "02:29 AEDT 2 December: retained snapshots; VEC 21:00 and ABC Assembly 21:03 on 1 December reconfirmed. No newer verified numerical observation. Assembly recheck figures are not cumulative turnout.",
+  "reviewed_at": "2026-12-02T03:09:05+11:00",
+  "status": "03:09 AEDT 2 December: retained snapshots. VEC statewide 21:00:16 and ABC Council 21:00 on 1 December reconfirmed; retrieved ABC Assembly 18:32 is older than retained 21:03. No newer verified numerical observation. Assembly recheck is not cumulative turnout.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
