@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-03T04:52:33+11:00",
-  "status": "3 December 04:52 AEDT: retained snapshots. VEC 2 December 21:00 statewide counts and ABC Council 21:00 reconfirmed; ABC overall Assembly 21:02 reconfirmed, party totals page 19:02 older. No newer verified counts or declarations.",
+  "reviewed_at": "2026-12-03T07:39:13+11:00",
+  "status": "3 December 07:39 AEDT: retained snapshots; VEC statewide 2 December 21:00 and ABC Assembly 21:02 / Council 21:00 reconfirmed. No newer verified figures or declarations.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -136,6 +136,22 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Revised indicative pairings explain count uncertainty",
+      "text": "Guardian reporting on 3 December identifies 22 revised indicative pairings and two three-candidate counts. A changed pairing is not itself a changed vote or declaration. The retained ABC seat allocations remain unchanged; opposition status and Council negotiations remain contingent on unresolved seats.",
+      "sources": [
+        {
+          "label": "Guardian, 3 December",
+          "url": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results"
+        },
+        {
+          "label": "ABC Assembly",
+          "url": "https://www.abc.net.au/news/elections/vic-election-2026",
+          "as_of": "2026-12-02T21:02:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Late-night review: geographical contrast in Greens gains",
