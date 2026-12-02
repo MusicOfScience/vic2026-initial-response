@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-02T22:06:08+11:00",
-  "status": "22:06 AEDT: updated Council primaries and confirmed unchanged ABC allocations; Assembly cumulative primary snapshot retained during recheck.",
+  "reviewed_at": "2026-12-02T23:35:42+11:00",
+  "status": "23:35 AEDT: retained last verified snapshots. VEC 21:00 counts reconfirmed; ABC Assembly page returned older 13:17 observation; no newer timestamp-verified Council allocation established.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -136,6 +136,37 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Late-night review: geographical contrast in Greens gains",
+      "text": "ABC Preston at 19:02 calls a Greens gain with 19.9% first preferences and 56.8% in its preference count; Melbourne at 17:32 records a Greens retention with 37.9% first preferences and 63.7% in its preference estimate against Liberal. These distinct district observations illustrate different routes to representation, not voter-level transfer evidence. Guardian reporting on 2 December projects nine Greens and four Labor seats; this separate assessment is not merged with ABC statewide calls. VEC 21:00 confirms zero declarations in both chambers.",
+      "sources": [
+        {
+          "label": "ABC Preston",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/pres",
+          "as_of": "2026-12-02T19:02:00+11:00"
+        },
+        {
+          "label": "ABC Melbourne",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/melb",
+          "as_of": "2026-12-02T17:32:00+11:00"
+        },
+        {
+          "label": "Guardian reporting",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/02/who-is-ellen-sandell-the-climate-activist-set-to-become-first-greens-opposition-leader-in-victoria"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-02T21:00:15+11:00"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-02T21:00:15+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Expanded Ivanhoe three-candidate count strengthens Greens position against Labor",
