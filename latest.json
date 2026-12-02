@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-03T04:04:47+11:00",
-  "status": "3 December 04:04 AEDT: retained snapshots. VEC 2 December 21:00 statewide observations and ABC Council 21:00 reconfirmed; ABC Assembly 19:02 retrieval older than retained 21:02. No newer verified counts or declarations.",
+  "reviewed_at": "2026-12-03T04:52:33+11:00",
+  "status": "3 December 04:52 AEDT: retained snapshots. VEC 2 December 21:00 statewide counts and ABC Council 21:00 reconfirmed; ABC overall Assembly 21:02 reconfirmed, party totals page 19:02 older. No newer verified counts or declarations.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
