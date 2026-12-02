@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-02T10:09:20+11:00",
-  "status": "10:09 AEDT 2 December: fresh morning observations; ABC seat allocations unchanged. Assembly cumulative primary snapshot retained; VEC recheck is not cumulative turnout.",
+  "reviewed_at": "2026-12-02T13:12:38+11:00",
+  "status": "13:12 AEDT: ABC allocations unchanged; VEC recheck advances; Council primary snapshot retained pending full party-table validation.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "2 December, 09:47:00 AEDT",
+      "as_of": "2 December, 13:05:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -28,11 +28,11 @@
           "seats": 9
         }
       ],
-      "note": "ABC 75.0% counted; unchanged media calls, not declarations.",
+      "note": "ABC 76.1% counted; unchanged media calls, not declarations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-02T09:47:00+11:00"
+        "as_of": "2026-12-02T13:05:00+11:00"
       }
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "2 December, 09:15:00 AEDT",
+      "as_of": "2 December, 12:30:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -127,15 +127,47 @@
           "seats": 5
         }
       ],
-      "note": "ABC 28.1% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
+      "note": "ABC 28.9% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-02T09:15:00+11:00"
+        "as_of": "2026-12-02T12:30:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Ivanhoe estimate narrows; statewide calls unchanged",
+      "text": "ABC at 13:05 retains 67 Coalition, eight Greens, three Labor and one One Nation calls. Council at 12:30 retains 14 Coalition, nine One Nation, six Greens and six Labor won or likely. VEC at 13:00 records 2,290,878 formal and 126,291 informal Assembly rechecked ballots (51.14% of enrolment), not cumulative turnout; zero declarations. Council at 12:45 records 1,322,016 formal and 49,333 informal ballots, zero regions declared. ABC Ivanhoe at 12:32 estimates Liberal ahead by 845, down from 1,627; ABC considers Labor exclusion likely but the final distribution is outstanding.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-02T13:05:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-02T12:30:00+11:00"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-02T13:00:18+11:00"
+        },
+        {
+          "label": "VEC region count",
+          "url": "https://vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-02T12:45:16+11:00"
+        },
+        {
+          "label": "ABC Ivanhoe",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
+          "as_of": "2026-12-02T12:32:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Morning counting resumes; seat allocations unchanged",
