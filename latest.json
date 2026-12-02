@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-03T07:39:13+11:00",
-  "status": "3 December 07:39 AEDT: retained snapshots; VEC statewide 2 December 21:00 and ABC Assembly 21:02 / Council 21:00 reconfirmed. No newer verified figures or declarations.",
+  "reviewed_at": "2026-12-03T09:02:51+11:00",
+  "status": "3 December 09:02 AEDT: VEC Council 09:00 publication unchanged numerically; Assembly recheck and ABC allocations retained from 2 December evening. No new declarations verified.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "2 December, 21:00:15 AEDT",
+      "as_of": "3 December, 09:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -91,11 +91,11 @@
           "vote": 3.58
         }
       ],
-      "note": "1,477,702 ballots; 31.26% of enrolment; 1,426,405 formal, 51,297 informal. Selected parties; shares of formal votes. 0/8 regions declared.",
+      "note": "1,477,702 ballots; 31.26% of enrolment; 1,426,405 formal, 51,297 informal. Selected parties; shares of formal votes. 0/8 regions declared. Morning publication unchanged numerically.",
       "source": {
         "label": "VEC region count",
         "url": "https://vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-02T21:00:15+11:00"
+        "as_of": "2026-12-03T09:00:16+11:00"
       }
     },
     {
