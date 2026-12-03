@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-04T03:40:59+11:00",
+  "reviewed_at": "2026-12-04T04:47:08+11:00",
   "status": "retained",
-  "status_note": "Overnight review: VEC booth table 3 December 21:00:08 reconfirms district totals; ABC 17:32 estimate unchanged. Older district observations rejected; historical 2CP inaccessible. Source timestamps retained.",
+  "status_note": "Overnight review: official district and booth publications at 3 December 21:00:08 reconfirm retained totals; ABC 17:32 estimate unchanged. Historical 2CP inaccessible. No new verified distribution or declaration.",
   "primary": {
     "as_of": "2026-12-03T21:00:08+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
