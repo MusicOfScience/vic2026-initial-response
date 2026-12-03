@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-04T00:22:28+11:00",
-  "status": "Retained: overnight review found no newer verified results. VEC Council publication at 21:00 on 3 December matches retained timestamp; older Assembly and ABC observations rejected. Source timestamps preserved.",
+  "reviewed_at": "2026-12-04T00:56:09+11:00",
+  "status": "Reviewed overnight: ABC Council 21:00 confirms unchanged projections; ABC Assembly 21:02 unchanged. Older VEC observations rejected; no new numerical results verified.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -109,7 +109,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "3 December, 20:45 AEDT",
+      "as_of": "3 December, 21:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -140,7 +140,7 @@
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-03T20:45:00+11:00"
+        "as_of": "2026-12-03T21:00:00+11:00"
       }
     }
   ],
