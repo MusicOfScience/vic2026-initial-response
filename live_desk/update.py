@@ -197,13 +197,13 @@ def sections(get):
         links = [a.attrs["href"] for a in page.find("a") if a.text() == "3CP results by voting centre"]
         # The official distribution, if present, supersedes all indicative counts.
         if list(page.find(**{"data-results-section": "distribution-of-preferences"})):
-            primary, _ = vec.ivanhoe(body)
+            primary = vec.ivanhoe(body)
             if primary["phase"] == "final":
                 return vec.preference_count(body, primary)
         if links:
             url = vec.workbook_url(one(links))
             return vec.three_cp(retrieve(url), url)
-        primary, _ = vec.ivanhoe(body)
+        primary = vec.ivanhoe(body)
         return vec.preference_count(body, primary)
 
     return [
@@ -211,7 +211,7 @@ def sections(get):
         Section("vec_council", "VEC Council", lambda: vec.statewide(retrieve(vec.COUNCIL), "Council")),
         Section("abc_assembly", "ABC Assembly", lambda: abc.assembly(retrieve(abc.ASSEMBLY))),
         Section("abc_council", "ABC Council", lambda: abc.council(retrieve(abc.COUNCIL))),
-        Section("ivanhoe_primary", "VEC first preferences", lambda: vec.ivanhoe(retrieve(vec.IVANHOE))[0]),
+        Section("ivanhoe_primary", "VEC first preferences", lambda: vec.ivanhoe(retrieve(vec.IVANHOE))),
         Section("ivanhoe_booths", "VEC ordinary centres", lambda: vec.booths(retrieve(vec.BOOTHS))),
         Section("ivanhoe_preference", "VEC preference count", preferences),
         Section("abc_ivanhoe", "ABC estimate", lambda: abc.ivanhoe(retrieve(abc.IVANHOE))),

@@ -168,6 +168,40 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(updated["ballots"]["formal"], original["ballots"]["formal"] - 1)
         self.assertEqual(self.statuses()["ivanhoe_primary"], "updated")
 
+    def test_same_timestamp_change_requires_manual_correction(self):
+        self.run_review()
+        original = self.read("latest.json")["chambers"]
+        def corrected(url):
+            raw = body(url)
+            return raw.replace(b'"seatsWon": 58', b'"seatsWon": 59') if url == abc.ASSEMBLY else raw
+        self.run_review(corrected, hour=17)
+        self.assertEqual(self.statuses()["abc_assembly"], "validation_failure")
+        self.assertEqual(self.read("latest.json")["chambers"], original)
+        self.run_review(corrected, hour=18, correction=True)
+        self.assertEqual(self.statuses()["abc_assembly"], "updated")
+        self.assertEqual(self.read("latest.json")["chambers"][0]["rows"][0]["seats"], 70)
+
+    def test_official_distribution_supersedes_indicative_count(self):
+        self.run_review()
+        final = body(vec.IVANHOE).replace(b"14:15:07", b"15:15:07")
+        begin = final.index(b"<h3>Successful candidate</h3>")
+        end = final.index(b"</p>", begin) + len(b"</p>")
+        final = final[:begin] + b"<h3>Elected member</h3><p>LOPEZ RIOS, Oscar</p>" + final[end:]
+        formal_distribution = b"""
+        <div><h3 data-results-section="distribution-of-preferences">Preference distribution results</h3>
+        <table><tr><th>Candidate</th><th>Party</th><th>Votes after distribution</th><th>% votes</th></tr>
+        <tr><td>LOPEZ RIOS, Oscar</td><td>Liberal</td><td>19,583</td><td>51.23%</td></tr>
+        <tr><td>CRAWLEY, Nina</td><td>The Greens</td><td>18,644</td><td>48.77%</td></tr></table></div>
+        """
+        final += formal_distribution
+        self.run_review(lambda url: final if url == vec.IVANHOE else body(url), hour=17)
+        result = self.read("ivanhoe-latest.json")
+        state = self.read(STATE)
+        self.assertEqual(state["observations"]["ivanhoe_primary"]["winner"], "Oscar Lopez Rios")
+        self.assertEqual(state["observations"]["ivanhoe_preference"]["kind"], "final_distribution")
+        self.assertEqual(len(result["tcp"]["candidates"]), 2)
+        self.assertFalse(state["final"])
+
     def test_changed_pairing_uses_only_new_counts(self):
         raw = body(vec.IVANHOE)
         new_pair = b"""

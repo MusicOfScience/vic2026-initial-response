@@ -127,11 +127,10 @@ def ivanhoe(body):
                       for raw, *_ in results if candidate(raw) == row["candidate"])]
     require(not final_label or len(winners) == 1 and ballots["formal"] > 0,
             "final Ivanhoe result lacks an identifiable successful candidate")
-    links = [a.attrs["href"] for a in page.find("a") if a.text() == "3CP results by voting centre"]
     return {"as_of": as_of, "source": IVANHOE, "ballots": ballots,
             "phase": "final" if final_label else "mixed" if "mix of primary and rechecked" in page.text() else "primary",
             "winner": winners[0] if final_label else None,
-            "rows": sorted(entries, key=lambda row: (-row["votes"], row["candidate"]))}, links
+            "rows": sorted(entries, key=lambda row: (-row["votes"], row["candidate"]))}
 
 
 def ivanhoe_stats(stat_panel):

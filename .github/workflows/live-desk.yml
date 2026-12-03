@@ -19,7 +19,7 @@ jobs:
   test:
     if: github.event_name == 'pull_request' || github.ref_name != github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,6 +28,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - name: Exercise public sources without publishing
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          scratch="$(mktemp -d)"
+          cp latest.json ivanhoe-latest.json "$scratch/"
+          if [[ -f live-snapshots.json ]]; then cp live-snapshots.json "$scratch/"; fi
+          python -m live_desk.update --directory "$scratch"
 
   publish:
     if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
