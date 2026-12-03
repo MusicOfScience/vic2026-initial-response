@@ -2,6 +2,13 @@ name: Election desk
 
 on:
   pull_request:
+    paths:
+      - '.github/workflows/election-desk.yml'
+      - 'election/**'
+      - 'tests/**'
+      - 'latest.json'
+      - 'ivanhoe-latest.json'
+      - 'election-snapshots.json'
   schedule:
     - cron: '12 8-22 * * *'
       timezone: Australia/Melbourne
@@ -25,12 +32,15 @@ env:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -v
+      - name: Exercise live sources without publishing
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: python3 -m election.review --output "$RUNNER_TEMP/election-review"
 
   review:
     if: github.event_name != 'pull_request'
