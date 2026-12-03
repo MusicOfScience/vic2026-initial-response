@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-04T09:14:32+11:00",
-  "status": "Morning count advances: VEC 09:00 recheck and Council primary totals updated; ABC Council 09:00 projections unchanged; ABC Assembly 3 December 21:02 retained. No declarations.",
+  "reviewed_at": "2026-12-04T10:59:08+11:00",
+  "status": "ABC Assembly and Council observations advanced; allocations unchanged. Older VEC observations rejected; official snapshots retained.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "3 December, 21:02 AEDT",
+      "as_of": "4 December, 10:47 AEDT",
       "rows": [
         {
           "party": "Coalition",
           "seats": 69,
-          "vote": 35.8
+          "vote": 35.7
         },
         {
           "party": "Labor",
@@ -30,18 +30,18 @@
         {
           "party": "Others",
           "seats": 0,
-          "vote": 11.1
+          "vote": 11.2
         },
         {
           "party": "Unallocated",
           "seats": 7
         }
       ],
-      "note": "ABC reports 82.4% counted; primary shares from same ABC publication. Media calls, not declarations.",
+      "note": "ABC reports 83.1% counted; primary shares from same ABC publication. Media calls, not declarations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-03T21:02:00+11:00"
+        "as_of": "2026-12-04T10:47:00+11:00"
       }
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "4 December, 09:00 AEDT",
+      "as_of": "4 December, 10:15 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -136,15 +136,37 @@
           "seats": 5
         }
       ],
-      "note": "ABC reports 36.6% counted. Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely. Not official declarations.",
+      "note": "ABC reports 36.9% counted. Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely. Not official declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-04T09:00:00+11:00"
+        "as_of": "2026-12-04T10:15:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "ABC count advances without new seat calls",
+      "text": "ABC Assembly at 10:47 reports 83.1% counted, up 0.7 percentage points, with unchanged calls. Coalition primary share falls 0.1 point and Others rises 0.1 point. Council at 10:15 reports 36.9% counted, with five unresolved seats and unchanged won/likely split. Ivanhoe ABC 10:32 preference estimate is Liberal 20,036 versus Greens 19,156, margin 880; not an observed distribution. Older official VEC observations were rejected. No new declaration verified.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-04T10:47:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-04T10:15:00+11:00"
+        },
+        {
+          "label": "ABC Ivanhoe",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
+          "as_of": "2026-12-04T10:32:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Morning recheck advances; Ivanhoe three-candidate count expands",
