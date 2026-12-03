@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "district": "Ivanhoe",
+  "reviewed_at": "2026-12-03T09:02:51+11:00",
+  "status": "partial",
+  "status_note": "3 December 09:02 AEDT: VEC ordinary-centre publication 09:00:07 unchanged, including district aggregate. District summary and 3CP remain at 2 December 21:00:07; ABC estimate at 18:17 unchanged. Historical 2CP endpoint inaccessible; retained superseded count and assessment.",
+  "primary": {
+    "as_of": "2026-12-02T21:00:07+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+    "ballots": 39780,
+    "enrolled_pct": 79.17,
+    "rows": [
+      {
+        "candidate": "Oscar Lopez Rios",
+        "party": "Liberal",
+        "pct": 36.37,
+        "votes": 13646
+      },
+      {
+        "candidate": "Anthony Carbines",
+        "party": "Labor",
+        "pct": 21.6,
+        "votes": 8106
+      },
+      {
+        "candidate": "Nina Crawley",
+        "party": "Greens",
+        "pct": 18.72,
+        "votes": 7025
+      },
+      {
+        "candidate": "Wayne Hutchinson",
+        "party": "One Nation",
+        "pct": 10.22,
+        "votes": 3833
+      },
+      {
+        "candidate": "Michelle Kennedy",
+        "party": "Independent",
+        "pct": 5.79,
+        "votes": 2173
+      },
+      {
+        "candidate": "Ben Milne",
+        "party": "Victorian Socialists",
+        "pct": 5.73,
+        "votes": 2149
+      },
+      {
+        "candidate": "Ren Casonato",
+        "party": "Family First",
+        "pct": 1.04,
+        "votes": 392
+      },
+      {
+        "candidate": "Dora Bergman",
+        "party": "Independent",
+        "pct": 0.53,
+        "votes": 198
+      }
+    ],
+    "note": "37,522 formal plus 2,258 informal; 50,245 enrolled. District and voting-centre aggregate tables agree; mixed primary and rechecked votes."
+  },
+  "tcp": {
+    "as_of": "2026-11-29T21:10:05+11:00",
+    "source": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-2CP-results-by-voting-centre",
+    "candidates": [
+      {
+        "candidate": "Anthony Carbines",
+        "party": "Labor",
+        "votes": 17160
+      },
+      {
+        "candidate": "Oscar Lopez Rios",
+        "party": "Liberal",
+        "votes": 17797
+      }
+    ],
+    "missing_formal": null,
+    "missing_label": null,
+    "reference_pct_second": 50.91,
+    "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
+  },
+  "booths": {
+    "as_of": "2026-12-03T09:00:07+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
+    "rows": [
+      {
+        "centre": "Banyule",
+        "formal": 1207,
+        "labor": 308,
+        "liberal": 360,
+        "greens": 272,
+        "socialists": 86
+      },
+      {
+        "centre": "Eaglemont",
+        "formal": 849,
+        "labor": 199,
+        "liberal": 216,
+        "greens": 210,
+        "socialists": 69
+      },
+      {
+        "centre": "Fairy Hills",
+        "formal": 847,
+        "labor": 167,
+        "liberal": 350,
+        "greens": 173,
+        "socialists": 44
+      },
+      {
+        "centre": "Golf Links",
+        "formal": 584,
+        "labor": 130,
+        "liberal": 169,
+        "greens": 139,
+        "socialists": 36
+      },
+      {
+        "centre": "Heidelberg",
+        "formal": 419,
+        "labor": 86,
+        "liberal": 118,
+        "greens": 107,
+        "socialists": 17
+      },
+      {
+        "centre": "Heidelberg West",
+        "formal": 1110,
+        "labor": 210,
+        "liberal": 347,
+        "greens": 242,
+        "socialists": 86
+      },
+      {
+        "centre": "Ivanhoe",
+        "formal": 1514,
+        "labor": 314,
+        "liberal": 492,
+        "greens": 342,
+        "socialists": 107
+      },
+      {
+        "centre": "Ivanhoe East",
+        "formal": 1504,
+        "labor": 233,
+        "liberal": 703,
+        "greens": 275,
+        "socialists": 45
+      },
+      {
+        "centre": "Ivanhoe West",
+        "formal": 555,
+        "labor": 127,
+        "liberal": 200,
+        "greens": 118,
+        "socialists": 24
+      },
+      {
+        "centre": "Lower Plenty",
+        "formal": 34,
+        "labor": 11,
+        "liberal": 6,
+        "greens": 7,
+        "socialists": 1
+      },
+      {
+        "centre": "Macleod",
+        "formal": 1002,
+        "labor": 247,
+        "liberal": 288,
+        "greens": 207,
+        "socialists": 72
+      },
+      {
+        "centre": "Olympic Village",
+        "formal": 1319,
+        "labor": 390,
+        "liberal": 184,
+        "greens": 366,
+        "socialists": 134
+      },
+      {
+        "centre": "Rosanna",
+        "formal": 891,
+        "labor": 152,
+        "liberal": 261,
+        "greens": 275,
+        "socialists": 62
+      },
+      {
+        "centre": "Streeton",
+        "formal": 384,
+        "labor": 80,
+        "liberal": 134,
+        "greens": 83,
+        "socialists": 17
+      },
+      {
+        "centre": "Viewbank",
+        "formal": 1047,
+        "labor": 235,
+        "liberal": 343,
+        "greens": 205,
+        "socialists": 40
+      },
+      {
+        "centre": "Waiora",
+        "formal": 853,
+        "labor": 182,
+        "liberal": 223,
+        "greens": 183,
+        "socialists": 110
+      }
+    ],
+    "note": "16 ordinary centres; 14,119 formal, Labor 3,071, Liberal 4,394, Greens 3,204, Socialists 950. Reconciled with reported ordinary totals (15,090 ballots less 971 informal). Morning publication unchanged numerically."
+  },
+  "assessment": {
+    "headline": "Ivanhoe: expanded indicative 3CP widens Greens lead over Labor",
+    "text": "VEC 21:00 confirms 37,522 formal, 2,258 informal and unchanged ordinary booths. Labor leads Greens by 1,081 primaries; ordinary centres favour Greens by 133, early votes favour Labor by 828 and postal votes by 384. Expanded indicative 3CP: Liberal 17,275 (47.15%), Greens 10,371 (28.31%), Labor 8,989 (24.54%), total 36,635. Greens lead Labor by 1,382, up from 835; 887 fewer ballots than primary count, not an identified missing-centre total. Observed transfers from other candidates: Liberal 3,858, Greens 3,536, Labor 1,076. Labor exclusion looks more likely but final pairing is not declared. ABC 18:17 estimate remains Liberal 19,232 versus Greens 18,290, lead 942; predates expanded 3CP. Its over-86% estimate is not an observed Labor transfer rate. Remaining ballots unknown.",
+    "as_of": "2026-12-02T21:00:07+11:00",
+    "sources": [
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
+      "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
+      "https://www.abc.net.au/news/2026-12-01/victoria-votes-election-live-blog-tuesday/107445198"
+    ]
+  }
+}

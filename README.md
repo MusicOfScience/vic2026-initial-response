@@ -16,4 +16,30 @@ Edit the data object and update the visible timestamp, narrative and source note
 
 ## Delayed live desk
 
-`latest.json` is a separate, source-dated update feed. An hourly ChatGPT automation checks VEC and ABC public results, rejects stale or incoherent snapshots, reviews commentary and commits verified updates to main. GitHub Pages deployment can lag. The browser checks the published JSON every five minutes while open; this is not a five-minute scrape. Historical charts below the desk retain their original snapshot. The job's future connector permissions and deployments must be verified as it runs.
+The **Election desk** GitHub Actions workflow reviews VEC and ABC results hourly at 12 minutes past the hour, from 08:12 through 22:12 in Australia/Melbourne. It commits both reviewed feeds and the validation record together. Existing numerical observations and their timestamps stay in place when the source is unchanged, older, unavailable or invalid. A single run reviews independent sections, so an outage at one source does not hold up the other sections.
+
+After VEC confirms all 88 Assembly districts, all eight Council regions (40 seats) and the successful Ivanhoe candidate, scheduled runs skip retrieval and commit. **Run workflow** supports a read-only review by default. Select **publish** on the default branch to review and publish after counting, or to retry Pages deployment. If a provider corrects a result without advancing its source timestamp, review the evidence and make the correction to the relevant feed and validation record in a PR. An automatic review flags conflicting values at a retained timestamp. Disable the previous ChatGPT publishing automation at cutover so there is one writer.
+
+Run the tests and exercise the live sources without editing the site files.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+PYTHONDONTWRITEBYTECODE=1 python3 -m election.review --output /tmp/vic-election-review
+```
+
+### Source coverage
+
+- VEC statewide pages supply dated aggregate statistics and explicit declaration progress. Assembly recheck totals and first-preference aggregates are different ballot populations. Council aggregates can remain primary-only while newer regional counts advance. The statewide declaration indicators count districts or regions, while ABC allocations count seats.
+- VEC’s Ivanhoe district and centre pages supply first preferences and ordinary-centre results. The linked primary `.xls` returned HTTP 404 during verification. The published page is the fallback. The historical Labor–Liberal 2CP page also returned HTTP 404. The current indicative 3CP uses the downloadable workbook’s printed report time, reconciled candidate totals and its own formal ballot denominator. The district feed keeps the historical 2CP, and the district page shows the separate indicative 3CP alongside it.
+- ABC embeds dated Assembly and Ivanhoe results in the public pages. The Council guide includes a dated statewide count and provides regional allocations for reconciliation. Assembly seat calls exclude the raw ABC primary shares as some of those shares disagree with their vote totals. ABC Ivanhoe's preference estimate uses the explicit modelled fields, even where the same values appear under other labels. Its sources and vintage stay independent of VEC.
+- A missing timestamp or unrecognised page or download layout retains existing observations and produces a visible review status. The latest counting phases and source formats determine coverage. The official final signal has fixture coverage and will need confirmation against the live final pages when they appear.
+
+### Analysis input
+
+`election-snapshots.json` is the deterministic input for a separate analytical process. Its `sections` map contains validated, source-specific observations. Each section records `as_of` for the underlying data and `source_watermark` for the newest validated publication seen, plus the source URL and typed data. An unchanged publication can advance the watermark while leaving `as_of` intact. The `reviews` map reports the current outcome and reason. Some historical observations predate this store and remain in the schema-1 website feeds and Git history.
+
+Editorial updates should use a separate reviewed change to `latest.json`’s `stories` or `ivanhoe-latest.json`’s `assessment`, citing the specific validated observation timestamps. The workflow preserves both fields. Its source notes describe the published numerical observations.
+
+### GitHub permissions and verification
+
+The publishing job uses `contents: write` to push a normal fast-forward commit to the default branch and `pages: write` to request a build with the existing branch-source Pages configuration. The repository’s rules must allow the workflow account to push. Tests use `contents: read`. If GitHub rejects the Pages API call with the workflow token, set `ELECTION_PAGES_TOKEN` to a repository-scoped token with Pages write access. The workflow checks the remote Git ref and independently compares the three public JSON responses against the exact committed files. A Git commit alone is insufficient evidence of deployment.
