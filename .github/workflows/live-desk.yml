@@ -1,0 +1,84 @@
+name: Victorian Election Live Desk
+
+on:
+  pull_request:
+  schedule:
+    - cron: '13 8-22 * * *'
+      timezone: Australia/Melbourne
+  workflow_dispatch:
+    inputs:
+      correction:
+        description: Allow verified corrections at the same source timestamp
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request' || github.ref_name != github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    concurrency:
+      group: election-live-desk-publication
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Review VEC and ABC observations
+        env:
+          EVENT: ${{ github.event_name }}
+          CORRECTION: ${{ inputs.correction }}
+        run: |
+          args=()
+          if [[ "$EVENT" == schedule ]]; then args+=(--scheduled); fi
+          if [[ "$EVENT" == workflow_dispatch && "$CORRECTION" == true ]]; then args+=(--correction); fi
+          python -m live_desk.update "${args[@]}"
+      - name: Commit review and verify the remote ref
+        id: commit
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          trap 'echo "{\"event\":\"publication_failure\",\"stage\":\"git\"}"' ERR
+          if [[ -f live-snapshots.json ]]; then git add live-snapshots.json; fi
+          git add latest.json ivanhoe-latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Review Victorian election results"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          sha="$(git rev-parse HEAD)"
+          [[ "$(git ls-remote --exit-code origin "refs/heads/$BRANCH" | cut -f1)" == "$sha" ]]
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "{\"event\":\"review_committed\",\"sha\":\"$sha\"}"
+      - name: Request and verify GitHub Pages publication
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_URL: https://musicofscience.github.io/vic2026-initial-response/
+        run: |
+          trap 'echo "{\"event\":\"publication_failure\",\"stage\":\"pages\"}"' ERR
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '{event: "pages_build_requested", status}'
+          python -m live_desk.update --verify "$PAGES_URL"
