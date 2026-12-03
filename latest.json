@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-03T15:29:12+11:00",
-  "status": "3 December 15:29 AEDT: Council primary snapshot updated; ABC Council 09:00 allocation unchanged. Assembly historical cumulative snapshot retained; newer recheck figures separately noted. No declarations verified.",
+  "reviewed_at": "2026-12-03T15:48:30+11:00",
+  "status": "3 December 15:48 AEDT: ABC Assembly adds one Coalition call; Council projection refreshed unchanged. VEC Council and Assembly snapshots retained. No declarations verified.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "2 December, 21:02:00 AEDT",
+      "as_of": "3 December, 15:32:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 68
+          "seats": 69
         },
         {
           "party": "Labor",
@@ -25,14 +25,14 @@
         },
         {
           "party": "Unallocated",
-          "seats": 8
+          "seats": 7
         }
       ],
-      "note": "ABC 79.6% counted; media calls, not declarations. Primary shares Coalition 35.9%, One Nation 20.4%, Labor 18.1%, Greens 14.5%, others 11.1%.",
+      "note": "ABC 80.7% counted; media calls, not declarations. Primary shares Coalition 35.9%, One Nation 20.4%, Labor 18.1%, Greens 14.5%, others 11.1%.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-02T21:02:00+11:00"
+        "as_of": "2026-12-03T15:32:00+11:00"
       }
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "3 December, 09:00:00 AEDT",
+      "as_of": "3 December, 15:15:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -127,15 +127,32 @@
           "seats": 5
         }
       ],
-      "note": "ABC 31.4% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
+      "note": "ABC 34.5% counted; Coalition 12 won + 2 likely; One Nation 7 + 2; Greens 6 won; Labor 5 + 1. Five unresolved; not official declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-03T09:00:00+11:00"
+        "as_of": "2026-12-03T15:15:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Coalition adds one Assembly call",
+      "text": "ABC 15:32 calls 69 Coalition, eight Greens, three Labor and one One Nation; seven unresolved. Greens retain a five-seat advantage over Labor in calls, not a formal opposition determination. ABC Council 15:15 remains 14 Coalition, nine One Nation, six Greens and six Labor won or likely; five unresolved. VEC Council 15:15 unchanged; Assembly recheck 09:30 retained separately.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-03T15:32:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-03T15:15:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Council count advances; parliamentary constraints remain",
