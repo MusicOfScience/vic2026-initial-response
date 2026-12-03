@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-04T09:14:32+11:00",
-  "status": "updated",
-  "status_note": "VEC 4 December 09:00:07 voting-centre table updates district primaries and reconfirms ordinary booths. ABC 09:03 estimate updated. Historical 2CP retained; no final declaration.",
+  "reviewed_at": "2026-12-04T10:59:08+11:00",
+  "status": "partial",
+  "status_note": "ABC 10:32 preference estimate updated; older VEC primary and booth observations rejected, historical 2CP retained. No new declaration verified.",
   "primary": {
     "as_of": "2026-12-04T09:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
@@ -218,8 +218,8 @@
   },
   "assessment": {
     "headline": "Ivanhoe: expanded indicative 3CP strengthens Greens exclusion-order position; Liberal still ahead in ABC estimate",
-    "text": "VEC district page dated 3 December 21:00:08 now displays indicative 3CP Liberal 18,227 (46.82%), Greens 11,178 (28.72%), Labor 9,522 (24.46%), totalling 38,927, matching that page's primary formal total. Observed transfers from other candidates: Liberal 4,131, Greens 3,827, Labor 1,153. Greens lead Labor by 1,656, versus earlier 1,382; this supports Labor exclusion but is not a final distribution. The newer 4 December 09:00:07 voting-centre table adds five formal votes, four Liberal and one Labor; Labor leads Greens by 1,019 primaries. Ordinary centres unchanged, Greens ahead of Labor by 134; early votes favour Labor by 820 and postal by 367, absent votes favour Greens by 34. ABC 09:03 estimates Liberal 19,905 versus Greens 19,027, lead 878 (up three); its over-86% required flow is modelled, not observed. The seat remains in doubt. The newer primary total is not the denominator for the older 3CP. Remaining valid ballots unknown; no final pairing or declaration.",
-    "as_of": "2026-12-04T09:03:00+11:00",
+    "text": "VEC district page dated 3 December 21:00:08 now displays indicative 3CP Liberal 18,227 (46.82%), Greens 11,178 (28.72%), Labor 9,522 (24.46%), totalling 38,927, matching that page's primary formal total. Observed transfers from other candidates: Liberal 4,131, Greens 3,827, Labor 1,153. Greens lead Labor by 1,656, versus earlier 1,382; this supports Labor exclusion but is not a final distribution. The newer 4 December 09:00:07 voting-centre table adds five formal votes, four Liberal and one Labor; Labor leads Greens by 1,019 primaries. Ordinary centres unchanged, Greens ahead of Labor by 134; early votes favour Labor by 820 and postal by 367, absent votes favour Greens by 34. ABC 10:32 estimates Liberal 20,036 versus Greens 19,156, lead 880 (up two); its over-86% required flow is modelled, not observed. The seat remains in doubt. The newer primary total is not the denominator for the older 3CP. Remaining valid ballots unknown; no final pairing or declaration.",
+    "as_of": "2026-12-04T10:32:00+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
