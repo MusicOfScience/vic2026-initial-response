@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-03T22:47:10+11:00",
-  "status": "Retained: late-evening review found no newer verified numerical observation; older cached VEC and ABC results rejected. Existing source timestamps preserved.",
+  "reviewed_at": "2026-12-04T00:22:28+11:00",
+  "status": "Retained: overnight review found no newer verified results. VEC Council publication at 21:00 on 3 December matches retained timestamp; older Assembly and ABC observations rejected. Source timestamps preserved.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
