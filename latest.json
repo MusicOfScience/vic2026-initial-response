@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-04T00:56:09+11:00",
-  "status": "Reviewed overnight: ABC Council 21:00 confirms unchanged projections; ABC Assembly 21:02 unchanged. Older VEC observations rejected; no new numerical results verified.",
+  "reviewed_at": "2026-12-04T01:50:16+11:00",
+  "status": "Overnight review: VEC statewide 3 December 21:00:18 and ABC Assembly 21:02 reconfirm retained counts. Council projection unchanged; no newer timestamp verified. No new declarations established.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
