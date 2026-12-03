@@ -13,6 +13,71 @@ window.electionGraphics = (() => {
   let verifiedRequest;
   let pendingReview;
   let currentSections;
+  let publishedMedia = {};
+
+  const mediaTypes = {
+    abc_assembly: { title: 'Assembly — ABC calls', kind: 'media_calls', total: 88 },
+    abc_council: { title: 'Council — ABC won or likely', kind: 'media_won_or_likely', total: 40 },
+  };
+
+  function validMedia(record, type) {
+    if (!record || !Number.isFinite(Date.parse(record.as_of))
+        || typeof record.source !== 'string' || !/^https:\/\/www\.abc\.net\.au\//.test(record.source)) return false;
+    const data = record.data;
+    if (data?.kind !== type.kind || !Array.isArray(data.rows) || !data.rows.length
+        || !Number.isInteger(data.unallocated) || data.unallocated < 0) return false;
+    const parties = new Set();
+    let total = data.unallocated;
+    for (const row of data.rows) {
+      if (!row) return false;
+      const {party, won, likely} = row;
+      if (typeof party !== 'string' || !party.trim() || parties.has(party)
+          || !Number.isInteger(won) || !Number.isInteger(likely)
+          || won < 0 || likely < 0 || (type.kind === 'media_calls' && likely !== 0)) return false;
+      parties.add(party);
+      total += won + likely;
+    }
+    return total === type.total;
+  }
+
+  function updatePublishedMedia(chambers) {
+    for (const [key, type] of Object.entries(mediaTypes)) {
+      const panel = chambers.find(chamber => chamber?.title === type.title);
+      if (!panel || !Array.isArray(panel.rows) || panel.rows.some(row => !row)) continue;
+      const unallocated = panel.rows.filter(row => row.party === 'Unallocated');
+      if (unallocated.length !== 1) continue;
+      const record = {
+        as_of: panel.source?.as_of,
+        source: panel.source?.url,
+        data: {
+          kind: type.kind,
+          combined: type.kind === 'media_won_or_likely',
+          rows: panel.rows.filter(row => row.party !== 'Unallocated')
+            .map(row => ({ party: row.party, won: row.seats, likely: 0 })),
+          unallocated: unallocated[0].seats,
+        },
+      };
+      if (validMedia(record, type) &&
+          (!publishedMedia[key] || Date.parse(record.as_of) >= Date.parse(publishedMedia[key].as_of))) {
+        publishedMedia[key] = record;
+      }
+    }
+  }
+
+  function latestMedia(sections) {
+    const media = {};
+    for (const [key, type] of Object.entries(mediaTypes)) {
+      const structured = sections[key];
+      const published = publishedMedia[key];
+      if (validMedia(structured, type) &&
+          (!published || Date.parse(structured.as_of) >= Date.parse(published.as_of))) {
+        media[key] = structured;
+      } else if (published) {
+        media[key] = published;
+      }
+    }
+    return media;
+  }
 
   function add(parent, tag, text, css) {
     const el = document.createElement(tag);
@@ -65,7 +130,7 @@ window.electionGraphics = (() => {
     if (rows.length && rows[0].total !== rows[1]?.total) {
       const stat = add(figure, 'p', undefined, 'graphic-stat');
       add(stat, 'strong', number.format(rows[0].total));
-      add(stat, 'span', rows[0].party + (rows[0].likely ? ' · won or likely' : ' seats'));
+      add(stat, 'span', rows[0].party + (title === 'Council' ? ' · won or likely' : ' seats'));
     }
     const chart = add(figure, 'div', undefined, 'seat-chart');
     chart.setAttribute('aria-hidden', 'true');
@@ -78,7 +143,7 @@ window.electionGraphics = (() => {
     }
 
     for (const row of rows) {
-      segment(row.party, row.won, 'won');
+      segment(row.party, row.won, data.combined ? 'combined' : 'won');
       segment(row.party, row.likely, 'likely');
     }
     segment('Unallocated', data.unallocated, 'open');
@@ -98,6 +163,7 @@ window.electionGraphics = (() => {
       if (row.likely) add(li, 'small', row.won + ' won, ' + row.likely + ' likely');
     }
     const footnotes = add(figure, 'div', undefined, 'graphic-footnotes');
+    if (data.combined) add(footnotes, 'p', 'ABC combined won-or-likely totals.', 'graphic-footer');
     source(add(footnotes, 'p', undefined, 'graphic-footer'), 'ABC allocation', abc);
     if (official?.data.kind === 'official_declarations') {
       const p = add(footnotes, 'p', undefined, 'graphic-footer');
@@ -162,7 +228,7 @@ window.electionGraphics = (() => {
     return figure;
   }
 
-  function render(mode, sections) {
+  function render(mode, sections, media) {
     const output = document.createDocumentFragment();
     if (mode === 'statewide') {
       const primary = sections.vec_assembly_primary;
@@ -174,11 +240,11 @@ window.electionGraphics = (() => {
         if (assembly) progressChart(output, 'Assembly', assembly);
         if (council) progressChart(output, 'Council', council);
       } else {
-        if (sections.abc_assembly?.data.kind === 'media_calls') {
-          seatChart(output, 'Assembly', 88, sections.abc_assembly, sections.vec_assembly_declarations, assembly);
+        if (media.abc_assembly) {
+          seatChart(output, 'Assembly', 88, media.abc_assembly, sections.vec_assembly_declarations, assembly);
         }
-        if (sections.abc_council?.data.kind === 'media_won_or_likely') {
-          seatChart(output, 'Council', 40, sections.abc_council, sections.vec_council_declarations, council);
+        if (media.abc_council) {
+          seatChart(output, 'Council', 40, media.abc_council, sections.vec_council_declarations, council);
         }
       }
     } else {
@@ -202,7 +268,9 @@ window.electionGraphics = (() => {
 
   function draw(mode, sections) {
     const output = document.getElementById('election-graphics');
-    const figures = render(mode, sections);
+    const media = mode === 'statewide' ? latestMedia(sections) : {};
+    if (mode === 'statewide') window.electionScenarios?.render(media, time);
+    const figures = render(mode, sections, media);
     if (!figures.childElementCount) add(figures, 'p', 'No validated figures for this view. See the detailed results below.');
     output.replaceChildren(figures);
   }
@@ -217,7 +285,11 @@ window.electionGraphics = (() => {
     }
   });
 
-  async function refresh(mode, reviewedAt) {
+  async function refresh(mode, reviewedAt, chambers) {
+    if (mode === 'statewide' && Array.isArray(chambers)) {
+      updatePublishedMedia(chambers);
+      draw(mode, currentSections || {});
+    }
     const request = reviewedAt || 'latest';
     if (request === verifiedRequest || request === pendingReview) return;
     const status = document.getElementById('election-review');
@@ -232,16 +304,21 @@ window.electionGraphics = (() => {
       if (renderedReview && new Date(snapshot.reviewed_at) < new Date(renderedReview)) throw Error('Older snapshot');
       draw(mode, snapshot.sections);
       currentSections = snapshot.sections;
-      status.textContent = 'Charts reviewed ' + dateLabel + ' · Source times below';
+      status.textContent = mode === 'statewide'
+        ? 'Latest available figures · Each source is dated below'
+        : 'Charts reviewed ' + dateLabel + ' · Source times below';
       renderedReview = snapshot.reviewed_at;
       if (reviewedAt === renderedReview) verifiedRequest = request;
       const switcher = document.getElementById('election-graphic-switcher');
       if (switcher) switcher.hidden = false;
     } catch {
       if (pendingReview !== request) return;
-      status.textContent = renderedReview
-        ? 'Showing graphics from the ' + time(renderedReview) + ' review.'
-        : 'Current charts are unavailable. See the published figures below.';
+      if (mode === 'statewide' && !renderedReview) draw(mode, currentSections || {});
+      const hasMedia = mode === 'statewide' && Object.keys(latestMedia(currentSections || {})).length;
+      status.textContent = hasMedia
+        ? 'Showing available figures · Each source is dated below'
+        : renderedReview ? 'Showing graphics from the ' + time(renderedReview) + ' review.'
+          : 'Current charts are unavailable. See the published figures below.';
     } finally {
       if (pendingReview === request) pendingReview = undefined;
     }
