@@ -1,47 +1,42 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-04T17:06:11+11:00",
-  "status": "New ABC Assembly and Council observations and VEC Council primary and Assembly recheck figures verified; historical cumulative Assembly snapshot retained.",
+  "reviewed_at": "2026-12-04T17:42:50+11:00",
+  "status": "ABC Assembly updated. ABC Council updated. VEC Assembly declarations (0/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "4 December, 13:47 AEDT",
+      "as_of": "4 December, 17:32:32 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 69,
-          "vote": 35.7
+          "seats": 69
         },
         {
           "party": "Labor",
-          "seats": 3,
-          "vote": 18
+          "seats": 3
         },
         {
           "party": "Greens",
-          "seats": 8,
-          "vote": 14.7
+          "seats": 8
         },
         {
           "party": "One Nation",
-          "seats": 1,
-          "vote": 20.4
+          "seats": 1
         },
         {
           "party": "Others",
-          "seats": 0,
-          "vote": 11.2
+          "seats": 0
         },
         {
           "party": "Unallocated",
           "seats": 7
         }
       ],
-      "note": "ABC reports 83.4% counted; primary shares and media calls from the same publication, not official declarations.",
+      "note": "ABC reports 84.1% counted. Media allocations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-04T13:47:00+11:00"
+        "as_of": "2026-12-04T17:32:32+11:00"
       }
     },
     {
@@ -77,39 +72,39 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "4 December, 16:45:15 AEDT",
+      "as_of": "4 December, 17:30:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 33.72
+          "vote": 33.77
         },
         {
           "party": "Labor",
-          "vote": 17.05
+          "vote": 17.04
         },
         {
           "party": "Greens",
-          "vote": 15.4
+          "vote": 15.38
         },
         {
           "party": "One Nation",
-          "vote": 21.05
+          "vote": 21.02
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.6
+          "vote": 3.58
         }
       ],
-      "note": "1,841,466 ballots; 38.96% of enrolment; 1,781,642 formal and 59,824 informal. Selected parties' shares of formal votes. 0/8 regions declared.",
+      "note": "Provisional. 1,866,894 ballots, 39.49% of enrolment. 1,806,462 formal and 60,432 informal. Selected parties’ shares of formal votes.",
       "source": {
         "label": "VEC region count",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-04T16:45:15+11:00"
+        "as_of": "2026-12-04T17:30:16+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "4 December, 16:45 AEDT",
+      "as_of": "4 December, 17:30:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -136,11 +131,11 @@
           "seats": 5
         }
       ],
-      "note": "ABC reports 39.1% counted. Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely. Not official declarations.",
+      "note": "ABC reports 39.7% counted. Media allocations. Coalition 12 won + 2 likely; Greens 6 won + 0 likely; Labor 5 won + 1 likely; One Nation 7 won + 2 likely.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-04T16:45:00+11:00"
+        "as_of": "2026-12-04T17:30:00+11:00"
       }
     }
   ],

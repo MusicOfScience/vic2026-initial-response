@@ -1,65 +1,65 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-04T17:06:11+11:00",
+  "reviewed_at": "2026-12-04T17:42:50+11:00",
   "status": "partial",
-  "status_note": "Official primary and ordinary-centre tables updated to 17:00; ABC estimate updated to 15:17. Historical 2CP retained, replaced by indicative 3CP on official district page.",
+  "status_note": "VEC Ivanhoe first preferences updated. VEC ordinary centres unchanged; prior observation retained. ABC Ivanhoe estimate updated. VEC indicative 3CP updated.",
   "primary": {
-    "as_of": "2026-12-04T17:00:07+11:00",
-    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
-    "ballots": 41579,
-    "enrolled_pct": 82.75,
+    "as_of": "2026-12-04T17:30:07+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "pct": 36.23,
-        "votes": 14198
+        "votes": 14198,
+        "pct": 36.23
       },
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "pct": 21.48,
-        "votes": 8419
+        "votes": 8419,
+        "pct": 21.48
       },
       {
         "candidate": "Nina Crawley",
         "party": "Greens",
-        "pct": 18.92,
-        "votes": 7415
+        "votes": 7415,
+        "pct": 18.92
       },
       {
         "candidate": "Wayne Hutchinson",
         "party": "One Nation",
-        "pct": 10.21,
-        "votes": 4001
-      },
-      {
-        "candidate": "Michelle Kennedy",
-        "party": "Independent",
-        "pct": 5.74,
-        "votes": 2248
+        "votes": 4001,
+        "pct": 10.21
       },
       {
         "candidate": "Ben Milne",
         "party": "Victorian Socialists",
-        "pct": 5.8,
-        "votes": 2274
+        "votes": 2274,
+        "pct": 5.8
+      },
+      {
+        "candidate": "Michelle Kennedy",
+        "party": "Independent",
+        "votes": 2248,
+        "pct": 5.74
       },
       {
         "candidate": "Ren Casonato",
         "party": "Family First",
-        "pct": 1.09,
-        "votes": 426
+        "votes": 426,
+        "pct": 1.09
       },
       {
         "candidate": "Dora Bergman",
         "party": "Independent",
-        "pct": 0.54,
-        "votes": 211
+        "votes": 211,
+        "pct": 0.54
       }
     ],
-    "note": "39,192 formal plus 2,387 informal; 50,245 enrolled. Official district and voting-centre tables agree; mixed primary and rechecked votes. No successful candidate published."
+    "ballots": 41579,
+    "enrolled_pct": 82.75,
+    "note": "Provisional first preferences. 39,192 formal plus 2,387 informal; 50,245 enrolled."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
