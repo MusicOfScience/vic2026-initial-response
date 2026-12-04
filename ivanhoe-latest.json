@@ -1,65 +1,65 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-04T14:53:22+11:00",
-  "status": "retained",
-  "status_note": "Fresh official district and voting-centre retrieval returned older observations; historical 2CP endpoint inaccessible. No newer compatible count or ABC estimate validated in this review. Existing section timestamps retained.",
+  "reviewed_at": "2026-12-04T17:06:11+11:00",
+  "status": "partial",
+  "status_note": "Official primary and ordinary-centre tables updated to 17:00; ABC estimate updated to 15:17. Historical 2CP retained, replaced by indicative 3CP on official district page.",
   "primary": {
-    "as_of": "2026-12-04T09:00:07+11:00",
+    "as_of": "2026-12-04T17:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
-    "ballots": 41306,
-    "enrolled_pct": 82.21,
+    "ballots": 41579,
+    "enrolled_pct": 82.75,
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "pct": 36.22,
-        "votes": 14100
+        "pct": 36.23,
+        "votes": 14198
       },
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "pct": 21.5,
-        "votes": 8370
+        "pct": 21.48,
+        "votes": 8419
       },
       {
         "candidate": "Nina Crawley",
         "party": "Greens",
-        "pct": 18.88,
-        "votes": 7351
+        "pct": 18.92,
+        "votes": 7415
       },
       {
         "candidate": "Wayne Hutchinson",
         "party": "One Nation",
-        "pct": 10.24,
-        "votes": 3987
+        "pct": 10.21,
+        "votes": 4001
       },
       {
         "candidate": "Michelle Kennedy",
         "party": "Independent",
         "pct": 5.74,
-        "votes": 2234
+        "votes": 2248
       },
       {
         "candidate": "Ben Milne",
         "party": "Victorian Socialists",
         "pct": 5.8,
-        "votes": 2259
+        "votes": 2274
       },
       {
         "candidate": "Ren Casonato",
         "party": "Family First",
-        "pct": 1.08,
-        "votes": 422
+        "pct": 1.09,
+        "votes": 426
       },
       {
         "candidate": "Dora Bergman",
         "party": "Independent",
         "pct": 0.54,
-        "votes": 209
+        "votes": 211
       }
     ],
-    "note": "38,932 formal plus 2,374 informal; 50,245 enrolled. Source is newer official voting-centre table district total; mixed primary and rechecked votes. No successful candidate published."
+    "note": "39,192 formal plus 2,387 informal; 50,245 enrolled. Official district and voting-centre tables agree; mixed primary and rechecked votes. No successful candidate published."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
@@ -82,7 +82,7 @@
     "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
   },
   "booths": {
-    "as_of": "2026-12-04T09:00:07+11:00",
+    "as_of": "2026-12-04T17:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
@@ -218,8 +218,8 @@
   },
   "assessment": {
     "headline": "Ivanhoe: expanded indicative 3CP strengthens Greens exclusion-order position; Liberal still ahead in ABC estimate",
-    "text": "VEC district page dated 3 December 21:00:08 now displays indicative 3CP Liberal 18,227 (46.82%), Greens 11,178 (28.72%), Labor 9,522 (24.46%), totalling 38,927, matching that page's primary formal total. Observed transfers from other candidates: Liberal 4,131, Greens 3,827, Labor 1,153. Greens lead Labor by 1,656, versus earlier 1,382; this supports Labor exclusion but is not a final distribution. The newer 4 December 09:00:07 voting-centre table adds five formal votes, four Liberal and one Labor; Labor leads Greens by 1,019 primaries. Ordinary centres unchanged, Greens ahead of Labor by 134; early votes favour Labor by 820 and postal by 367, absent votes favour Greens by 34. ABC 10:32 estimates Liberal 20,036 versus Greens 19,156, lead 880 (up two); its over-86% required flow is modelled, not observed. The seat remains in doubt. The newer primary total is not the denominator for the older 3CP. Remaining valid ballots unknown; no final pairing or declaration.",
-    "as_of": "2026-12-04T10:32:00+11:00",
+    "text": "VEC indicative 3CP remains Liberal 18,227, Greens 11,178, Labor 9,522 (38,927 formal, older count). Greens lead Labor by 1,656; this supports Labor exclusion, not a final distribution. Official 17:00 primary count is 39,192 formal, 260 more than the retained morning snapshot; Labor leads Greens by 1,004 primaries, down 15. All 16 ordinary centres unchanged: Greens lead Labor by 134, while early votes favour Labor by 821 and postal by 351; absent votes favour Greens by 34. ABC 15:17 estimates Liberal 20,035 versus Greens 19,157, margin 878, down two from retained estimate. ABC's required flow above 86% is modelled, not observed. ABC reports Greens primary swing -0.3 points locally despite statewide gains. Remaining valid ballots unknown; no final pairing or declaration. Do not use newer primary denominator for older 3CP.",
+    "as_of": "2026-12-04T17:00:07+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
