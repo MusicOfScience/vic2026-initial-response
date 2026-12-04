@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-04T17:42:50+11:00",
-  "status": "ABC Assembly updated. ABC Council updated. VEC Assembly declarations (0/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
+  "reviewed_at": "2026-12-04T18:11:31+11:00",
+  "status": "ABC Assembly and Council projections refreshed; Council official primaries updated. Assembly cumulative primary snapshot retained; recheck reported separately. No declarations in retrieved official snapshots.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "4 December, 17:32:32 AEDT",
+      "as_of": "4 December, 17:47 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,11 +32,11 @@
           "seats": 7
         }
       ],
-      "note": "ABC reports 84.1% counted. Media allocations.",
+      "note": "ABC reports 84.2% counted. Media calls, not declarations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-04T17:32:32+11:00"
+        "as_of": "2026-12-04T17:47:00+11:00"
       }
     },
     {
@@ -72,39 +72,39 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "4 December, 17:30:16 AEDT",
+      "as_of": "4 December, 17:45:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 33.77
+          "vote": 33.84
         },
         {
           "party": "Labor",
-          "vote": 17.04
+          "vote": 17.06
         },
         {
           "party": "Greens",
-          "vote": 15.38
+          "vote": 15.32
         },
         {
           "party": "One Nation",
-          "vote": 21.02
+          "vote": 21.01
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.58
+          "vote": 3.57
         }
       ],
-      "note": "Provisional. 1,866,894 ballots, 39.49% of enrolment. 1,806,462 formal and 60,432 informal. Selected parties’ shares of formal votes.",
+      "note": "Provisional: 1,891,987 ballots (40.03% of enrolment), 1,830,778 formal and 61,209 informal. Selected party shares of formal votes.",
       "source": {
         "label": "VEC region count",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-04T17:30:16+11:00"
+        "as_of": "2026-12-04T17:45:16+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "4 December, 17:30:00 AEDT",
+      "as_of": "4 December, 17:45 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -131,15 +131,46 @@
           "seats": 5
         }
       ],
-      "note": "ABC reports 39.7% counted. Media allocations. Coalition 12 won + 2 likely; Greens 6 won + 0 likely; Labor 5 won + 1 likely; One Nation 7 won + 2 likely.",
+      "note": "ABC reports 40.2% counted. Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely. Media projections.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-04T17:30:00+11:00"
+        "as_of": "2026-12-04T17:45:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Late afternoon count advances; allocations unchanged",
+      "text": "VEC Council 17:45 adds 24,316 formal votes since 17:30; Labor leads Greens by 31,919. ABC Assembly 17:47 and Council 17:45 retain seven and five unresolved seats respectively. VEC Assembly 17:30 recheck reports 3,675,344 formal and 221,551 informal ballots (82.44% of enrolment), not cumulative turnout. ABC reporting today identifies Sunbury, Greenvale, Melton and Ripon as too close for indicative 2CP pairing; full distributions are needed. No official declarations in retrieved statewide observations.",
+      "sources": [
+        {
+          "label": "VEC Assembly",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-04T17:30:16+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-04T17:45:16+11:00"
+        },
+        {
+          "label": "ABC Assembly",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-04T17:47:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-04T17:45:00+11:00"
+        },
+        {
+          "label": "ABC reporting",
+          "url": "https://www.abc.net.au/news/2026-12-04/victoria-election-live-results-votes/107459440"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Afternoon count advances; parliamentary allocations unchanged",
