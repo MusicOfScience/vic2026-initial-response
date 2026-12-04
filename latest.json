@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-05T01:28:58+11:00",
-  "status": "Overnight review: VEC statewide 4 December 21:00 observations unchanged; ABC Assembly retrieved 18:47 is older than retained 19:17; Council 17:45 unchanged. All electoral snapshots retained.",
+  "reviewed_at": "2026-12-05T02:34:59+11:00",
+  "status": "Overnight review: ABC Assembly 21:03 observation supersedes 19:17 with unchanged allocations; VEC statewide 21:00 and ABC Council 17:45 unchanged. Historical cumulative Assembly snapshot retained separately from recheck.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "4 December, 19:17 AEDT",
+      "as_of": "4 December, 21:03 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,11 +32,11 @@
           "seats": 7
         }
       ],
-      "note": "ABC reports 84.2% counted. Media calls, not declarations.",
+      "note": "ABC reports 84.2% counted; 81 calls and seven unresolved (88 total). Media calls, not declarations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-04T19:17:00+11:00"
+        "as_of": "2026-12-04T21:03:00+11:00"
       }
     },
     {
@@ -140,6 +140,23 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Later ABC observation confirms unchanged calls",
+      "text": "ABC 21:03 reports Greens primary swing +3.2 points and Labor −18.7 points, with eight and three calls respectively; seven seats remain unresolved. VEC 21:00 records no declarations. Council allocations remain unchanged. These are aggregate swings, not evidence of individual voter transfers.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-04T21:03:00+11:00"
+        },
+        {
+          "label": "VEC Assembly",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-04T21:00:17+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Late count advances without new verified seat allocations",
