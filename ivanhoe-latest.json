@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-05T01:28:58+11:00",
-  "status": "retained",
-  "status_note": "5 December overnight review: retrieved VEC district and centre observations older than retained; ABC 4 December 15:17 estimate unchanged. Historical 2CP endpoint inaccessible; evidence timestamps retained.",
+  "reviewed_at": "2026-12-05T02:34:59+11:00",
+  "status": "partial",
+  "status_note": "VEC 21:00 district and all 16 ordinary centre figures revalidated, unchanged. ABC 15:17 estimate retained; historical 2CP and spreadsheet inaccessible.",
   "primary": {
-    "as_of": "2026-12-04T19:45:07+11:00",
+    "as_of": "2026-12-04T21:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "rows": [
       {
@@ -82,7 +82,7 @@
     "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
   },
   "booths": {
-    "as_of": "2026-12-04T20:00:08+11:00",
+    "as_of": "2026-12-04T21:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
@@ -218,8 +218,8 @@
   },
   "assessment": {
     "headline": "Ivanhoe: expanded indicative 3CP strengthens Greens exclusion-order position; Liberal still ahead in ABC estimate",
-    "text": "VEC indicative 3CP remains Liberal 18,227, Greens 11,178, Labor 9,522 (38,927 formal, older count). Greens lead Labor by 1,656; this supports Labor exclusion, not a final distribution. Official 17:00 primary count is 39,192 formal, 260 more than the retained morning snapshot; Labor leads Greens by 1,004 primaries, down 15. All 16 ordinary centres unchanged: Greens lead Labor by 134, while early votes favour Labor by 821 and postal by 351; absent votes favour Greens by 34. ABC 15:17 estimates Liberal 20,035 versus Greens 19,157, margin 878, down two from retained estimate. ABC's required flow above 86% is modelled, not observed. ABC reports Greens primary swing -0.3 points locally despite statewide gains. Remaining valid ballots unknown; no final pairing or declaration. Do not use newer primary denominator for older 3CP. VEC 18:00 confirms unchanged district primary totals and no successful candidate listed. ABC 15:17 estimate remains the retrieved observation. Evening VEC district and voting-centre observations confirm unchanged totals and no declaration. ABC 15:17 estimate remains unchanged; historical 2CP endpoint inaccessible.",
-    "as_of": "2026-12-04T20:00:08+11:00",
+    "text": "VEC indicative 3CP remains Liberal 18,227, Greens 11,178, Labor 9,522 (38,927 formal, older count). Greens lead Labor by 1,656; this supports Labor exclusion, not a final distribution. Official 17:00 primary count is 39,192 formal, 260 more than the retained morning snapshot; Labor leads Greens by 1,004 primaries, down 15. All 16 ordinary centres unchanged: Greens lead Labor by 134, while early votes favour Labor by 821 and postal by 351; absent votes favour Greens by 34. ABC 15:17 estimates Liberal 20,035 versus Greens 19,157, margin 878, down two from retained estimate. ABC's required flow above 86% is modelled, not observed. ABC reports Greens primary swing -0.3 points locally despite statewide gains. Remaining valid ballots unknown; no final pairing or declaration. Do not use newer primary denominator for older 3CP. VEC 18:00 confirms unchanged district primary totals and no successful candidate listed. ABC 15:17 estimate remains the retrieved observation. Evening VEC district and voting-centre observations confirm unchanged totals and no declaration. ABC 15:17 estimate remains unchanged; historical 2CP endpoint inaccessible. VEC 21:00 district and ordinary centre publication independently confirms unchanged figures and no declaration.",
+    "as_of": "2026-12-04T21:00:07+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
