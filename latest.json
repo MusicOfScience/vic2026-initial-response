@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-05T22:47:20+11:00",
-  "status": "ABC Assembly updated. ABC Council validation failed; prior observation retained where available. VEC Assembly declarations (0/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences validation failed; prior observation retained where available.",
+  "reviewed_at": "2026-12-05T23:47:23+11:00",
+  "status": "Late review: VEC Assembly recheck and Council primary observations at 21:00:15 and ABC Council at 21:00 revalidated unchanged. ABC Assembly retrieval older than retained calls. No newer coherent snapshot verified; prior observations retained. Downloads not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
