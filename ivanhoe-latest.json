@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-05T12:30:06+11:00",
+  "reviewed_at": "2026-12-05T13:52:34+11:00",
   "status": "partial",
-  "status_note": "5 December 12:30 AEDT: newer district primary and ABC estimate verified; ordinary centres retained at last verified observation, historical 2CP superseded. Downloads not independently validated.",
+  "status_note": "VEC Ivanhoe first preferences updated. VEC ordinary centres unchanged; prior observation retained. ABC Ivanhoe estimate updated. VEC indicative 3CP updated.",
   "primary": {
-    "as_of": "2026-12-05T12:00:07+11:00",
+    "as_of": "2026-12-05T13:45:06+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "rows": [
       {
@@ -59,7 +59,7 @@
     ],
     "ballots": 41943,
     "enrolled_pct": 83.48,
-    "note": "Provisional first preferences: 39,542 formal, 2,401 informal, 50,245 enrolled."
+    "note": "Provisional first preferences. 39,542 formal plus 2,401 informal; 50,245 enrolled."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
