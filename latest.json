@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-06T04:02:35+11:00",
-  "status": "Overnight review: VEC Assembly recheck and Council primaries at 5 December 21:00:15 and ABC Council at 21:00 unchanged; ABC Assembly observation older than retained calls. No newer verified snapshot. Downloads not independently validated.",
+  "reviewed_at": "2026-12-06T06:53:01+11:00",
+  "status": "Sunday morning review: VEC statewide observations at 5 December 21:00:15 unchanged; ABC Assembly 18:47 older than retained calls. ABC Council endpoint inaccessible; retained last good allocations. No newer verified snapshot. Downloads listing accessed; spreadsheets not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
