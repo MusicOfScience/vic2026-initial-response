@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-05T13:52:34+11:00",
-  "status": "ABC Assembly updated. ABC Council updated. VEC Assembly declarations (0/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
+  "reviewed_at": "2026-12-05T18:13:55+11:00",
+  "status": "ABC Assembly and Council observations refreshed; allocations unchanged. VEC Council primaries and Assembly recheck updated; no declarations. Historical cumulative Assembly primaries retained separately.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "5 December, 13:47:40 AEDT",
+      "as_of": "5 December, 17:47 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,11 +32,11 @@
           "seats": 7
         }
       ],
-      "note": "ABC reports 85% counted. Media allocations.",
+      "note": "ABC reports 86.7% counted; media calls, not declarations. Seven unresolved.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-05T13:47:40+11:00"
+        "as_of": "2026-12-05T17:47:00+11:00"
       }
     },
     {
@@ -64,7 +64,7 @@
           "vote": 3.93
         }
       ],
-      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared. VEC 21:25:35 confirms aggregates still withheld; 0/88 declared. VEC 1 December 10:30:16 still withholds aggregates; 0/88 declared. VEC 1 December 11:30:16 now explicitly reports recheck-only progress (967,741 ballots, 920,326 formal), not a comparable cumulative count; historical primary snapshot retained. 0/88 declared. VEC 14:15:16 recheck progress: 1,226,034 ballots (25.94% enrolled), 1,164,834 formal and 61,200 informal; 0/88 declared. VEC 16:00:17 recheck-only progress: 1,470,980 ballots (31.12% enrolled), 1,397,485 formal, 73,495 informal; 0/88 declared. VEC 17:00:17 recheck-only progress: 1,700,466 ballots (35.97% enrolled), 1,614,345 formal, 86,121 informal; 0/88 declared. VEC 21:00:16 recheck progress: 1,981,404 ballots (41.92% enrolled), 1,878,765 formal and 102,639 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 09:45:17 recheck progress: 2,084,957 ballots (44.11% enrolled), 1,977,290 formal and 107,667 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 15:30:15: 2,774,408 rechecked ballots (58.69% enrolled), 2,626,032 formal and 148,376 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 19:00:18: 3,268,980 rechecked ballots (69.16% enrolled), 3,090,193 formal and 178,787 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 21:00:15: 3,283,507 rechecked ballots (69.46% enrolled), 3,103,671 formal and 179,836 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 3 December 09:30:16 recheck: 3,316,287 ballots (70.16% enrolled), 3,134,365 formal, 181,922 informal; 0/88 declared. VEC 3 December 16:45:16 recheck: 3,619,029 ballots (76.56% enrolled), 3,416,782 formal and 202,247 informal; 0/88 declared. VEC 3 December 19:15:16 recheck: 3,723,407 ballots (78.77% enrolled), 3,513,438 formal and 209,969 informal; 0/88 declared. VEC 3 December 21:00:18 recheck: 3,784,567 ballots (80.06% enrolled), 3,570,188 formal and 214,379 informal; 0/88 declared. VEC 4 December 09:00:15 recheck: 3,801,268 ballots (80.42% enrolled), 3,585,429 formal, 215,839 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 4 December 13:00:17 recheck: 3,850,046 ballots (81.45% enrolled), 3,631,075 formal, 218,971 informal. Historical cumulative snapshot retained. VEC 4 December 15:00:17 recheck: 3,862,981 ballots (81.72% enrolled), 3,643,458 formal and 219,523 informal; 0/88 declared. VEC 4 December 19:45:15 recheck: 3,914,570 ballots (82.81% enrolled), 3,692,141 formal and 222,429 informal; 0/88 declared. VEC 4 December 20:30:15 recheck: 3,915,449 ballots (82.83% enrolled), 3,692,921 formal, 222,528 informal; 0/88 declared. VEC 4 December 21:00:17 recheck: 3,917,210 ballots (82.87% enrolled), 3,694,583 formal and 222,627 informal; 0/88 declared. VEC 5 December 09:15:15 recheck: 3,918,399 ballots (82.90% enrolled), 3,695,726 formal and 222,673 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 5 December 12:15:16 recheck: 3,939,593 ballots (83.34% enrolled), 3,716,144 formal and 223,449 informal; 0/88 declared. Historical cumulative snapshot retained.",
+      "note": "3,307,277 ballots; 69.97% of enrolment; 3,134,185 formal, 173,092 informal. No declarations. Selected parties; Coalition combined from exact counts. VEC 30 November 13:00:15 temporarily withholds statewide totals during rechecking; retained historical observation. VEC 17:15:14 confirms aggregates still withheld. VEC 19:15:14 confirms aggregates still withheld; 0/88 declared. VEC 21:25:35 confirms aggregates still withheld; 0/88 declared. VEC 1 December 10:30:16 still withholds aggregates; 0/88 declared. VEC 1 December 11:30:16 now explicitly reports recheck-only progress (967,741 ballots, 920,326 formal), not a comparable cumulative count; historical primary snapshot retained. 0/88 declared. VEC 14:15:16 recheck progress: 1,226,034 ballots (25.94% enrolled), 1,164,834 formal and 61,200 informal; 0/88 declared. VEC 16:00:17 recheck-only progress: 1,470,980 ballots (31.12% enrolled), 1,397,485 formal, 73,495 informal; 0/88 declared. VEC 17:00:17 recheck-only progress: 1,700,466 ballots (35.97% enrolled), 1,614,345 formal, 86,121 informal; 0/88 declared. VEC 21:00:16 recheck progress: 1,981,404 ballots (41.92% enrolled), 1,878,765 formal and 102,639 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 09:45:17 recheck progress: 2,084,957 ballots (44.11% enrolled), 1,977,290 formal and 107,667 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 15:30:15: 2,774,408 rechecked ballots (58.69% enrolled), 2,626,032 formal and 148,376 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 19:00:18: 3,268,980 rechecked ballots (69.16% enrolled), 3,090,193 formal and 178,787 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 2 December 21:00:15: 3,283,507 rechecked ballots (69.46% enrolled), 3,103,671 formal and 179,836 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 3 December 09:30:16 recheck: 3,316,287 ballots (70.16% enrolled), 3,134,365 formal, 181,922 informal; 0/88 declared. VEC 3 December 16:45:16 recheck: 3,619,029 ballots (76.56% enrolled), 3,416,782 formal and 202,247 informal; 0/88 declared. VEC 3 December 19:15:16 recheck: 3,723,407 ballots (78.77% enrolled), 3,513,438 formal and 209,969 informal; 0/88 declared. VEC 3 December 21:00:18 recheck: 3,784,567 ballots (80.06% enrolled), 3,570,188 formal and 214,379 informal; 0/88 declared. VEC 4 December 09:00:15 recheck: 3,801,268 ballots (80.42% enrolled), 3,585,429 formal, 215,839 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 4 December 13:00:17 recheck: 3,850,046 ballots (81.45% enrolled), 3,631,075 formal, 218,971 informal. Historical cumulative snapshot retained. VEC 4 December 15:00:17 recheck: 3,862,981 ballots (81.72% enrolled), 3,643,458 formal and 219,523 informal; 0/88 declared. VEC 4 December 19:45:15 recheck: 3,914,570 ballots (82.81% enrolled), 3,692,141 formal and 222,429 informal; 0/88 declared. VEC 4 December 20:30:15 recheck: 3,915,449 ballots (82.83% enrolled), 3,692,921 formal, 222,528 informal; 0/88 declared. VEC 4 December 21:00:17 recheck: 3,917,210 ballots (82.87% enrolled), 3,694,583 formal and 222,627 informal; 0/88 declared. VEC 5 December 09:15:15 recheck: 3,918,399 ballots (82.90% enrolled), 3,695,726 formal and 222,673 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 5 December 12:15:16 recheck: 3,939,593 ballots (83.34% enrolled), 3,716,144 formal and 223,449 informal; 0/88 declared. Historical cumulative snapshot retained. VEC 5 December 17:45:15 recheck: 4,030,762 ballots (85.27% enrolled), 3,802,345 formal, 228,417 informal; 0/88 declared. Historical cumulative snapshot retained.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page"
@@ -72,39 +72,39 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "5 December, 13:45:15 AEDT",
+      "as_of": "5 December, 17:45:15 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 34.44
+          "vote": 34.39
         },
         {
           "party": "Labor",
-          "vote": 16.97
+          "vote": 16.93
         },
         {
           "party": "Greens",
-          "vote": 15.09
+          "vote": 14.91
         },
         {
           "party": "One Nation",
-          "vote": 20.91
+          "vote": 21.15
         },
         {
           "party": "Victorian Socialists",
           "vote": 3.49
         }
       ],
-      "note": "Provisional. 2,093,842 ballots, 44.3% of enrolment. 2,027,680 formal and 66,162 informal. Selected parties’ shares of formal votes.",
+      "note": "Provisional: 2,237,689 ballots, 47.34% of enrolment; 2,167,389 formal and 70,300 informal. Selected parties, shares of formal votes. 0/8 regions declared.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-05T13:45:15+11:00"
+        "as_of": "2026-12-05T17:45:15+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "5 December, 13:30:00 AEDT",
+      "as_of": "5 December, 17:45 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -131,15 +131,42 @@
           "seats": 5
         }
       ],
-      "note": "ABC reports 44.2% counted. Media allocations. Coalition 12 won + 2 likely; Greens 6 won + 0 likely; Labor 5 won + 1 likely; One Nation 7 won + 2 likely.",
+      "note": "ABC reports 47.5% counted. Coalition 12 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely; One Nation 7 won + 2 likely. Five unresolved; not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-05T13:30:00+11:00"
+        "as_of": "2026-12-05T17:45:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Saturday evening count advances; allocations unchanged",
+      "text": "Assembly recheck reaches 3,802,345 formal votes: Coalition 35.62%, Labor 17.96%, Greens 14.82%, One Nation 20.40%, Victorian Socialists 3.96%. Council adds 139,709 formal votes since 13:45; Labor leads Greens by 43,734, with Greens share down to 14.91% from 15.09%. ABC allocations remain unchanged; 23 Coalition and One Nation Council won-or-likely positions are not a voting agreement. No official declarations. Recheck progress is not cumulative turnout.",
+      "sources": [
+        {
+          "label": "VEC Assembly",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-05T17:45:15+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-05T17:45:15+11:00"
+        },
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-05T17:47:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-05T17:45:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Saturday midday count advances; Assembly calls unchanged",
