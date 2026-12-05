@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-05T21:53:31+11:00",
-  "status": "Evening VEC recheck and Council primary counts updated; ABC allocations unchanged; no official declarations. Historical cumulative Assembly primaries retained separately.",
+  "reviewed_at": "2026-12-05T22:47:20+11:00",
+  "status": "ABC Assembly updated. ABC Council validation failed; prior observation retained where available. VEC Assembly declarations (0/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences validation failed; prior observation retained where available.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "5 December, 20:47 AEDT",
+      "as_of": "5 December, 20:47:25 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,11 +32,11 @@
           "seats": 7
         }
       ],
-      "note": "ABC reports 87.3% counted; media calls, not declarations. Seven unresolved.",
+      "note": "ABC reports 87.3% counted. Media allocations.",
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-05T20:47:00+11:00"
+        "as_of": "2026-12-05T20:47:25+11:00"
       }
     },
     {
