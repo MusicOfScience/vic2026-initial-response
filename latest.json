@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-06T15:47:59+11:00",
-  "status": "New VEC statewide observations at 15:30 AEDT; retained ABC allocations pending verified newer complete tables. Downloads listing accessed; spreadsheets not validated.",
+  "reviewed_at": "2026-12-06T23:44:21+11:00",
+  "status": "Newer ABC allocations verified; VEC primary tables retained at original timestamps pending full party-table validation.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "6 December, 14:32:00 AEDT",
+      "as_of": "6 December, 21:03 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,11 +32,11 @@
           "seats": 7
         }
       ],
-      "note": "ABC 87.8% counted; 81 media calls, seven unresolved; not declarations.",
+      "note": "ABC 88.9% counted; 81 media calls, seven unresolved; not declarations.",
       "source": {
-        "label": "ABC party totals",
-        "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-06T14:32:00+11:00"
+        "label": "ABC live results",
+        "url": "https://www.abc.net.au/news/elections/vic/2026/results",
+        "as_of": "2026-12-06T21:03:00+11:00"
       }
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "6 December, 09:45:00 AEDT",
+      "as_of": "6 December, 18:45 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -132,15 +132,37 @@
           "seats": 5
         }
       ],
-      "note": "ABC 51.2% counted; Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely; five unresolved. Not declarations.",
+      "note": "ABC 60.6% counted; Coalition 12 won + 2 likely; One Nation 7 won + 2 likely; Greens 6 won; Labor 5 won + 1 likely; five unresolved. Not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-06T09:45:00+11:00"
+        "as_of": "2026-12-06T18:45:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Sunday evening: allocations unchanged as recheck advances",
+      "text": "VEC 21:00:16 reports 3,894,425 rechecked formal Assembly votes and 236,341 informal, totalling 4,130,766 (87.39% of enrolment); zero districts declared. ABC calls remain unchanged. Council ABC won-or-likely allocation remains 35 positions, five unresolved. Pascoe Vale is an ABC Greens gain while Kororoit and Sydenham are Liberal gains from Labor, illustrating geographic variation rather than uniform voter movement. Official primary share snapshots remain separately dated.",
+      "sources": [
+        {
+          "label": "ABC live results",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results",
+          "as_of": "2026-12-06T21:03:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-06T18:45:00+11:00"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-06T21:00:16+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Sunday 15:30: further counting progress",
