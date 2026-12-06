@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-07T02:35:22+11:00",
+  "reviewed_at": "2026-12-07T04:20:48+11:00",
   "status": "partial",
-  "status_note": "District primary reconfirmed; ordinary-centre table verified at newer 20:30 observation with unchanged totals. Historical 2CP inaccessible and superseded by indicative 3CP.",
+  "status_note": "District primary reconfirmed; ABC 21:03 preference estimate verified. Ordinary-centre snapshot retained pending full row reconciliation; historical 2CP inaccessible.",
   "primary": {
     "as_of": "2026-12-06T21:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
@@ -217,9 +217,9 @@
     "note": "All 16 ordinary centres reconfirmed at 20:30:06; 14,116 formal, Labor 3,070, Liberal 4,394, Greens 3,204, Socialists 950. Separately dated from district primary."
   },
   "assessment": {
-    "headline": "Ivanhoe: Labor primary advantage narrows",
-    "text": "VEC 21:00:07 records Labor 9,085 and Greens 8,268, a gap of 817 versus 892 in the retained afternoon primary count. Liberal leads primaries with 15,387. The separately reported indicative 3CP totals 39,192: Liberal 18,346, Greens 11,263, Labor 9,583; not a final exclusion or pairing. ABC 15:47 estimated a Liberal lead of 859, not an official distribution; newer district-wide ABC listing reports 90.6% counted but the retrieved guide is older. 20:30 ordinary-centre snapshot shows Greens ahead of Labor by 134; do not merge with current district totals. Remaining valid ballots unknown.",
-    "as_of": "2026-12-06T21:00:07+11:00",
+    "headline": "Ivanhoe: ABC estimated Liberal margin narrows to 725",
+    "text": "VEC 21:00:07 records Labor 9,085 and Greens 8,268, a primary gap of 817; Liberal leads with 15,387. ABC 21:03 estimates Liberal 21,794 versus Greens 21,069 (725 margin), with 90.6% counted. ABC interprets the indicative 3CP as pointing to Labor exclusion and estimates Greens would need over 86% of the distributed Labor pile; this is not an observed transfer rate or final declaration. Retained 20:30 ordinary-centre snapshot has Greens ahead of Labor by 134; separate ballot population. Remaining valid ballots unknown.",
+    "as_of": "2026-12-06T21:03:00+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
