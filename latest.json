@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-07T04:20:48+11:00",
-  "status": "Official statewide primary snapshots advanced to Sunday 21:00:16 AEDT; ABC allocations retained at their original observations. No final declarations in official snapshots.",
+  "reviewed_at": "2026-12-07T06:50:03+11:00",
+  "status": "Monday morning review: Sunday 21:00 VEC and 21:03 ABC observations reconfirmed; no newer statewide count established. Original observation timestamps retained. Council combined Coalition share checked against raw counts.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -144,7 +144,7 @@
     {
       "kind": "context",
       "title": "Sunday evening official primary tables reconciled",
-      "text": "Assembly Greens and Victorian Socialists total 737,908 rechecked first preferences, 40,510 above Labor; separate parties, not a unified bloc. Council Labor leads Greens by 56,599, while Coalition has 35.16% and One Nation 21.07% of formal primaries. Council seats depend on regional distributions; the ABC's 23 combined Coalition and One Nation won-or-likely positions do not establish a voting agreement.",
+      "text": "Assembly Greens and Victorian Socialists total 737,908 rechecked first preferences, 40,510 above Labor; separate parties, not a unified bloc. Council Labor leads Greens by 56,599, while Coalition has 35.17% and One Nation 21.07% of formal primaries. Council seats depend on regional distributions; the ABC's 23 combined Coalition and One Nation won-or-likely positions do not establish a voting agreement.",
       "sources": [
         {
           "label": "VEC district count",
