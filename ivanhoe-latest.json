@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-06T09:33:41+11:00",
-  "status": "retained",
-  "status_note": "District 5 December 21:00:06 reconfirmed; retrieved booth observations 20:15:07 or earlier predate retained rows. ABC 15:47 observation retained. Historical 2CP endpoint inaccessible; indicative 3CP unchanged. No newer verified section; evidence timestamps preserved.",
+  "reviewed_at": "2026-12-06T14:52:24+11:00",
+  "status": "partial",
+  "status_note": "Newer official primary and booth observations reconfirm unchanged counts; historical 2CP retained, superseded by indicative 3CP; endpoint inaccessible. ABC Saturday 15:47 estimate unchanged.",
   "primary": {
-    "as_of": "2026-12-05T21:00:06+11:00",
-    "source": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+    "as_of": "2026-12-06T14:30:07+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
@@ -82,8 +82,8 @@
     "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
   },
   "booths": {
-    "as_of": "2026-12-05T21:00:06+11:00",
-    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
+    "as_of": "2026-12-06T14:45:06+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
         "centre": "Banyule",
@@ -214,15 +214,15 @@
         "socialists": 110
       }
     ],
-    "note": "All 16 ordinary centres revalidated against 21:00 VEC table; 14,116 formal, Labor 3,070, Liberal 4,394, Greens 3,204, Socialists 950."
+    "note": "All 16 ordinary centres reconfirmed at 14:45; 14,116 formal, Labor 3,070, Liberal 4,394, Greens 3,204, Socialists 950."
   },
   "assessment": {
-    "headline": "Ivanhoe: evening count unchanged; voting categories differ",
-    "text": "VEC 21:00 confirms 42,062 formal votes and Labor primary lead over Greens of 892. Ordinary votes favour Greens over Labor by 134 and absent votes by 34; Labor leads Greens by 716 early and 344 postal votes. These reconcile to 892. Indicative 3CP remains 39,192 (Liberal 18,346, Greens 11,263, Labor 9,583), 2,870 fewer than current formal votes. ABC 15:47 estimates Liberal lead 856 and describes a required Greens transfer above 86% from Labor at exclusion; not an observed final transfer. No declaration; remaining valid ballots unknown.",
-    "as_of": "2026-12-05T21:00:06+11:00",
+    "headline": "Ivanhoe: Sunday afternoon reconfirms unchanged count",
+    "text": "VEC Sunday 14:30 confirms 42,062 formal votes and Labor primary lead over Greens of 892. Ordinary votes favour Greens over Labor by 134 and absent votes by 34; Labor leads Greens by 716 early and 344 postal votes. These reconcile to 892. Indicative 3CP remains 39,192 (Liberal 18,346, Greens 11,263, Labor 9,583), 2,870 fewer than current formal votes. ABC 15:47 estimates Liberal lead 856 and describes a required Greens transfer above 86% from Labor at exclusion; not an observed final transfer. No declaration; remaining valid ballots unknown. ABC estimate remains dated Saturday; final pairing is not declared.",
+    "as_of": "2026-12-06T14:30:07+11:00",
     "sources": [
-      "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
-      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
+      "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
       "https://www.abc.net.au/news/elections/vic/2026/guide/ivan"
     ]
   }
