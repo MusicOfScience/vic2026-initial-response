@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-07T02:35:22+11:00",
-  "status": "Council ABC observation advanced to 21:00; allocations unchanged. Other snapshots retained at their evidence timestamps; newer complete official statewide tables not validated.",
+  "reviewed_at": "2026-12-07T04:20:48+11:00",
+  "status": "Official statewide primary snapshots advanced to Sunday 21:00:16 AEDT; ABC allocations retained at their original observations. No final declarations in official snapshots.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -41,11 +41,11 @@
     },
     {
       "title": "Assembly — VEC rechecked first preferences",
-      "as_of": "6 December, 15:30:16 AEDT",
+      "as_of": "6 December, 21:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 35.56
+          "vote": 35.48
         },
         {
           "party": "Labor",
@@ -53,54 +53,54 @@
         },
         {
           "party": "Greens",
-          "vote": 14.9
+          "vote": 14.94
         },
         {
           "party": "One Nation",
-          "vote": 20.41
+          "vote": 20.42
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.98
+          "vote": 4
         }
       ],
-      "note": "Recheck only: 4,087,126 ballots (86.46% of enrolment), 3,854,879 formal and 232,247 informal; selected shares of formal rechecked votes. 0/88 declared.",
+      "note": "Recheck only: 4,130,766 ballots (87.39% of enrolment), 3,894,425 formal and 236,341 informal; selected shares of formal votes. 0/88 districts declared.",
       "source": {
         "label": "VEC district count",
         "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-        "as_of": "2026-12-06T15:30:16+11:00"
+        "as_of": "2026-12-06T21:00:16+11:00"
       }
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "6 December, 15:30:16 AEDT",
+      "as_of": "6 December, 21:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 34.88
+          "vote": 35.17
         },
         {
           "party": "Labor",
-          "vote": 16.87
+          "vote": 16.73
         },
         {
           "party": "Greens",
-          "vote": 14.66
+          "vote": 14.69
         },
         {
           "party": "One Nation",
-          "vote": 21.27
+          "vote": 21.07
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.33
+          "vote": 3.41
         }
       ],
-      "note": "Provisional: 2,654,586 ballots (56.16% of enrolment), 2,573,634 formal and 80,952 informal; selected shares of formal votes. 0/8 regions declared.",
+      "note": "Provisional: 2,864,631 ballots (60.6% of enrolment), 2,778,896 formal and 85,735 informal; selected shares of formal votes. 0/8 regions declared.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-06T15:30:16+11:00"
+        "as_of": "2026-12-06T21:00:16+11:00"
       }
     },
     {
@@ -141,6 +141,28 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Sunday evening official primary tables reconciled",
+      "text": "Assembly Greens and Victorian Socialists total 737,908 rechecked first preferences, 40,510 above Labor; separate parties, not a unified bloc. Council Labor leads Greens by 56,599, while Coalition has 35.16% and One Nation 21.07% of formal primaries. Council seats depend on regional distributions; the ABC's 23 combined Coalition and One Nation won-or-likely positions do not establish a voting agreement.",
+      "sources": [
+        {
+          "label": "VEC district count",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-06T21:00:16+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-06T21:00:16+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-06T21:00:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Sunday evening: allocations unchanged as recheck advances",
