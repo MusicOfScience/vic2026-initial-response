@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-08T01:22:00+11:00",
-  "status": "Overnight review: official 21:00 tables reconciled; ABC Assembly retained because retrieved observation older, Council unchanged. No declarations in official observations.",
+  "reviewed_at": "2026-12-08T02:14:03+11:00",
+  "status": "Overnight review: VEC statewide observations unchanged at 21:00; ABC Council observation advanced to 21:00 with unchanged allocations. Older ABC Assembly observation rejected.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -105,7 +105,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "7 December, 19:45 AEDT",
+      "as_of": "7 December, 21:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -136,7 +136,7 @@
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-07T19:45:00+11:00"
+        "as_of": "2026-12-07T21:00:00+11:00"
       }
     }
   ],
