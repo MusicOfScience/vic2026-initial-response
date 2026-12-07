@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-08T02:14:03+11:00",
-  "status": "Overnight review: VEC statewide observations unchanged at 21:00; ABC Council observation advanced to 21:00 with unchanged allocations. Older ABC Assembly observation rejected.",
+  "reviewed_at": "2026-12-08T03:58:33+11:00",
+  "status": "Overnight review: VEC statewide timestamps unchanged at 7 December 21:00:15; ABC Council unchanged at 21:00; retrieved ABC Assembly 18:17 older than retained 19:02 and rejected. No newer verified snapshot. Downloads not validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
