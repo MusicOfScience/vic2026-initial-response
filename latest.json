@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-08T03:58:33+11:00",
-  "status": "Overnight review: VEC statewide timestamps unchanged at 7 December 21:00:15; ABC Council unchanged at 21:00; retrieved ABC Assembly 18:17 older than retained 19:02 and rejected. No newer verified snapshot. Downloads not validated.",
+  "reviewed_at": "2026-12-08T07:51:29+11:00",
+  "status": "Morning review: ABC Assembly party totals verified at 7 December 20:47 AEDT, unchanged allocations. VEC statewide observations retained at 21:00:15; Council projection retained. Individual regional tables and downloads not fully validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "7 December, 19:02 AEDT",
+      "as_of": "7 December, 20:47 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -34,9 +34,9 @@
       ],
       "note": "ABC 89.5% counted; 81 calls, seven unresolved; not declarations.",
       "source": {
-        "label": "ABC live results",
-        "url": "https://www.abc.net.au/news/elections/vic/2026/results",
-        "as_of": "2026-12-07T19:02:00+11:00"
+        "label": "ABC party totals",
+        "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+        "as_of": "2026-12-07T20:47:00+11:00"
       }
     },
     {
