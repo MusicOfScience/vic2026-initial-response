@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-08T20:50:49+11:00",
-  "status": "Evening statewide tables reconciled; ABC allocations unchanged. Individual regional results and spreadsheets not independently validated.",
+  "reviewed_at": "2026-12-08T21:40:11+11:00",
+  "status": "21:00 VEC tables reconciled; ABC allocations unchanged. Regional tables retrieved but not independently reconciled; spreadsheets inaccessible.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "8 December, 20:33:00 AEDT",
+      "as_of": "8 December, 21:02:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -36,12 +36,12 @@
       "source": {
         "label": "ABC party totals",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-08T20:33:00+11:00"
+        "as_of": "2026-12-08T21:02:00+11:00"
       }
     },
     {
       "title": "Assembly — VEC rechecked first preferences",
-      "as_of": "8 December, 20:30:17 AEDT",
+      "as_of": "8 December, 21:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -64,16 +64,16 @@
           "vote": 4.01
         }
       ],
-      "note": "Recheck: 4,244,175 ballots (89.79% of enrolment), 3,999,673 formal, 244,502 informal; selected formal shares. 0/88 declared.",
+      "note": "Recheck: 4,243,730 ballots (89.78% of enrolment), 3,999,674 formal, 244,056 informal; selected formal shares. 0/88 declared.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
-        "as_of": "2026-12-08T20:30:17+11:00"
+        "as_of": "2026-12-08T21:00:16+11:00"
       }
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "8 December, 20:45:15 AEDT",
+      "as_of": "8 December, 21:00:16 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -100,12 +100,12 @@
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-08T20:45:15+11:00"
+        "as_of": "2026-12-08T21:00:16+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "8 December, 20:15:00 AEDT",
+      "as_of": "8 December, 20:45:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -136,11 +136,38 @@
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-08T20:15:00+11:00"
+        "as_of": "2026-12-08T20:45:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Late recheck reduces reported informal count",
+      "text": "At 21:00 VEC Assembly formal votes increase by one while informal votes decrease by 446, a net reduction of 445 ballots compared with 20:30. This is a recheck revision, not evidence of voter movement or a known cause. Council totals unchanged. ABC allocations unchanged; no official declarations. Full preference distributions remain necessary.",
+      "sources": [
+        {
+          "label": "ABC party totals",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
+          "as_of": "2026-12-08T21:02:00+11:00"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-08T21:00:16+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-08T21:00:16+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-08T20:45:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Late evening: Council count passes 80% of enrolment",
