@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-08T21:40:11+11:00",
-  "status": "21:00 VEC tables reconciled; ABC allocations unchanged. Regional tables retrieved but not independently reconciled; spreadsheets inaccessible.",
+  "reviewed_at": "2026-12-08T22:34:21+11:00",
+  "status": "22:34 review: retained 21:00 VEC and 21:02 Assembly ABC snapshots; no newer verified allocations. Council regional projections unchanged; individual official regional tables and downloads not reconciled.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
