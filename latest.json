@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T04:47:38+11:00",
-  "status": "9 December 04:47 AEDT review: VEC statewide tables reconfirmed at 8 December 21:00:16; ABC Assembly 21:02 unchanged; ABC Council 21:00 confirms unchanged allocations. No newer official count established. Regional downloads not independently reconciled.",
+  "reviewed_at": "2026-12-09T05:31:52+11:00",
+  "status": "9 December 05:31 AEDT review: VEC statewide 8 December 21:00:16 and ABC Assembly 21:02 / Council 21:00 reconfirmed unchanged. No newer verified count. Regional downloads not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
