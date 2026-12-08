@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-08T20:50:49+11:00",
+  "reviewed_at": "2026-12-08T21:40:11+11:00",
   "status": "partial",
-  "status_note": "Primary and all ordinary centres reconfirmed unchanged at 20:30:06 AEDT. Historical 2CP inaccessible; retained. ABC estimate unchanged at 17:17. Spreadsheet not independently validated.",
+  "status_note": "All primary and ordinary centre figures reconfirmed unchanged at 21:00:07 AEDT. Historical 2CP and XLS inaccessible; ABC estimate unchanged at 17:17.",
   "primary": {
-    "as_of": "2026-12-08T20:30:06+11:00",
+    "as_of": "2026-12-08T21:00:07+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
     "rows": [
       {
@@ -82,7 +82,7 @@
     "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
   },
   "booths": {
-    "as_of": "2026-12-08T20:30:06+11:00",
+    "as_of": "2026-12-08T21:00:07+11:00",
     "source": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
@@ -218,8 +218,8 @@
   },
   "assessment": {
     "headline": "Ivanhoe: 103 additional formal votes; ABC estimated margin narrows to 666",
-    "text": "VEC 17:45:07: 43,474 formal primaries; Labor leads Greens by 734, down from 753. Indicative 3CP remains Liberal 20,221, Greens 12,685, Labor 10,457 (43,363 total), 111 fewer than current primaries; not synchronous. Greens lead Labor by 2,228 at that indicative stage. ABC 17:17 estimates Liberal 22,070 versus Greens 21,404, a 666-vote margin; not an observed final preference count. ABC commentary says Greens need more than 86% of Labor transfers; actual final flows unknown. Ordinary centres at 18:00 show Greens ahead of Labor by 133; Labor ahead by 685 in early votes and 182 in declaration votes. Remaining valid ballots unknown; no declaration. Evening review: VEC primary and ordinary centre tables reconfirmed unchanged at 18:15 and 18:45 respectively. ABC reporting on 8 December says full Assembly preference distribution starts Thursday 10 December; no new Ivanhoe final transfers observed. Late evening: all eight primary totals and 16 ordinary centres reconfirmed unchanged at 20:30:06; no newer ABC estimate or final transfers established.",
-    "as_of": "2026-12-08T20:30:06+11:00",
+    "text": "VEC 17:45:07: 43,474 formal primaries; Labor leads Greens by 734, down from 753. Indicative 3CP remains Liberal 20,221, Greens 12,685, Labor 10,457 (43,363 total), 111 fewer than current primaries; not synchronous. Greens lead Labor by 2,228 at that indicative stage. ABC 17:17 estimates Liberal 22,070 versus Greens 21,404, a 666-vote margin; not an observed final preference count. ABC commentary says Greens need more than 86% of Labor transfers; actual final flows unknown. Ordinary centres at 18:00 show Greens ahead of Labor by 133; Labor ahead by 685 in early votes and 182 in declaration votes. Remaining valid ballots unknown; no declaration. Evening review: VEC primary and ordinary centre tables reconfirmed unchanged at 18:15 and 18:45 respectively. ABC reporting on 8 December says full Assembly preference distribution starts Thursday 10 December; no new Ivanhoe final transfers observed. Late evening: all eight primary totals and 16 ordinary centres reconfirmed unchanged at 20:30:06; no newer ABC estimate or final transfers established. At 21:00:07 the VEC primary and ordinary centre figures remain unchanged; ABC estimate remains dated 17:17. No new final preference evidence established.",
+    "as_of": "2026-12-08T21:00:07+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
