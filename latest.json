@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T05:31:52+11:00",
-  "status": "9 December 05:31 AEDT review: VEC statewide 8 December 21:00:16 and ABC Assembly 21:02 / Council 21:00 reconfirmed unchanged. No newer verified count. Regional downloads not independently validated.",
+  "reviewed_at": "2026-12-09T08:34:44+11:00",
+  "status": "9 December 08:34 AEDT review: VEC statewide 8 December 21:00:16 and ABC Assembly 21:02 reconfirmed; Council allocations unchanged in retrieved table. No newer verified count. Regional downloads not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -141,6 +141,22 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Wednesday: amalgamation and declaration timetable",
+      "text": "The VEC schedule provides for completion of district ballot amalgamation on 9 December and commencement of declaration activity where a candidate has an absolute majority of first preferences. Full preference distributions begin on 10 December. The retained statewide observations show no declarations as of Tuesday evening; the timetable is not evidence that any declaration has occurred.",
+      "sources": [
+        {
+          "label": "VEC counting timetable",
+          "url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-votes-are-counted"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-08T21:00:16+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Late recheck reduces reported informal count",
