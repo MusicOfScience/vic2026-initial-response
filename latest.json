@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T00:39:06+11:00",
-  "status": "9 December 00:39 AEDT review: retained last verified snapshots; VEC statewide pages still dated 8 December 21:00:16, ABC Assembly 21:02, Council allocations unchanged. Regional tables and downloads not independently reconciled; no newer verified figures.",
+  "reviewed_at": "2026-12-09T03:08:52+11:00",
+  "status": "9 December 03:08 AEDT review: retained snapshots. VEC statewide tables reconfirmed at 8 December 21:00:16; ABC Assembly 21:02 and Council allocations unchanged. No newer verified figures; regional downloads not independently reconciled.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
