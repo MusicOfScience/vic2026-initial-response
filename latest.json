@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T21:49:14+11:00",
-  "status": "9 December 21:49 AEDT: refreshed verified ABC allocations and reconciled VEC tables where available; regional downloads not independently validated.",
+  "reviewed_at": "2026-12-09T22:49:14+11:00",
+  "status": "9 December 22:49 AEDT: retained last verified snapshots. Retrieved ABC and VEC Council observations match retained timestamps; retrieved Assembly VEC observation older. No newer verified numbers; regional downloads not validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
