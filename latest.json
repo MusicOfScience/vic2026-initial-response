@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T23:49:14+11:00",
-  "status": "9 December 23:49 AEDT: statewide VEC and ABC observations match retained timestamps; no newer statewide numbers verified. Regional downloads not validated.",
+  "reviewed_at": "2026-12-10T00:49:13+11:00",
+  "status": "10 December 00:49 AEDT: ABC Assembly 21:03 confirms unchanged allocations; VEC statewide and ABC Council observations unchanged. Downloads not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "9 December, 19:03:00 AEDT",
+      "as_of": "9 December, 21:03:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -36,7 +36,7 @@
       "source": {
         "label": "ABC live results",
         "url": "https://www.abc.net.au/news/elections/vic-election-2026",
-        "as_of": "2026-12-09T19:03:00+11:00"
+        "as_of": "2026-12-09T21:03:00+11:00"
       }
     },
     {
@@ -141,6 +141,27 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Full preference distributions scheduled for Thursday",
+      "text": "VEC schedules full district preference distributions from 10 December, with district declarations expected 9–15 December and Council declarations 16–18 December. Counting may continue after a declaration. ABC Assembly 21:03 confirms 81 calls and seven unresolved; Council 21:00 retains 33 won, four likely and three unresolved. No newer official statewide count verified.",
+      "sources": [
+        {
+          "label": "VEC counting timetable",
+          "url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-votes-are-counted"
+        },
+        {
+          "label": "ABC Assembly",
+          "url": "https://www.abc.net.au/news/elections/vic-election-2026",
+          "as_of": "2026-12-09T21:03:00+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-09T21:00:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Evening recheck and first declared district",
