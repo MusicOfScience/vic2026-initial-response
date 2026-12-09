@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T22:49:14+11:00",
-  "status": "9 December 22:49 AEDT: retained last verified snapshots. Retrieved ABC and VEC Council observations match retained timestamps; retrieved Assembly VEC observation older. No newer verified numbers; regional downloads not validated.",
+  "reviewed_at": "2026-12-09T23:49:14+11:00",
+  "status": "9 December 23:49 AEDT: statewide VEC and ABC observations match retained timestamps; no newer statewide numbers verified. Regional downloads not validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
