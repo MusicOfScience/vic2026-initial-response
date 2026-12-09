@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-09T14:12:26+11:00",
-  "status": "9 December 14:12 AEDT: newer VEC statewide and ABC observations verified; allocations unchanged. Regional spreadsheets not independently validated.",
+  "reviewed_at": "2026-12-09T16:49:13+11:00",
+  "status": "9 December 16:49 AEDT: newer statewide counts verified; VEC reports first district declaration, identity not independently established. ABC allocations unchanged against published snapshot. Regional downloads not independently validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "9 December, 11:02:00 AEDT",
+      "as_of": "9 December, 13:02:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -32,80 +32,80 @@
           "seats": 7
         }
       ],
-      "note": "ABC 90.5% counted; 81 calls, seven unresolved; not declarations.",
+      "note": "ABC 90.9% counted; 81 calls, seven unresolved; Albert Park called Liberal gain; not declarations.",
       "source": {
         "label": "ABC live results",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results",
-        "as_of": "2026-12-09T11:02:00+11:00"
+        "as_of": "2026-12-09T13:02:00+11:00"
       }
     },
     {
       "title": "Assembly — VEC rechecked first preferences",
-      "as_of": "9 December, 13:00:17 AEDT",
+      "as_of": "9 December, 16:00:18 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 35.31
+          "vote": 35.28
         },
         {
           "party": "Labor",
-          "vote": 17.94
+          "vote": 17.93
         },
         {
           "party": "Greens",
-          "vote": 15
+          "vote": 15.03
         },
         {
           "party": "One Nation",
-          "vote": 20.45
+          "vote": 20.46
         },
         {
           "party": "Victorian Socialists",
           "vote": 4.03
         }
       ],
-      "note": "4,280,959 ballots (90.57% of enrolment), 4,034,422 formal, 246,537 informal; 0/88 declared. Selected formal vote shares.",
+      "note": "4,297,109 ballots (90.91% of enrolment), 4,049,516 formal, 247,593 informal; 1/88 declared. Selected formal vote shares.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
-        "as_of": "2026-12-09T13:00:17+11:00"
+        "as_of": "2026-12-09T16:00:18+11:00"
       }
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "9 December, 13:00:17 AEDT",
+      "as_of": "9 December, 16:00:18 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 34.6
+          "vote": 34.51
         },
         {
           "party": "Labor",
-          "vote": 16.89
+          "vote": 16.87
         },
         {
           "party": "Greens",
-          "vote": 14.87
+          "vote": 14.93
         },
         {
           "party": "One Nation",
-          "vote": 21.08
+          "vote": 21.07
         },
         {
           "party": "Victorian Socialists",
-          "vote": 3.53
+          "vote": 3.56
         }
       ],
-      "note": "3,952,452 ballots (83.62% of enrolment), 3,835,490 formal, 116,962 informal; 0/8 regions declared. Selected formal vote shares.",
+      "note": "4,058,589 ballots (85.86% of enrolment), 3,938,618 formal, 119,971 informal; 0/8 regions declared. Selected formal vote shares.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-09T13:00:17+11:00"
+        "as_of": "2026-12-09T16:00:18+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "9 December, 13:00:00 AEDT",
+      "as_of": "9 December, 16:00:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -132,15 +132,42 @@
           "seats": 3
         }
       ],
-      "note": "ABC 83.8% counted; Coalition 13 won + 3 likely; One Nation 8 won + 1 likely; Greens and Labor six won each; three unresolved. Not declarations.",
+      "note": "ABC 86.1% counted; Coalition 13 won + 3 likely; One Nation 8 won + 1 likely; Labor and Greens six won each; three unresolved. Not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-09T13:00:00+11:00"
+        "as_of": "2026-12-09T16:00:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "First district declaration recorded; Council count advances",
+      "text": "VEC at 16:00 reports one of 88 districts declared and no regions declared. Since 13:00 formal totals rise by 15,094 Assembly and 103,128 Council. Greens and Victorian Socialists together have 771,757 Assembly first preferences, 45,692 above Labor; they are separate parties. Council Labor leads Greens by 76,359. ABC at 13:02 calls Albert Park a Liberal gain, restoring 69 Coalition calls after the earlier 12:02 observation of 68; seven seats remain unresolved. ABC Council at 16:00 retains three unresolved positions in Northern Metropolitan, Northern Victoria and Eastern Victoria. Neither Labor nor Greens has an allocation in the latter two. Combined Coalition and One Nation allocations of 25 do not establish a voting agreement.",
+      "sources": [
+        {
+          "label": "ABC live results",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results",
+          "as_of": "2026-12-09T13:02:00+11:00"
+        },
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-09T16:00:18+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-09T16:00:18+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-09T16:00:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Wednesday count advances without new calls",
