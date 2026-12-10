@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-10T23:17:00+11:00",
-  "status": "retained",
-  "status_note": "23:17 AEDT retrieval audit: VEC 21:00 primary and displayed indicative 3CP reconfirmed. Historical Labor–Liberal 2CP superseded by 3CP, not a live retrieval requirement. Official primary and 3CP workbook links located but binary contents not retrievable here; original evidence dates retained.",
+  "reviewed_at": "2026-12-10T23:33:29+11:00",
+  "status": "partial",
+  "status_note": "VEC Ivanhoe first preferences validation failed; prior observation retained where available. VEC ordinary centres validation failed; prior observation retained where available. ABC Ivanhoe estimate updated. VEC indicative 3CP updated.",
   "primary": {
     "as_of": "2026-12-10T21:00:08+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
