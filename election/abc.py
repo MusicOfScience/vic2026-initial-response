@@ -79,6 +79,7 @@ def council(body):
             "unexpected ABC Council seat universe")
 
     summary = {}
+    remaining = None
     for item in root.one("ul", **{"class": "lcr-parties"}).find("li"):
         name = party(item.one("span", **{"class": "lcr-pname"}).text())
         seats = item.one("span", **{"class": "lcr-seats"})
@@ -86,6 +87,10 @@ def council(body):
         likely = len(list(seats.find("i", **{"class": "likely"})))
         require(name not in summary and integer(item.one("span", **{"class": "lcr-badge"}).text()) == len(icons),
                 "ABC Council summary seat total disagrees with allocation")
+        if name == "Seats remaining":
+            require(remaining is None and likely == 0, "invalid ABC remaining-seat summary")
+            remaining = len(icons)
+            continue
         summary[name] = (len(icons) - likely, likely)
 
     rows = []
@@ -101,6 +106,8 @@ def council(body):
         rows.append(dict(party=name, won=len(icons) - likely, likely=likely))
     require(bool(rows) and summary.keys() <= {row["party"] for row in rows}, "incomplete ABC Council allocation")
     unallocated = seat_allocation(rows, 40)
+    require(remaining is None or remaining == unallocated,
+            "ABC remaining-seat summary disagrees with party allocations")
     cards = list(root.find("div", **{"class": "lcr-card"}))
     unique((card.one("h3").text() for card in cards), "ABC Council regions")
     require(len(cards) == 8, "missing ABC Council regional allocations")

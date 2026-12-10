@@ -50,6 +50,31 @@ class Adapters(unittest.TestCase):
                 self.assertEqual(sum(r["won"] + r["likely"] for r in data["rows"]) + data["unallocated"], total)
                 self.assertEqual(data["unallocated"], unresolved)
 
+    def test_council_remaining_summary_is_not_a_party(self):
+        prefix, raw = fixture("abcc.html").split(b">", 1)
+        page = json.loads(raw.removesuffix(b"</script>"))
+        def patch_guide(value):
+            if isinstance(value, dict):
+                if value.get("name") == "ElectionGuide":
+                    html = value["props"]["html"]
+                    open_card = ('<li><span class="lcr-pname">Seats remaining</span>'
+                                 '<span class="lcr-badge">5</span><span class="lcr-seats">'
+                                 + '<i class="open"></i>' * 5 + '</span></li>')
+                    start = html.index('class="lcr-parties"')
+                    end = html.index("</ul>", start)
+                    value["props"]["html"] = html[:end] + open_card + html[end:]
+                else:
+                    for child in value.values():
+                        patch_guide(child)
+            elif isinstance(value, list):
+                for child in value:
+                    patch_guide(child)
+        patch_guide(page)
+        body = prefix + b">" + json.dumps(page).encode() + b"</script>"
+        result = abc.council(body).data
+        self.assertEqual(result["unallocated"], 5)
+        self.assertNotIn("Seats remaining", [r["party"] for r in result["rows"]])
+
     def test_bad_seat_total(self):
         body = embedded_body("abc.html", lambda r: r["totals"]["accumulatedParties"]["ALL"]["data"][0]
                              .update(seatsWon=88))
@@ -175,6 +200,29 @@ class Reviews(unittest.TestCase):
         self.state["chambers"].append(duplicate)
         with self.assertRaisesRegex(common.Invalid, "missing or duplicate statewide section"):
             review.validate_feeds(self.state, self.district)
+
+    def test_newer_public_feed_reconciles_older_observation_store(self):
+        self.collect()
+        old = copy.deepcopy(self.store["sections"]["vec_ivanhoe_primary"])
+        old["data"]["formal"] -= 1
+        old["as_of"] = old["source_watermark"] = "2026-12-02T14:45:07+11:00"
+        self.store["sections"]["vec_ivanhoe_primary"] = old
+        retained = copy.deepcopy(self.district["primary"])
+        self.collect(moment=NOW + timedelta(minutes=1))
+        self.assertEqual(self.status("vec_ivanhoe_primary"), "unchanged")
+        self.assertEqual(self.district["primary"], retained)
+        self.assertEqual(self.store["sections"]["vec_ivanhoe_primary"]["data"]["formal"], 38227)
+        self.assertEqual(self.store["sections"]["vec_ivanhoe_primary"]["as_of"], retained["as_of"])
+
+    def test_conflicting_newer_public_feed_is_not_overwritten(self):
+        self.collect()
+        old = self.store["sections"]["vec_ivanhoe_primary"]
+        old["as_of"] = old["source_watermark"] = "2026-12-02T14:45:07+11:00"
+        self.district["primary"]["rows"][0]["votes"] += 1
+        retained = copy.deepcopy(self.district["primary"])
+        self.collect(moment=NOW + timedelta(minutes=1))
+        self.assertEqual(self.status("vec_ivanhoe_primary"), "validation_failure")
+        self.assertEqual(self.district["primary"], retained)
 
     def test_fresh_updates_statewide_feed(self):
         self.collect()

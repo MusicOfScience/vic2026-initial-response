@@ -157,7 +157,9 @@ def legacy_unchanged(old, new, data):
     if not old or old["rows"] != new["rows"] or old.get("title") != new.get("title"):
         return False
     if "ballots" in new:
-        return old["ballots"] == new["ballots"] and old["enrolled_pct"] == new["enrolled_pct"]
+        return (old["ballots"] == new["ballots"] and old["enrolled_pct"] == new["enrolled_pct"]
+                and f"{data['formal']:,} formal" in old["note"]
+                and f"{data['informal']:,} informal" in old["note"])
     if data["kind"] == "ordinary_first_preferences":
         return f"{data['formal']:,} formal" in old["note"] and f"{data['informal']:,} informal" in old["note"]
     if data["kind"] == "media_calls":
@@ -234,21 +236,22 @@ def collect(state, district, store, get=fetch, clock=lambda: datetime.now(MELBOU
         if obs.as_of < floor:
             outcome(key, "stale_data", f"source timestamp predates {floor.isoformat()}", obs)
             return
-        same = previous["data"] == obs.data if previous else (
-            target is not None and legacy_unchanged(target, projection, obs.data)
+        # The public feed may have been advanced by an independent publisher.
+        # Never compare an observation at its newer timestamp only to an older
+        # store record, and never ignore a genuine same-vintage disagreement.
+        target_is_newer = target is not None and (
+            previous is None or legacy_floor(target) > stamp(previous["source_watermark"])
         )
+        same = (legacy_unchanged(target, projection, obs.data) if target_is_newer
+                else previous is not None and previous["data"] == obs.data)
         if obs.as_of == floor and not same:
-            # A first reading at the legacy timestamp can establish a watermark.
-            # Keep the legacy content until a newer observation arrives.
-            if previous or not (target and target["rows"] == projection["rows"]):
-                raise Invalid("different values at the already published source timestamp")
-            outcome(key, "unchanged", "matches displayed rows at the retained timestamp", obs)
-            return
+            raise Invalid("different values at the already published source timestamp")
         if obs.data.get("ballots") == 0 and (previous or target):
             known = previous and previous["data"].get("ballots", 0) > 0
             if known or (target and any(r.get("votes", r.get("vote", 0)) for r in target["rows"])):
                 raise Invalid("zero result would replace a counted result")
-        published_at = (previous["as_of"] if previous else floor.isoformat()) if same else obs.as_of.isoformat()
+        published_at = ((legacy_floor(target).isoformat() if target_is_newer else previous["as_of"])
+                        if same else obs.as_of.isoformat())
         sections[key] = dict(as_of=published_at, source_watermark=obs.as_of.isoformat(),
                              source=obs.source, data=obs.data)
         if same:
