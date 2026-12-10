@@ -61,7 +61,7 @@ jobs:
       contents: write
       pages: write
     env:
-      PUBLISH: ${{ github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.publish) }}
+      PUBLISH: ${{ github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish) }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -117,7 +117,7 @@ jobs:
           python3 -m election.publish "$SITE" "$SHA"
 
   vec_probe:
-    if: github.event_name == 'workflow_dispatch' && inputs.probe_vec && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.probe_vec))
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -136,6 +136,7 @@ jobs:
           persist-credentials: false
       - name: Install VEC client dependencies
         run: python3 -m pip install -r .vec-feed-client/scripts/vec-live-requirements.txt
+      # Independent of publication: an Azure outage must not block public-source updates.
       - name: Read-only authorised feed validation
         env:
           VEC_SAS_URL: ${{ secrets.VEC_SAS_URL }}
