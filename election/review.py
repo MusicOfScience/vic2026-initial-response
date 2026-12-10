@@ -63,6 +63,10 @@ def read_inputs(directory):
 
 
 def chamber_title(title):
+    # The public live desk used this label during the Assembly recheck phase.
+    # Normalize section identity only; the retained title and observation stay intact.
+    if title == "Assembly — VEC rechecked first preferences":
+        return "Assembly — VEC provisional first preferences"
     return title.replace(" — VEC final first preferences", " — VEC provisional first preferences")
 
 

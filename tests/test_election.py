@@ -159,6 +159,23 @@ class Reviews(unittest.TestCase):
     def status(self, key):
         return self.store["reviews"][key]["status"]
 
+    def test_live_rechecked_assembly_title_is_accepted_without_relabeling(self):
+        section = self.state["chambers"][1]
+        section["title"] = "Assembly — VEC rechecked first preferences"
+        retained = copy.deepcopy(section)
+        review.validate_feeds(self.state, self.district)
+        self.collect()
+        self.assertEqual(self.state["chambers"][1], retained)
+        self.assertEqual(self.status("vec_assembly_recheck"), "updated")
+        self.assertEqual(self.status("vec_council_primary"), "updated")
+
+    def test_rechecked_alias_does_not_allow_duplicate_assembly_sections(self):
+        duplicate = copy.deepcopy(self.state["chambers"][1])
+        duplicate["title"] = "Assembly — VEC rechecked first preferences"
+        self.state["chambers"].append(duplicate)
+        with self.assertRaisesRegex(common.Invalid, "missing or duplicate statewide section"):
+            review.validate_feeds(self.state, self.district)
+
     def test_fresh_updates_statewide_feed(self):
         self.collect()
         self.assertEqual(self.state.keys(), self.baseline[0].keys())
