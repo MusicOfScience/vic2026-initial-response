@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-10T18:49:13+11:00",
-  "status": "18:49 AEDT review: ABC Assembly 17:02 and Council 18:00 allocations unchanged. VEC snapshots updated only where party totals reconcile; regional tables and spreadsheets not independently validated.",
+  "reviewed_at": "2026-12-10T21:49:14+11:00",
+  "status": "21:49 AEDT review: VEC statewide counts and ABC Council updated to 21:00; ABC Assembly 17:02 retained. Regional pages and downloads index retrieved, detailed regional tables and spreadsheets not validated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Assembly — VEC rechecked first preferences",
-      "as_of": "10 December, 17:00:18 AEDT",
+      "as_of": "10 December, 21:00:17 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -64,16 +64,16 @@
           "vote": 4.03
         }
       ],
-      "note": "4,309,781 ballots (91.18% of enrolment), 4,061,059 formal, 248,722 informal; 6/88 declared. Selected formal vote shares.",
+      "note": "4,309,770 ballots (91.17% of enrolment), 4,061,015 formal, 248,755 informal; 7/88 declared. Selected formal vote shares.",
       "source": {
         "label": "VEC district count",
         "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
-        "as_of": "2026-12-10T17:00:18+11:00"
+        "as_of": "2026-12-10T21:00:17+11:00"
       }
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "10 December, 18:00:17 AEDT",
+      "as_of": "10 December, 21:00:17 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -96,16 +96,16 @@
           "vote": 3.61
         }
       ],
-      "note": "4,189,288 ballots (88.63% of enrolment), 4,064,999 formal, 124,289 informal; 0/8 declared. Formal count fell by 41,817 since 16:00; VEC labels statewide figures primary only, cause of revision unverified.",
+      "note": "4,192,279 ballots (88.69% of enrolment), 4,067,907 formal, 124,372 informal; 0/8 declared. Statewide primary figures only.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-10T18:00:17+11:00"
+        "as_of": "2026-12-10T21:00:17+11:00"
       }
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "10 December, 18:00:00 AEDT",
+      "as_of": "10 December, 21:00:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -132,15 +132,42 @@
           "seats": 3
         }
       ],
-      "note": "ABC 88.8% counted; Coalition 13 won + 3 likely; One Nation 8 won + 1 likely; Labor and Greens six won each; three unresolved. Not declarations. ABC reported count percentage decreased from 16:00; cause unverified.",
+      "note": "ABC 88.9% counted; Coalition 13 won + 3 likely; One Nation 8 won + 1 likely; Labor and Greens six won each; three unresolved. Not declarations.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-10T18:00:00+11:00"
+        "as_of": "2026-12-10T21:00:00+11:00"
       }
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Seven Assembly declarations; Council count partially recovers",
+      "text": "VEC 21:00 records seven declared districts and no declared regions. Assembly formal votes fall by 44 since 17:00; Council formal votes rise by 2,908 since 18:00, remaining 38,909 below 16:00. Cause of revisions unknown. Greens and Victorian Socialists together record 774,109 Assembly primaries, 45,638 above Labor; separate parties. Council Labor leads Greens by 79,035. ABC Council 21:00 retains 37 won-or-likely positions; Northern Metropolitan, Northern Victoria and Eastern Victoria each have one unresolved position. Coalition and One Nation total 25 positions, not a voting agreement. ABC Assembly 17:02 retained; seven unresolved.",
+      "sources": [
+        {
+          "label": "VEC district count",
+          "url": "https://vec.vic.gov.au/results/2026-results/district-election-page",
+          "as_of": "2026-12-10T21:00:17+11:00"
+        },
+        {
+          "label": "VEC Council",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "as_of": "2026-12-10T21:00:17+11:00"
+        },
+        {
+          "label": "ABC Council",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
+          "as_of": "2026-12-10T21:00:00+11:00"
+        },
+        {
+          "label": "ABC live results",
+          "url": "https://www.abc.net.au/news/elections/vic/2026/results",
+          "as_of": "2026-12-10T17:02:00+11:00"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Evening allocations unchanged; Council count revision",
