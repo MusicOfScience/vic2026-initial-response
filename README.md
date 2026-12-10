@@ -43,3 +43,9 @@ Editorial updates should use a separate reviewed change to `latest.json`’s `st
 ### GitHub permissions and verification
 
 The publishing job uses `contents: write` to push a normal fast-forward commit to the default branch and `pages: write` to request a build with the existing branch-source Pages configuration. The repository’s rules must allow the workflow account to push. Tests use `contents: read`. If GitHub rejects the Pages API call with the workflow token, set `ELECTION_PAGES_TOKEN` to a repository-scoped token with Pages write access. The workflow checks the remote Git ref and independently compares the three public JSON responses against the exact committed files. A Git commit alone is insufficient evidence of deployment.
+
+### Authorised VEC XML verification (read-only)
+
+The existing VEC-approved Azure client is reused at a pinned revision from MusicOfScience/vic-election-2026. Store the full SAS container URL from the VEC email in the repository Actions secret `VEC_SAS_URL`. Never commit or print the URL. On main, select Run workflow with `probe_vec` enabled and `publish` disabled. The additional job lists the approved feed, validates the three V2 references and latest complete snapshots for both chambers in memory, and logs only coverage, timestamps and issue counts. Raw XML and private records are not stored, uploaded or published. This verifies the authorised data path but does not yet substitute feed figures for public-source observations; cross-source reconciliation and confirmation of permitted publication scope precede any promotion. The current credential expires 24 December 2026.
+
+Code and test pushes to main now exercise the public-source review read-only. Only scheduled runs or explicit publish requests write the data feeds. The ChatGPT Election Analytical Desk is read-only.
