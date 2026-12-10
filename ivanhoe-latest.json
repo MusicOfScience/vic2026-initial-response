@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-10T09:49:14+11:00",
-  "status": "retained",
-  "status_note": "10 December 09:49 AEDT: VEC 9 December 21:00 primary and voting-centre observation and ABC 21:03 estimate reconfirmed; historical 2CP and primary spreadsheet inaccessible. Evidence timestamps retained.",
+  "reviewed_at": "2026-12-10T13:49:13+11:00",
+  "status": "partial",
+  "status_note": "10 December 13:49 AEDT: VEC 13:00 primary and ordinary centre table verified; ABC 11:02 estimate verified. Historical 2CP unavailable and retained; not current. Spreadsheet contents not independently validated.",
   "primary": {
-    "as_of": "2026-12-09T21:00:07+11:00",
+    "as_of": "2026-12-10T13:00:08+11:00",
     "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "votes": 15618,
+        "votes": 15619,
         "pct": 35.8
       },
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "votes": 9209,
+        "votes": 9210,
         "pct": 21.11
       },
       {
         "candidate": "Nina Crawley",
         "party": "Greens",
-        "votes": 8486,
-        "pct": 19.45
+        "votes": 8491,
+        "pct": 19.46
       },
       {
         "candidate": "Wayne Hutchinson",
@@ -57,9 +57,9 @@
         "pct": 0.54
       }
     ],
-    "ballots": 46347,
-    "enrolled_pct": 92.24,
-    "note": "Provisional: 43,622 formal, 2,725 informal, 50,245 enrolled. Labor leads Greens by 723 first preferences."
+    "ballots": 46359,
+    "enrolled_pct": 92.27,
+    "note": "Provisional: 43,629 formal, 2,730 informal, 50,245 enrolled. Labor leads Greens by 719 first preferences."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
@@ -82,7 +82,7 @@
     "note": "Historical Labor–Liberal indicative 2CP, superseded by VEC indicative 3CP. Endpoint returns 404. Not current or compatible with revised primary totals."
   },
   "booths": {
-    "as_of": "2026-12-09T21:00:07+11:00",
+    "as_of": "2026-12-10T13:00:08+11:00",
     "source": "https://vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
     "rows": [
       {
@@ -217,9 +217,9 @@
     "note": "16 ordinary centres unchanged: 14,117 formal, 975 informal, 15,092 total. Labor 3,071, Liberal 4,394, Greens 3,204, Socialists 950."
   },
   "assessment": {
-    "headline": "Ivanhoe: ABC estimated Liberal margin 646",
-    "text": "VEC 21:00 records 43,622 formal votes, 16 more than 18:00. Labor leads Greens by 723 primaries. Same-vintage ordinary centres show Greens ahead by 133, early votes behind by 685 and declaration votes behind by 171. Updated indicative 3CP on district page: Labor 10,486, Liberal 20,280, Greens 12,742 (43,508 total, 114 fewer than primary; separate 3CP timestamp unknown). Greens lead Labor by 2,256 in this indicative count. ABC 21:03 estimates Liberal 22,134 versus Greens 21,488, margin 646; ABC estimates Greens need over 86% of transfers after anticipated Labor exclusion. Final distribution and remaining valid ballots unknown; no declaration. Historical Labor–Liberal 2CP superseded.",
-    "as_of": "2026-12-09T21:03:00+11:00",
+    "headline": "Ivanhoe: ABC estimated Liberal margin 641",
+    "text": "VEC 13:00 records 43,629 formal votes, seven more than the last committed primary snapshot. Labor leads Greens by 719 primaries. Ordinary centres unchanged: Greens ahead of Labor by 133; early votes behind by 684 and declaration votes behind by 168. The indicative 3CP displayed remains Labor 10,486, Liberal 20,280, Greens 12,742 (43,508 total, 121 fewer than current primary; separate 3CP timestamp unknown). Greens lead Labor by 2,256 in that indicative count. ABC 11:02 estimates Liberal 22,135 versus Greens 21,494, margin 641; ABC estimates Greens need over 86% of transfers after anticipated Labor exclusion. This is not a final observed distribution; remaining valid ballots unknown; no declaration. Historical Labor–Liberal 2CP superseded.",
+    "as_of": "2026-12-10T13:00:08+11:00",
     "sources": [
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
       "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
