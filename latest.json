@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-10T22:49:14+11:00",
-  "status": "22:49 AEDT review: retained last-good snapshots; VEC statewide pages still show 21:00. No newer verified allocation. Downloads index retrieved; detailed regional tables and spreadsheets not validated.",
+  "reviewed_at": "2026-12-10T23:17:00+11:00",
+  "status": "23:17 AEDT retrieval audit: retained last-good statewide counts; independently reconciled all group totals in three unresolved Council regions at 21:00. Regional spreadsheets not yet published in VEC downloads index. GitHub Pages deployment not independently testable from retrieval environment.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -141,6 +141,32 @@
     }
   ],
   "stories": [
+    {
+      "kind": "context",
+      "title": "Three unresolved Council regions: complete primary tables reconciled",
+      "text": "VEC 10 December 21:00 regional snapshots reconcile exactly: Northern Metropolitan 505,576 formal votes (Greens 24.27%, Liberal 23.92%, Labor 18.40%, One Nation 14.27%, Victorian Socialists 9.34%); Northern Victoria 501,271 (Coalition 32.92%, One Nation 31.48%, Labor 12.50%, Greens 9.93%); Eastern Victoria 520,071 (Coalition 35.65%, One Nation 30.59%, Labor 11.79%, Greens 11.42%). Northern Metropolitan has a substantially different primary distribution from the two regional contests. Indicative quotas and first preferences do not establish final allocations. These are newly validated regional observations, not a newer statewide count. The VEC downloads index lists Council preference, votes-received and rechecked voting-centre spreadsheets as not yet available for all eight regions.",
+      "sources": [
+        {
+          "label": "VEC Northern Metropolitan",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/northern-metropolitan-region-results",
+          "as_of": "2026-12-10T21:00:12+11:00"
+        },
+        {
+          "label": "VEC Northern Victoria",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/northern-victoria-region-results",
+          "as_of": "2026-12-10T21:00:12+11:00"
+        },
+        {
+          "label": "VEC Eastern Victoria",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/eastern-victoria-region-results",
+          "as_of": "2026-12-10T21:00:05+11:00"
+        },
+        {
+          "label": "VEC downloads index",
+          "url": "https://vec.vic.gov.au/results/2026-results/election-downloads-page"
+        }
+      ]
+    },
     {
       "kind": "context",
       "title": "Seven Assembly declarations; Council count partially recovers",
