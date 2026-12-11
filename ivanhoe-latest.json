@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-11T00:03:06+11:00",
-  "status": "retained",
-  "status_note": "VEC Ivanhoe first preferences unchanged; prior observation retained. VEC ordinary centres unchanged; prior observation retained. ABC Ivanhoe estimate unchanged; prior observation retained. VEC indicative 3CP unchanged; prior observation retained.",
+  "reviewed_at": "2026-12-11T14:21:02+11:00",
+  "status": "partial",
+  "status_note": "VEC Ivanhoe first preferences updated. VEC ordinary centres unchanged; prior observation retained. ABC Ivanhoe estimate updated. VEC indicative 3CP unchanged; prior observation retained.",
   "primary": {
-    "as_of": "2026-12-10T21:00:08+11:00",
-    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
+    "as_of": "2026-12-11T14:00:09+11:00",
+    "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
     "rows": [
       {
         "candidate": "Oscar Lopez Rios",
         "party": "Liberal",
-        "votes": 15619,
+        "votes": 15620,
         "pct": 35.8
       },
       {
         "candidate": "Anthony Carbines",
         "party": "Labor",
-        "votes": 9210,
+        "votes": 9211,
         "pct": 21.11
       },
       {
         "candidate": "Nina Crawley",
         "party": "Greens",
-        "votes": 8491,
+        "votes": 8493,
         "pct": 19.46
       },
       {
         "candidate": "Wayne Hutchinson",
         "party": "One Nation",
-        "votes": 4571,
+        "votes": 4572,
         "pct": 10.48
       },
       {
         "candidate": "Ben Milne",
         "party": "Victorian Socialists",
-        "votes": 2600,
+        "votes": 2601,
         "pct": 5.96
       },
       {
         "candidate": "Michelle Kennedy",
         "party": "Independent",
-        "votes": 2417,
+        "votes": 2418,
         "pct": 5.54
       },
       {
@@ -57,9 +57,9 @@
         "pct": 0.54
       }
     ],
-    "ballots": 46359,
-    "enrolled_pct": 92.27,
-    "note": "Provisional: 43,629 formal, 2,730 informal, 50,245 enrolled. Labor leads Greens by 719 first preferences."
+    "ballots": 46367,
+    "enrolled_pct": 92.28,
+    "note": "Provisional first preferences. 43,636 formal plus 2,731 informal; 50,245 enrolled."
   },
   "tcp": {
     "as_of": "2026-11-29T21:10:05+11:00",
