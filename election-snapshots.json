@@ -2,15 +2,15 @@
   "schema": 1,
   "sections": {
     "abc_assembly": {
-      "as_of": "2026-12-10T19:02:20+11:00",
-      "source_watermark": "2026-12-11T14:02:33+11:00",
+      "as_of": "2026-12-12T21:49:20+11:00",
+      "source_watermark": "2026-12-12T21:49:20+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
       "data": {
         "kind": "media_calls",
         "rows": [
           {
             "party": "Coalition",
-            "won": 69,
+            "won": 72,
             "likely": 0
           },
           {
@@ -25,7 +25,7 @@
           },
           {
             "party": "One Nation",
-            "won": 1,
+            "won": 2,
             "likely": 0
           },
           {
@@ -34,13 +34,13 @@
             "likely": 0
           }
         ],
-        "unallocated": 7,
+        "unallocated": 3,
         "counted_pct": 91.2
       }
     },
     "abc_council": {
-      "as_of": "2026-12-11T14:00:00+11:00",
-      "source_watermark": "2026-12-11T14:00:00+11:00",
+      "as_of": "2026-12-12T21:00:00+11:00",
+      "source_watermark": "2026-12-12T21:00:00+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
       "data": {
         "kind": "media_won_or_likely",
@@ -142,60 +142,60 @@
           }
         ],
         "unallocated": 3,
-        "counted_pct": 89.7
+        "counted_pct": 90.7
       }
     },
     "vec_assembly_declarations": {
-      "as_of": "2026-12-10T21:00:17+11:00",
-      "source_watermark": "2026-12-11T14:00:18+11:00",
+      "as_of": "2026-12-12T21:36:31+11:00",
+      "source_watermark": "2026-12-12T21:36:31+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
       "data": {
         "kind": "official_declarations",
-        "declared": 7,
+        "declared": 8,
         "denominator": 88,
         "final": false
       }
     },
     "vec_assembly_recheck": {
-      "as_of": "2026-12-11T14:00:18+11:00",
-      "source_watermark": "2026-12-11T14:00:18+11:00",
+      "as_of": "2026-12-12T21:36:31+11:00",
+      "source_watermark": "2026-12-12T21:36:31+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
       "data": {
         "kind": "recheck_progress",
         "enrolled": 4726925,
-        "formal": 4061310,
-        "informal": 249047,
-        "ballots": 4310357,
+        "formal": 4060535,
+        "informal": 249913,
+        "ballots": 4310448,
         "enrolled_pct": 91.19,
         "party_votes": {
-          "Animal Justice Party": 34904,
-          "Australian Democrats": 1410,
-          "Labor": 728473,
-          "Citizens Party": 1982,
-          "Climate Action Now": 560,
-          "Family First": 65191,
-          "Free Palestine": 1260,
-          "I'm Voting to Avoid the Fine": 1398,
-          "Labour DLP": 5279,
-          "Legalise Cannabis Victoria": 7371,
-          "Liberal": 1243725,
-          "Libertarian (formerly Liberal Democrats)": 10167,
-          "One Nation": 831236,
-          "Safety Victoria – Violent Crime Prevention": 284,
+          "Animal Justice Party": 34870,
+          "Australian Democrats": 1409,
+          "Labor": 728180,
+          "Citizens Party": 1969,
+          "Climate Action Now": 557,
+          "Family First": 65134,
+          "Free Palestine": 1255,
+          "I'm Voting to Avoid the Fine": 1397,
+          "Labour DLP": 5267,
+          "Legalise Cannabis Victoria": 7358,
+          "Liberal": 1243813,
+          "Libertarian (formerly Liberal Democrats)": 10153,
+          "One Nation": 831059,
+          "Safety Victoria – Violent Crime Prevention": 283,
           "Shooters, Fishers and Farmers Party Victoria": 2325,
-          "Socialist Alliance": 5165,
-          "Greens": 610434,
-          "The Nationals": 188550,
-          "The Republican": 2096,
-          "The West Party": 17826,
-          "Victorian Socialists": 163827,
-          "Other Candidates": 137847
+          "Socialist Alliance": 5156,
+          "Greens": 610431,
+          "The Nationals": 188561,
+          "The Republican": 2086,
+          "The West Party": 17804,
+          "Victorian Socialists": 163709,
+          "Other Candidates": 137759
         }
       }
     },
     "vec_council_declarations": {
       "as_of": "2026-12-03T17:00:18+11:00",
-      "source_watermark": "2026-12-11T14:00:18+11:00",
+      "source_watermark": "2026-12-12T21:36:31+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
       "data": {
         "kind": "official_declarations",
@@ -205,76 +205,76 @@
       }
     },
     "vec_council_primary": {
-      "as_of": "2026-12-11T14:00:18+11:00",
-      "source_watermark": "2026-12-11T14:00:18+11:00",
+      "as_of": "2026-12-12T21:36:31+11:00",
+      "source_watermark": "2026-12-12T21:36:31+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
       "data": {
         "kind": "provisional_first_preferences",
         "enrolled": 4726925,
-        "formal": 4104744,
-        "informal": 125618,
-        "ballots": 4230362,
-        "enrolled_pct": 89.5,
+        "formal": 4151954,
+        "informal": 126982,
+        "ballots": 4278936,
+        "enrolled_pct": 90.52,
         "party_votes": {
-          "Affordable Housing Now – Sustainable Australia Party": 39829,
-          "Animal Justice Party": 22664,
-          "Australian Democrats": 16023,
-          "Labor": 694482,
-          "Christian Alliance Party - Reform AU": 4651,
-          "Citizens Party": 5720,
-          "Family First": 50631,
-          "Labour DLP": 47339,
-          "Legalise Cannabis Victoria": 107829,
-          "Liberal": 887287,
-          "Coalition": 518190,
-          "Libertarian (formerly Liberal Democrats)": 12100,
-          "One Nation": 865129,
-          "Shooters, Fishers and Farmers Party Victoria": 22995,
-          "Socialist Alliance": 5841,
-          "Greens": 616148,
-          "The Republican": 1904,
-          "The West Party": 10388,
-          "Victorian Socialists": 148320,
-          "Other Candidates": 27274
+          "Affordable Housing Now – Sustainable Australia Party": 40337,
+          "Animal Justice Party": 22784,
+          "Australian Democrats": 16191,
+          "Labor": 703242,
+          "Christian Alliance Party - Reform AU": 4836,
+          "Citizens Party": 5828,
+          "Family First": 51169,
+          "Labour DLP": 48075,
+          "Legalise Cannabis Victoria": 109367,
+          "Liberal": 899325,
+          "Coalition": 520470,
+          "Libertarian (formerly Liberal Democrats)": 12399,
+          "One Nation": 875694,
+          "Shooters, Fishers and Farmers Party Victoria": 23178,
+          "Socialist Alliance": 5928,
+          "Greens": 623194,
+          "The Republican": 1928,
+          "The West Party": 10453,
+          "Victorian Socialists": 150011,
+          "Other Candidates": 27545
         }
       }
     },
     "vec_ivanhoe_primary": {
-      "as_of": "2026-12-11T14:00:09+11:00",
-      "source_watermark": "2026-12-11T14:00:09+11:00",
+      "as_of": "2026-12-12T21:36:21+11:00",
+      "source_watermark": "2026-12-12T21:36:21+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
       "data": {
         "kind": "provisional_first_preferences",
         "final": false,
         "declared_candidate": null,
         "enrolled": 50245,
-        "formal": 43636,
-        "informal": 2731,
+        "formal": 43632,
+        "informal": 2735,
         "ballots": 46367,
         "enrolled_pct": 92.28,
         "rows": [
           {
             "candidate": "Oscar Lopez Rios",
             "party": "Liberal",
-            "votes": 15620,
+            "votes": 15622,
             "pct": 35.8
           },
           {
             "candidate": "Anthony Carbines",
             "party": "Labor",
-            "votes": 9211,
-            "pct": 21.11
+            "votes": 9206,
+            "pct": 21.1
           },
           {
             "candidate": "Nina Crawley",
             "party": "Greens",
-            "votes": 8493,
-            "pct": 19.46
+            "votes": 8494,
+            "pct": 19.47
           },
           {
             "candidate": "Wayne Hutchinson",
             "party": "One Nation",
-            "votes": 4572,
+            "votes": 4571,
             "pct": 10.48
           },
           {
@@ -292,7 +292,7 @@
           {
             "candidate": "Ren Casonato",
             "party": "Family First",
-            "votes": 484,
+            "votes": 483,
             "pct": 1.11
           },
           {
@@ -306,7 +306,7 @@
     },
     "vec_ivanhoe_booths": {
       "as_of": "2026-12-10T21:00:08+11:00",
-      "source_watermark": "2026-12-11T14:00:09+11:00",
+      "source_watermark": "2026-12-12T21:36:21+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
       "data": {
         "kind": "ordinary_first_preferences",
@@ -446,24 +446,24 @@
       }
     },
     "abc_ivanhoe": {
-      "as_of": "2026-12-11T11:02:18+11:00",
-      "source_watermark": "2026-12-11T11:02:18+11:00",
+      "as_of": "2026-12-11T17:54:58+11:00",
+      "source_watermark": "2026-12-11T17:54:58+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
       "data": {
         "kind": "modelled_2cp",
-        "formal": 43636,
+        "formal": 43632,
         "rows": [
           {
             "candidate": "Oscar Lopez",
             "party": "Liberal",
-            "votes": 22138,
-            "pct": 50.7
+            "votes": 22345,
+            "pct": 51.2
           },
           {
             "candidate": "Nina Crawley",
             "party": "Greens",
-            "votes": 21498,
-            "pct": 49.3
+            "votes": 21287,
+            "pct": 48.8
           }
         ]
       }
@@ -505,64 +505,64 @@
   },
   "reviews": {
     "abc_assembly": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
+      "status": "updated",
+      "reason": "newer validated observation",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-      "source_as_of": "2026-12-11T14:02:33+11:00"
+      "source_as_of": "2026-12-12T21:49:20+11:00"
     },
     "abc_council": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-      "source_as_of": "2026-12-11T14:00:00+11:00"
+      "source_as_of": "2026-12-12T21:00:00+11:00"
     },
     "vec_assembly_declarations": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
+      "status": "updated",
+      "reason": "newer validated observation",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-11T14:00:18+11:00"
+      "source_as_of": "2026-12-12T21:36:31+11:00"
     },
     "vec_assembly_primary": {
       "status": "unavailable",
       "reason": "VEC supplies a recheck-only ballot population",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-11T14:00:18+11:00"
+      "source_as_of": "2026-12-12T21:36:31+11:00"
     },
     "vec_assembly_recheck": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-11T14:00:18+11:00"
+      "source_as_of": "2026-12-12T21:36:31+11:00"
     },
     "vec_council_declarations": {
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-      "source_as_of": "2026-12-11T14:00:18+11:00"
+      "source_as_of": "2026-12-12T21:36:31+11:00"
     },
     "vec_council_primary": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-      "source_as_of": "2026-12-11T14:00:18+11:00"
+      "source_as_of": "2026-12-12T21:36:31+11:00"
     },
     "vec_ivanhoe_primary": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
-      "source_as_of": "2026-12-11T14:00:09+11:00"
+      "source_as_of": "2026-12-12T21:36:21+11:00"
     },
     "vec_ivanhoe_booths": {
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre",
-      "source_as_of": "2026-12-11T14:00:09+11:00"
+      "source_as_of": "2026-12-12T21:36:21+11:00"
     },
     "abc_ivanhoe": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
-      "source_as_of": "2026-12-11T11:02:18+11:00"
+      "source_as_of": "2026-12-11T17:54:58+11:00"
     },
     "vec_ivanhoe_3cp": {
       "status": "unchanged",
@@ -571,6 +571,6 @@
       "source_as_of": "2026-12-09T21:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-11T14:21:02+11:00",
+  "reviewed_at": "2026-12-12T22:00:01+11:00",
   "final_confirmed": false
 }
