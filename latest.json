@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-12T22:00:01+11:00",
-  "status": "ABC Assembly updated. ABC Council updated. VEC Assembly declarations (8/88) updated. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
+  "reviewed_at": "2026-12-13T13:48:10+11:00",
+  "status": "ABC Assembly updated. ABC Council unchanged; prior observation retained. VEC Assembly declarations (8/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
-      "as_of": "12 December, 21:49:20 AEDT",
+      "as_of": "13 December, 12:37:48 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "seats": 72
+          "seats": 73
         },
         {
           "party": "Labor",
@@ -17,7 +17,7 @@
         },
         {
           "party": "Greens",
-          "seats": 8
+          "seats": 9
         },
         {
           "party": "One Nation",
@@ -29,14 +29,14 @@
         },
         {
           "party": "Unallocated",
-          "seats": 3
+          "seats": 1
         }
       ],
       "note": "ABC reports 91.2% counted. Media allocations.",
       "source": {
         "label": "ABC live results",
         "url": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-        "as_of": "2026-12-12T21:49:20+11:00"
+        "as_of": "2026-12-13T12:37:48+11:00"
       }
     },
     {
@@ -73,15 +73,15 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "12 December, 21:36:31 AEDT",
+      "as_of": "13 December, 13:00:18 AEDT",
       "rows": [
         {
           "party": "Coalition",
-          "vote": 34.2
+          "vote": 34.21
         },
         {
           "party": "Labor",
-          "vote": 16.94
+          "vote": 16.93
         },
         {
           "party": "Greens",
@@ -89,18 +89,18 @@
         },
         {
           "party": "One Nation",
-          "vote": 21.09
+          "vote": 21.08
         },
         {
           "party": "Victorian Socialists",
           "vote": 3.61
         }
       ],
-      "note": "Provisional. 4,278,936 ballots, 90.52% of enrolment. 4,151,954 formal and 126,982 informal. Selected parties’ shares of formal votes.",
+      "note": "Provisional. 4,288,130 ballots, 90.72% of enrolment. 4,161,023 formal and 127,107 informal. Selected parties’ shares of formal votes.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-12T21:36:31+11:00"
+        "as_of": "2026-12-13T13:00:18+11:00"
       }
     },
     {
