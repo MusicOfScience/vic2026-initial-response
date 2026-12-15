@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-14T20:29:44+11:00",
-  "status": "ABC Assembly updated. ABC Council updated. VEC Assembly declarations (21/88) updated. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
+  "reviewed_at": "2026-12-15T18:34:57+11:00",
+  "status": "ABC Assembly unchanged; prior observation retained. ABC Council unchanged; prior observation retained. VEC Assembly declarations (21/88) unchanged; prior observation retained. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Council — VEC provisional first preferences",
-      "as_of": "14 December, 16:40:02 AEDT",
+      "as_of": "14 December, 22:11:09 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -96,11 +96,11 @@
           "vote": 3.62
         }
       ],
-      "note": "Provisional. 4,303,446 ballots, 91.04% of enrolment. 4,175,896 formal and 127,550 informal. Selected parties’ shares of formal votes.",
+      "note": "Provisional. 4,303,448 ballots, 91.04% of enrolment. 4,175,898 formal and 127,550 informal. Selected parties’ shares of formal votes.",
       "source": {
         "label": "VEC Council",
         "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-        "as_of": "2026-12-14T16:40:02+11:00"
+        "as_of": "2026-12-14T22:11:09+11:00"
       }
     },
     {
