@@ -3,7 +3,7 @@
   "sections": {
     "abc_assembly": {
       "as_of": "2026-12-14T17:56:24+11:00",
-      "source_watermark": "2026-12-16T17:03:04+11:00",
+      "source_watermark": "2026-12-17T17:43:40+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
       "data": {
         "kind": "media_calls",
@@ -39,8 +39,8 @@
       }
     },
     "abc_council": {
-      "as_of": "2026-12-16T17:00:00+11:00",
-      "source_watermark": "2026-12-16T17:00:00+11:00",
+      "as_of": "2026-12-17T17:39:00+11:00",
+      "source_watermark": "2026-12-17T17:39:00+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
       "data": {
         "kind": "media_won_or_likely",
@@ -142,12 +142,12 @@
           }
         ],
         "unallocated": 0,
-        "counted_pct": 91.5
+        "counted_pct": 91.0
       }
     },
     "vec_assembly_declarations": {
       "as_of": "2026-12-16T17:00:19+11:00",
-      "source_watermark": "2026-12-16T17:00:19+11:00",
+      "source_watermark": "2026-12-17T15:46:26+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
       "data": {
         "kind": "official_declarations",
@@ -194,14 +194,14 @@
       }
     },
     "vec_council_declarations": {
-      "as_of": "2026-12-03T17:00:18+11:00",
-      "source_watermark": "2026-12-16T17:00:19+11:00",
+      "as_of": "2026-12-17T15:46:26+11:00",
+      "source_watermark": "2026-12-17T15:46:26+11:00",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
       "data": {
         "kind": "official_declarations",
-        "declared": 0,
+        "declared": 8,
         "denominator": 8,
-        "final": false
+        "final": true
       }
     },
     "vec_council_primary": {
@@ -508,43 +508,33 @@
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-      "source_as_of": "2026-12-16T17:03:04+11:00"
+      "source_as_of": "2026-12-17T17:43:40+11:00"
     },
     "abc_council": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-      "source_as_of": "2026-12-16T17:00:00+11:00"
+      "source_as_of": "2026-12-17T17:39:00+11:00"
     },
     "vec_assembly_declarations": {
-      "status": "updated",
-      "reason": "newer validated observation",
-      "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-16T17:00:19+11:00"
-    },
-    "vec_assembly_primary": {
-      "status": "unavailable",
-      "reason": "VEC supplies a recheck-only ballot population",
-      "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-16T17:00:19+11:00"
-    },
-    "vec_assembly_recheck": {
-      "status": "updated",
-      "reason": "newer validated observation",
-      "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "source_as_of": "2026-12-16T17:00:19+11:00"
-    },
-    "vec_council_declarations": {
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
-      "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-      "source_as_of": "2026-12-16T17:00:19+11:00"
+      "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+      "source_as_of": "2026-12-17T15:46:26+11:00"
     },
-    "vec_council_primary": {
+    "vec_assembly_primary": {
+      "status": "validation_failure",
+      "reason": "too many values to unpack (expected 3, got 4)"
+    },
+    "vec_council_declarations": {
       "status": "updated",
       "reason": "newer validated observation",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-      "source_as_of": "2026-12-16T17:00:19+11:00"
+      "source_as_of": "2026-12-17T15:46:26+11:00"
+    },
+    "vec_council_primary": {
+      "status": "validation_failure",
+      "reason": "expected one div {'class': 'overall-results-table'}, found 0"
     },
     "vec_ivanhoe_primary": {
       "status": "validation_failure",
@@ -567,6 +557,6 @@
       "source_as_of": "2026-12-09T21:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-17T12:46:07+11:00",
+  "reviewed_at": "2026-12-17T19:20:53+11:00",
   "final_confirmed": false
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-17T12:46:07+11:00",
-  "status": "ABC Assembly unchanged; prior observation retained. ABC Council updated. VEC Assembly declarations (88/88) updated. VEC Assembly first preferences no comparable observation; prior observation retained where available. VEC Assembly recheck updated. VEC Council declarations (0/8) unchanged; prior observation retained. VEC Council first preferences updated.",
+  "reviewed_at": "2026-12-17T19:20:53+11:00",
+  "status": "ABC Assembly unchanged; prior observation retained. ABC Council updated. VEC Assembly declarations (88/88) unchanged; prior observation retained. VEC Assembly first preferences validation failed; prior observation retained where available. VEC Council declarations (8/8) updated. VEC Council first preferences validation failed; prior observation retained where available.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",
@@ -105,7 +105,7 @@
     },
     {
       "title": "Council — ABC won or likely",
-      "as_of": "16 December, 17:00:00 AEDT",
+      "as_of": "17 December, 17:39:00 AEDT",
       "rows": [
         {
           "party": "Coalition",
@@ -132,11 +132,11 @@
           "seats": 0
         }
       ],
-      "note": "ABC reports 91.5% counted. Media allocations. Coalition 16 won + 0 likely; Greens 9 won + 0 likely; Labor 6 won + 0 likely; One Nation 9 won + 0 likely.",
+      "note": "ABC reports 91% counted. Media allocations. Coalition 16 won + 0 likely; Greens 9 won + 0 likely; Labor 6 won + 0 likely; One Nation 9 won + 0 likely.",
       "source": {
         "label": "ABC Council",
         "url": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-        "as_of": "2026-12-16T17:00:00+11:00"
+        "as_of": "2026-12-17T17:39:00+11:00"
       }
     }
   ],
