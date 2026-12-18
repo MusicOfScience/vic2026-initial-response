@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-17T19:20:53+11:00",
-  "status": "ABC Assembly unchanged; prior observation retained. ABC Council updated. VEC Assembly declarations (88/88) unchanged; prior observation retained. VEC Assembly first preferences validation failed; prior observation retained where available. VEC Council declarations (8/8) updated. VEC Council first preferences validation failed; prior observation retained where available.",
+  "reviewed_at": "2026-12-18T11:27:31+11:00",
+  "status": "ABC Assembly unchanged; prior observation retained. ABC Council unchanged; prior observation retained. VEC Assembly declarations (88/88) unchanged; prior observation retained. VEC Assembly first preferences validation failed; prior observation retained where available. VEC Council declarations (8/8) unchanged; prior observation retained. VEC Council first preferences validation failed; prior observation retained where available.",
   "chambers": [
     {
       "title": "Assembly — ABC calls",

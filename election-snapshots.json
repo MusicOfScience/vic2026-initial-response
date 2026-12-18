@@ -3,7 +3,7 @@
   "sections": {
     "abc_assembly": {
       "as_of": "2026-12-14T17:56:24+11:00",
-      "source_watermark": "2026-12-17T17:43:40+11:00",
+      "source_watermark": "2026-12-18T09:42:57+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
       "data": {
         "kind": "media_calls",
@@ -508,11 +508,11 @@
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-      "source_as_of": "2026-12-17T17:43:40+11:00"
+      "source_as_of": "2026-12-18T09:42:57+11:00"
     },
     "abc_council": {
-      "status": "updated",
-      "reason": "newer validated observation",
+      "status": "unchanged",
+      "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
       "source_as_of": "2026-12-17T17:39:00+11:00"
     },
@@ -527,8 +527,8 @@
       "reason": "too many values to unpack (expected 3, got 4)"
     },
     "vec_council_declarations": {
-      "status": "updated",
-      "reason": "newer validated observation",
+      "status": "unchanged",
+      "reason": "same observation; original observation time retained",
       "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
       "source_as_of": "2026-12-17T15:46:26+11:00"
     },
@@ -557,6 +557,6 @@
       "source_as_of": "2026-12-09T21:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-17T19:20:53+11:00",
+  "reviewed_at": "2026-12-18T11:27:31+11:00",
   "final_confirmed": false
 }

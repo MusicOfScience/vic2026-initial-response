@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "district": "Ivanhoe",
-  "reviewed_at": "2026-12-17T19:20:53+11:00",
+  "reviewed_at": "2026-12-18T11:27:31+11:00",
   "status": "retained",
   "status_note": "VEC Ivanhoe first preferences validation failed; prior observation retained where available. VEC ordinary centres validation failed; prior observation retained where available. ABC Ivanhoe estimate unchanged; prior observation retained. VEC indicative 3CP unchanged; prior observation retained.",
   "primary": {
