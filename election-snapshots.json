@@ -551,12 +551,12 @@
       "source_as_of": "2026-12-18T17:32:47+11:00"
     },
     "vec_ivanhoe_3cp": {
-      "status": "updated",
-      "reason": "newer validated observation",
+      "status": "unchanged",
+      "reason": "same observation; original observation time retained",
       "source": "https://www.vec.vic.gov.au/-/media/b3ae92b962234602bcb70ec7a909e2b8.xlsx",
       "source_as_of": "2026-12-18T13:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-19T11:23:05+11:00",
+  "reviewed_at": "2026-12-19T17:07:05+11:00",
   "final_confirmed": false
 }
