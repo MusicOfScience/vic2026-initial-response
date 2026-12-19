@@ -3,7 +3,7 @@
   "sections": {
     "abc_assembly": {
       "as_of": "2026-12-14T17:56:24+11:00",
-      "source_watermark": "2026-12-18T09:42:57+11:00",
+      "source_watermark": "2026-12-18T17:32:47+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
       "data": {
         "kind": "media_calls",
@@ -40,7 +40,7 @@
     },
     "abc_council": {
       "as_of": "2026-12-17T17:39:00+11:00",
-      "source_watermark": "2026-12-17T17:39:00+11:00",
+      "source_watermark": "2026-12-18T17:31:00+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
       "data": {
         "kind": "media_won_or_likely",
@@ -447,7 +447,7 @@
     },
     "abc_ivanhoe": {
       "as_of": "2026-12-11T17:54:58+11:00",
-      "source_watermark": "2026-12-14T17:09:19+11:00",
+      "source_watermark": "2026-12-18T17:32:47+11:00",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
       "data": {
         "kind": "modelled_2cp",
@@ -469,35 +469,35 @@
       }
     },
     "vec_ivanhoe_3cp": {
-      "as_of": "2026-12-09T21:00:00+11:00",
-      "source_watermark": "2026-12-09T21:00:00+11:00",
-      "source": "https://www.vec.vic.gov.au/-/media/03d6c7373e4345c59c6bb14fd59a04ff.xlsx",
+      "as_of": "2026-12-18T13:00:00+11:00",
+      "source_watermark": "2026-12-18T13:00:00+11:00",
+      "source": "https://www.vec.vic.gov.au/-/media/b3ae92b962234602bcb70ec7a909e2b8.xlsx",
       "data": {
         "kind": "indicative_3cp",
-        "formal": 43508,
-        "informal": 2710,
-        "ballots": 46218,
+        "formal": 43646,
+        "informal": 2725,
+        "ballots": 46371,
         "candidates": [
           {
             "candidate": "Anthony Carbines",
             "party": "Labor",
-            "votes": 10486,
-            "first_preferences": 9185,
-            "transfers": 1301
+            "votes": 10517,
+            "first_preferences": 9206,
+            "transfers": 1311
           },
           {
             "candidate": "Oscar Lopez Rios",
             "party": "Liberal",
-            "votes": 20280,
-            "first_preferences": 15596,
-            "transfers": 4684
+            "votes": 20320,
+            "first_preferences": 15622,
+            "transfers": 4698
           },
           {
             "candidate": "Nina Crawley",
             "party": "Greens",
-            "votes": 12742,
-            "first_preferences": 8452,
-            "transfers": 4290
+            "votes": 12809,
+            "first_preferences": 8494,
+            "transfers": 4315
           }
         ]
       }
@@ -508,13 +508,13 @@
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-      "source_as_of": "2026-12-18T09:42:57+11:00"
+      "source_as_of": "2026-12-18T17:32:47+11:00"
     },
     "abc_council": {
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-      "source_as_of": "2026-12-17T17:39:00+11:00"
+      "source_as_of": "2026-12-18T17:31:00+11:00"
     },
     "vec_assembly_declarations": {
       "status": "unchanged",
@@ -548,15 +548,15 @@
       "status": "unchanged",
       "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
-      "source_as_of": "2026-12-14T17:09:19+11:00"
+      "source_as_of": "2026-12-18T17:32:47+11:00"
     },
     "vec_ivanhoe_3cp": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
-      "source": "https://www.vec.vic.gov.au/-/media/03d6c7373e4345c59c6bb14fd59a04ff.xlsx",
-      "source_as_of": "2026-12-09T21:00:00+11:00"
+      "status": "updated",
+      "reason": "newer validated observation",
+      "source": "https://www.vec.vic.gov.au/-/media/b3ae92b962234602bcb70ec7a909e2b8.xlsx",
+      "source_as_of": "2026-12-18T13:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-18T17:29:52+11:00",
+  "reviewed_at": "2026-12-19T11:23:05+11:00",
   "final_confirmed": false
 }
