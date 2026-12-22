@@ -545,8 +545,8 @@
       "reason": "missing or conflicting VEC result timestamps"
     },
     "abc_ivanhoe": {
-      "status": "updated",
-      "reason": "newer validated observation",
+      "status": "unchanged",
+      "reason": "same observation; original observation time retained",
       "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
       "source_as_of": "2026-12-21T15:58:59+11:00"
     },
@@ -557,6 +557,6 @@
       "source_as_of": "2026-12-18T13:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-21T18:10:58+11:00",
+  "reviewed_at": "2026-12-22T13:39:22+11:00",
   "final_confirmed": false
 }
