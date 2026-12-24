@@ -505,16 +505,12 @@
   },
   "reviews": {
     "abc_assembly": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
-      "source": "https://www.abc.net.au/news/elections/vic/2026/results/party-totals",
-      "source_as_of": "2026-12-22T21:52:30+11:00"
+      "status": "network_failure",
+      "reason": "HTTP 403 (https://www.abc.net.au/news/elections/vic/2026/results/party-totals)"
     },
     "abc_council": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
-      "source": "https://www.abc.net.au/news/elections/vic/2026/guide/lc-results",
-      "source_as_of": "2026-12-18T17:31:00+11:00"
+      "status": "network_failure",
+      "reason": "HTTP 403 (https://www.abc.net.au/news/elections/vic/2026/guide/lc-results)"
     },
     "vec_assembly_declarations": {
       "status": "unchanged",
@@ -545,10 +541,8 @@
       "reason": "missing or conflicting VEC result timestamps"
     },
     "abc_ivanhoe": {
-      "status": "unchanged",
-      "reason": "same observation; original observation time retained",
-      "source": "https://www.abc.net.au/news/elections/vic/2026/guide/ivan",
-      "source_as_of": "2026-12-22T09:39:21+11:00"
+      "status": "network_failure",
+      "reason": "HTTP 403 (https://www.abc.net.au/news/elections/vic/2026/guide/ivan)"
     },
     "vec_ivanhoe_3cp": {
       "status": "unchanged",
@@ -557,6 +551,6 @@
       "source_as_of": "2026-12-18T13:00:00+11:00"
     }
   },
-  "reviewed_at": "2026-12-24T12:23:04+11:00",
+  "reviewed_at": "2026-12-24T19:44:39+11:00",
   "final_confirmed": false
 }
