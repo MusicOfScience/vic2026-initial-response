@@ -24,10 +24,6 @@ on:
         description: Commit the review and deploy it from the default branch
         type: boolean
         default: false
-      probe_vec:
-        description: Validate authorised Azure XML in memory (no data published)
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -115,30 +111,3 @@ jobs:
             # Verify anyway in case another build has already deployed the commit.
           fi
           python3 -m election.publish "$SITE" "$SHA"
-
-  vec_probe:
-    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.probe_vec))
-    needs: test
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - name: Checkout existing audited VEC client at fixed revision
-        uses: actions/checkout@v6
-        with:
-          repository: MusicOfScience/vic-election-2026
-          ref: 9279cb6de966d91b8ac058aa86c90abacdc0ecab
-          path: .vec-feed-client
-          persist-credentials: false
-      - name: Install VEC client dependencies
-        run: python3 -m pip install -r .vec-feed-client/scripts/vec-live-requirements.txt
-      # Independent of publication: an Azure outage must not block public-source updates.
-      - name: Read-only authorised feed validation
-        env:
-          VEC_SAS_URL: ${{ secrets.VEC_SAS_URL }}
-          PYTHONPATH: .vec-feed-client/scripts
-        run: python3 -m election.vec_probe
